@@ -59,3 +59,17 @@ Use apenas janelas descartáveis. Encerre os demais gerenciadores temporariament
 SHA-256 de Windows-0.1.0-universal.zip
 
 `de51ebc8fc2b0529404c6af1a3ca8e128452577c0e196a129af5ab1cea814ec3`
+
+## Divisória compartilhada · 0.1.1
+
+Código de referência `b4cec0b`. macOS 27.2.1 em Apple Silicon, Xcode 27.3. Os testes em `SharedDividerTests` controlam a geometria de entrada. Três usam janelas AppKit ocultas no próprio processo e simulam o acesso aos frames. Nenhum deles envia arrastes de mouse a outros aplicativos.
+
+| Cenário | Esperado | Resultado |
+| --- | --- | --- |
+| Arraste pelos dois lados, inclusive com origem de tela negativa | Conservar os limites externos e voltar à divisão inicial sem acumular erro | Passou. Largura total de 1.920 pt e folga de 1 pt preservadas nos casos correspondentes |
+| Duas janelas empilhadas | Preservar o topo e a base e respeitar a altura mínima | Passou. A janela inferior ficou com 260 pt e a superior com 790 pt |
+| Aplicativo que não informa a largura mínima | Corrigir a divisão ao soltar a borda | Passou. O par terminou com 1.240 pt e 680 pt |
+| Borda coberta, janelas em telas diferentes, canto, movimento ou cancelamento | Ignorar o par ou o gesto sem mexer na vizinha | Passou nos casos simulados |
+| Arrastar a borda entre dois aplicativos externos por Acessibilidade | Conferir o movimento contínuo e os limites reais de cada aplicativo | Não executado nesta suíte |
+
+A primeira execução da suíte com os oito testes novos teve três falhas de asserção em dois testes preexistentes de cancelamento de animação. A repetição sem recompilar e com execução serial passou com 882 testes, dois pulados e zero falhas. Os oito testes da divisória passaram nas duas execuções.
