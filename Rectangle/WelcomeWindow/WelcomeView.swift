@@ -9,7 +9,7 @@ struct WelcomeView: View {
 
     var body: some View {
         VStack(spacing: 16) {
-            Text("Welcome to Rectangle!")
+            Text("Welcome to Orla!")
                 .font(.largeTitle)
                 .bold()
             
@@ -24,7 +24,7 @@ struct WelcomeView: View {
                     finishSelection(usingRecommended: true)
                 }) {
                     HStack(spacing: 6) {
-                        Image("StatusTemplate")
+                        Image(systemName: "rectangle.split.2x1.fill")
                             .renderingMode(.template)
                         Text("Recommended")
                     }

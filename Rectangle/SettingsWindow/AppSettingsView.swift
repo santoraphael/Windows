@@ -36,24 +36,13 @@ struct AppSettingsView: View {
                 Toggle("Hide menu bar icon", isOn: $viewModel.hideMenuBarIcon)
 
                 if viewModel.hideMenuBarIcon {
-                    Text("When the menu bar icon is hidden, relaunch Rectangle from Finder to open")
+                    Text("When the menu bar icon is hidden, relaunch Orla from Finder to open")
                         .font(.caption)
                         .foregroundColor(.secondary)
                 }
             }
             
-            Section {
-                HStack {
-                    Button(viewModel.hasPendingUpdate ? "Update Available…" : "Check for Updates…") {
-                        viewModel.checkForUpdates()
-                    }
-                    Spacer()
-                    Text(viewModel.versionString)
-                        .foregroundColor(.secondary)
-                        .font(.callout)
-                }
-                Toggle("Check for updates automatically", isOn: $viewModel.checkForUpdatesAutomatically)
-            }
+            Text("Orla · \(viewModel.versionString)").foregroundStyle(.secondary)
 
             Section {
                 Toggle("Remove keyboard shortcut restrictions", isOn: $viewModel.allowAnyShortcut)

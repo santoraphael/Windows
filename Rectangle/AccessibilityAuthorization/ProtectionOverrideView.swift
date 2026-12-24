@@ -64,7 +64,7 @@ struct ProtectionOverrideView: View {
     
     private static var content: some View {
         VStack(spacing: 16) {
-            Text("Authorize Rectangle")
+            Text("Authorize Orla")
                 .font(.system(size: 20, weight: .semibold))
             
             if let appIcon = NSApp.applicationIconImage {
@@ -75,7 +75,7 @@ struct ProtectionOverrideView: View {
                     .cornerRadius(12)
             }
             
-            Text("Rectangle needs your permission to move and resize the windows of your other apps.")
+            Text("Orla needs your permission to move and resize the windows of your other apps.")
                 .font(.system(size: 13, weight: .regular))
                 .foregroundColor(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
@@ -127,7 +127,7 @@ struct ProtectionOverrideView: View {
 private struct AccessibilityUsageView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
-            Text("What Rectangle does with this access")
+            Text("What Orla does with this access")
                 .font(.system(size: 12, weight: .semibold))
 
             UsageRow(symbol: "macwindow.on.rectangle",
@@ -139,7 +139,7 @@ private struct AccessibilityUsageView: View {
 
             Divider()
 
-            Text("What Rectangle doesn't do")
+            Text("What Orla doesn't do")
                 .font(.system(size: 12, weight: .semibold))
 
             UsageRow(symbol: "xmark.circle",
@@ -155,11 +155,11 @@ private struct ProtectionOverrideStepsView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
 
-            StepRow(number: 1, text: String(localized: "In System Settings, go to Privacy & Security → System & App Protection Override, click +, and choose Rectangle from the menu. If it isn't there, find it in your Applications folder."))
+            StepRow(number: 1, text: String(localized: "In System Settings, go to Privacy & Security → System & App Protection Override, click +, and choose Orla from the menu. If it isn't there, find it in your Applications folder."))
             StepRow(number: 2, text: String(localized: "Click “Choose Apps”."))
-            StepRow(number: 3, text: String(localized: "Click + to add the apps whose windows you want Rectangle to move and resize, then click Done."))
+            StepRow(number: 3, text: String(localized: "Click + to add the apps whose windows you want Orla to move and resize, then click Done."))
 
-            Text("“Override System Protections” would let Rectangle control the windows of all your apps.")
+            Text("“Override System Protections” would let Orla control the windows of all your apps.")
                 .font(.system(size: 12))
                 .foregroundColor(.secondary)
                 .fixedSize(horizontal: false, vertical: true)

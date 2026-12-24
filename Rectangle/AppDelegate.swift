@@ -1,7 +1,7 @@
 /// AppDelegate.swift
 
 import Cocoa
-import Sparkle
+
 import os.log
 
 @main
@@ -10,13 +10,6 @@ class AppDelegate: NSObject, NSApplicationDelegate {
     private let accessibilityAuthorization = AccessibilityAuthorization()
     private let statusItem = RectangleStatusItem.instance
     static let windowHistory = WindowHistory()
-    var updaterController: SPUStandardUpdaterController!
-    var hasPendingUpdate = false {
-        didSet {
-            Notification.Name.updateAvailability.post()
-        }
-    }
-
     private var shortcutManager: ShortcutManager!
     private var windowManager: WindowManager!
     private var applicationToggle: ApplicationToggle!
@@ -48,7 +41,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
     }
     
     func applicationDidFinishLaunching(_ aNotification: Notification) {
-        Defaults.loadFromSupportDir()
+        if NSClassFromString("XCTestCase") != nil { return }
         migrateShowEighthsInMenu()
 
         checkVersion()
@@ -79,12 +72,12 @@ class AppDelegate: NSObject, NSApplicationDelegate {
 
         NotificationCenter.default.addObserver(self, selector: #selector(rebuildMenu), name: .showAdditionalSizesInMenuChanged, object: nil)
 
-        updaterController = SPUStandardUpdaterController(updaterDelegate: nil, userDriverDelegate: self)
+        updatesMenuItem.isHidden = true
         
-        checkAutoCheckForUpdates()
+        
         
         Notification.Name.configImported.onPost(using: { _ in
-            self.checkAutoCheckForUpdates()
+            
             self.statusItem.refreshVisibility()
             self.reloadWindowManagementAfterImport()
         })
@@ -156,10 +149,6 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         AppControlAccess.showNotAllowedAlert(for: app)
     }
 
-    func checkAutoCheckForUpdates() {
-        updaterController.updater.automaticallyChecksForUpdates = Defaults.SUEnableAutomaticChecks.enabled
-    }
-
     func reloadWindowManagementAfterImport() {
         // Preferences can import before Accessibility is granted. The managers
         // will read those settings when accessibilityTrusted() creates them.
@@ -205,7 +194,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         for app in runningApps {
             guard let bundleId = app.bundleIdentifier else { continue }
             if let conflictingAppName = conflictingAppsIds[bundleId] {
-                AlertUtil.oneButtonAlert(question: "Potential window manager conflict: \(conflictingAppName)", text: "Since \(conflictingAppName) might have some overlapping behavior with Rectangle, it's recommended that you either disable or quit \(conflictingAppName).")
+                AlertUtil.oneButtonAlert(question: "Potential window manager conflict: \(conflictingAppName)", text: "Since \(conflictingAppName) might have some overlapping behavior with Orla, it's recommended that you either disable or quit \(conflictingAppName).")
                 break
             }
         }
@@ -259,7 +248,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         let displayNameString = displayNames.joined(separator: "\n")
         
         if !problemBundles.isEmpty {
-            AlertUtil.oneButtonAlert(question: "Known issues with installed applications", text: "\(displayNameString)\n\nThese applications have issues with the drag to screen edge to snap functionality in Rectangle.\n\nYou can either ignore the applications using the menu item in Rectangle, or disable drag to screen edge snapping in Rectangle preferences.")
+            AlertUtil.oneButtonAlert(question: "Known issues with installed applications", text: "\(displayNameString)\n\nThese applications have issues with the drag to screen edge to snap functionality in Orla.\n\nYou can either ignore the applications using the menu item in Orla, or disable drag to screen edge snapping in Orla preferences.")
             Defaults.notifiedOfProblemApps.enabled = true
         }
     }
@@ -320,7 +309,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
     }
     
     @IBAction func checkForUpdates(_ sender: Any) {
-        updaterController.checkForUpdates(sender)
+        return
     }
     
     @IBAction func authorizeAccessibility(_ sender: Any) {
@@ -672,8 +661,8 @@ extension AppDelegate {
                 }
                 let alert = NSAlert()
                 alert.alertStyle = .warning
-                alert.messageText = String(localized: "Allow Rectangle URL action?")
-                alert.informativeText = String(localized: "An external source asked Rectangle to perform \"\(action)\" on app bundle id \"\(bundleId)\". Allow?")
+                alert.messageText = String(localized: "Allow Orla URL action?")
+                alert.informativeText = String(localized: "An external source asked Orla to perform \"\(action)\" on app bundle id \"\(bundleId)\". Allow?")
                 alert.addButton(withTitle: String(localized: "Allow"))
                 alert.addButton(withTitle: String(localized: "Cancel"))
                 NSApp.activate(ignoringOtherApps: true)
@@ -683,7 +672,7 @@ extension AppDelegate {
             for url in urls {
                 guard
                     let components = URLComponents(url: url, resolvingAgainstBaseURL: true),
-                    components.path.isEmpty
+                    components.scheme == "orla-windows", AXIsProcessTrusted(), self.applicationToggle != nil, components.path.isEmpty
                 else {
                     continue
                 }
@@ -716,24 +705,3 @@ extension AppDelegate {
     }
 }
 
-extension AppDelegate: SPUStandardUserDriverDelegate {
-    
-    var supportsGentleScheduledUpdateReminders: Bool {
-        true
-    }
-
-    func standardUserDriverShouldHandleShowingScheduledUpdate(_ update: SUAppcastItem, andInImmediateFocus immediateFocus: Bool) -> Bool {
-        if immediateFocus {
-            return true
-        }
-        
-        self.hasPendingUpdate = true
-        updatesMenuItem.title = String(localized: "Update Available…")
-        return false
-    }
-    
-    func standardUserDriverWillFinishUpdateSession() {
-        self.hasPendingUpdate = false
-        updatesMenuItem.title = String(localized: "Check for Updates…")
-    }
-}

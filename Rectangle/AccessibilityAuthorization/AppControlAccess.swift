@@ -2,7 +2,7 @@
 
 import Cocoa
 
-/// On macOS 27.3 and later, people can let Rectangle control only the apps they
+/// On macOS 27.3 and later, people can let Orla control only the apps they
 /// choose in System & App Protection Override, instead of every app.
 /// AXIsProcessTrusted() is true as soon as one app is allowed.
 enum AppControlAccess {
@@ -30,11 +30,11 @@ enum AppControlAccess {
         return app
     }
 
-    /// Returns false, and says why, when the frontmost app isn't one Rectangle may control.
+    /// Returns false, and says why, when the frontmost app isn't one Orla may control.
     static func allowsFrontmostApp() -> Bool {
         guard let app = frontmostAppNotAllowed(), let bundleIdentifier = app.bundleIdentifier else { return true }
         Logger.log("Not allowed to control \(bundleIdentifier)")
-        // Shown once per app while Rectangle runs, so a declined alert isn't
+        // Shown once per app while Orla runs, so a declined alert isn't
         // repeated on every shortcut.
         if alertedBundleIdentifiers.insert(bundleIdentifier).inserted {
             showNotAllowedAlert(for: app)
@@ -49,8 +49,8 @@ enum AppControlAccess {
     static func showNotAllowedAlert(for app: NSRunningApplication) {
         let appName = app.localizedName ?? app.bundleIdentifier ?? ""
         let alert = NSAlert()
-        alert.messageText = String(localized: "Rectangle isn't allowed to control \(appName)")
-        alert.informativeText = String(localized: "In the System & App Protection Override setting, allow Rectangle to control \(appName)")
+        alert.messageText = String(localized: "Orla isn't allowed to control \(appName)")
+        alert.informativeText = String(localized: "In the System & App Protection Override setting, allow Orla to control \(appName)")
         alert.alertStyle = .warning
         alert.addButton(withTitle: String(localized: "Open System Settings"))
         alert.addButton(withTitle: String(localized: "Cancel"))
@@ -67,7 +67,7 @@ enum AppControlAccess {
     }
 
     /// These constants are new in macOS 27.3. Looking them up at run time lets
-    /// Rectangle build with older SDKs, and they are nil on older versions of macOS.
+    /// Orla build with older SDKs, and they are nil on older versions of macOS.
     private enum Constants {
         static let targetBundleIdentifierKey = symbol("kAXTrustedCheckOptionTargetBundleIdentifier")
         static let allApplications = symbol("kAXTrustedCheckTargetAllApplications")

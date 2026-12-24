@@ -340,7 +340,6 @@ final class BehaviorSettingsViewModel {
     }
     
     func checkForUpdates() {
-        AppDelegate.instance.updaterController?.checkForUpdates(nil)
     }
     
     private func handleDoubleClickTitleBarToggle(_ enabled: Bool) {
