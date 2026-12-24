@@ -194,7 +194,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         for app in runningApps {
             guard let bundleId = app.bundleIdentifier else { continue }
             if let conflictingAppName = conflictingAppsIds[bundleId] {
-                AlertUtil.oneButtonAlert(question: "Potential window manager conflict: \(conflictingAppName)", text: "Since \(conflictingAppName) might have some overlapping behavior with Orla, it's recommended that you either disable or quit \(conflictingAppName).")
+                AlertUtil.oneButtonAlert(question: "Potential window manager conflict: \(conflictingAppName)", text: "Since \(conflictingAppName) might have some overlapping behavior with Windows, it's recommended that you either disable or quit \(conflictingAppName).")
                 break
             }
         }
@@ -248,7 +248,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         let displayNameString = displayNames.joined(separator: "\n")
         
         if !problemBundles.isEmpty {
-            AlertUtil.oneButtonAlert(question: "Known issues with installed applications", text: "\(displayNameString)\n\nThese applications have issues with the drag to screen edge to snap functionality in Orla.\n\nYou can either ignore the applications using the menu item in Orla, or disable drag to screen edge snapping in Orla preferences.")
+            AlertUtil.oneButtonAlert(question: "Known issues with installed applications", text: "\(displayNameString)\n\nThese applications have issues with the drag to screen edge to snap functionality in Windows.\n\nYou can either ignore the applications using the menu item in Windows, or disable drag to screen edge snapping in Windows preferences.")
             Defaults.notifiedOfProblemApps.enabled = true
         }
     }
@@ -661,8 +661,8 @@ extension AppDelegate {
                 }
                 let alert = NSAlert()
                 alert.alertStyle = .warning
-                alert.messageText = String(localized: "Allow Orla URL action?")
-                alert.informativeText = String(localized: "An external source asked Orla to perform \"\(action)\" on app bundle id \"\(bundleId)\". Allow?")
+                alert.messageText = String(localized: "Allow Windows URL action?")
+                alert.informativeText = String(localized: "An external source asked Windows to perform \"\(action)\" on app bundle id \"\(bundleId)\". Allow?")
                 alert.addButton(withTitle: String(localized: "Allow"))
                 alert.addButton(withTitle: String(localized: "Cancel"))
                 NSApp.activate(ignoringOtherApps: true)
@@ -672,7 +672,7 @@ extension AppDelegate {
             for url in urls {
                 guard
                     let components = URLComponents(url: url, resolvingAgainstBaseURL: true),
-                    components.scheme == "orla-windows", AXIsProcessTrusted(), self.applicationToggle != nil, components.path.isEmpty
+                    components.scheme == "janelinhas", AXIsProcessTrusted(), self.applicationToggle != nil, components.path.isEmpty
                 else {
                     continue
                 }

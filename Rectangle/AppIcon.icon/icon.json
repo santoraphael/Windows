@@ -5,7 +5,7 @@
   ],
   "fill": {
     "linear-gradient": [
-      "srgb:0.03000,0.70000,0.65000,1.00000",
+      "srgb:0.13000,0.65000,0.98000,1.00000",
       "srgb:0.06000,0.17000,0.40000,1.00000"
     ]
   },
@@ -14,9 +14,9 @@
       "blur-material": null,
       "layers": [
         {
-          "glass": true,
-          "image-name": "Orla.svg",
-          "name": "Orla"
+          "glass": false,
+          "image-name": "Windows.svg",
+          "name": "Windows"
         }
       ],
       "shadow": {

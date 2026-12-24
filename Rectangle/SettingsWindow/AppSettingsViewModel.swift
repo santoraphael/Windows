@@ -81,7 +81,7 @@ final class AppSettingsViewModel {
         Notification.Name.windowSnapping.post(object: false)
         let savePanel = NSSavePanel()
         savePanel.allowedContentTypes = [.json]
-        savePanel.nameFieldStringValue = "OrlaConfig"
+        savePanel.nameFieldStringValue = "WindowsConfig"
         
         if savePanel.runModal() == .OK, let url = savePanel.url {
             do {

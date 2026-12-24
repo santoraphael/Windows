@@ -40,7 +40,7 @@ enum MacTilingDefaults: String {
             question: String(localized: "Conflict with macOS tiling"),
             text: String(localized: "To adjust macOS tiling, go to System Settings → Desktop & Dock → Windows"),
             buttonOneText: String(localized: "Open System Settings"),
-            buttonTwoText: String(localized: "Disable in Orla"),
+            buttonTwoText: String(localized: "Disable in Windows"),
             buttonThreeText: String(localized: "Dismiss"))
         if answer == .alertFirstButtonReturn { openSystemSettings() }
         if answer == .alertSecondButtonReturn {

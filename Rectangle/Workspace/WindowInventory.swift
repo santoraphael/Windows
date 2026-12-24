@@ -13,7 +13,7 @@ enum ScreenTopologyService {
         let screens = [NSScreen.screens.first].compactMap { $0 } + NSScreen.screens.dropFirst().sorted {
             ($0.frame.minX,$0.frame.minY) < ($1.frame.minX,$1.frame.minY)
         }
-        let aliases = UserDefaults.standard.dictionary(forKey:"orla.alias") as? [String:String] ?? [:]
+        let aliases = UserDefaults.standard.dictionary(forKey:"windows.alias") as? [String:String] ?? [:]
         let ordered = screens.sorted { ($0.frame.minX,$0.frame.minY) < ($1.frame.minX,$1.frame.minY) }
         return Topology(screens:screens.map { screen in
             let number = (screen.deviceDescription[.init("NSScreenNumber")] as? NSNumber)?.uint32Value ?? 0
@@ -105,7 +105,7 @@ final class OperationEpoch {
 final class WindowEvents {
     var changed: (String) -> Void = { _ in }
     private var tokens = [pid_t:AXObserver]()
-    private let queue = DispatchQueue(label:"local.orla.events",qos:.utility)
+    private let queue = DispatchQueue(label:"local.janelinhas.events",qos:.utility)
     private var pending = Set<pid_t>()
     private let names = [kAXWindowCreatedNotification,kAXMovedNotification,kAXResizedNotification,
                          kAXUIElementDestroyedNotification,kAXWindowMiniaturizedNotification,kAXWindowDeminiaturizedNotification]

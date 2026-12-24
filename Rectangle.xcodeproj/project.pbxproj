@@ -22,7 +22,7 @@
 
 /* Begin PBXFileReference section */
 		9821405D22B3ED3600ABFB3F /* ServiceManagement.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ServiceManagement.framework; path = System/Library/Frameworks/ServiceManagement.framework; sourceTree = SDKROOT; };
-		9824700922AF9B7D0037B409 /* Orla.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Orla.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9824700922AF9B7D0037B409 /* Windows.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Windows.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		9824701B22AF9B7E0037B409 /* RectangleTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RectangleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -88,7 +88,7 @@
 		9824700A22AF9B7D0037B409 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				9824700922AF9B7D0037B409 /* Orla.app */,
+				9824700922AF9B7D0037B409 /* Windows.app */,
 				9824701B22AF9B7E0037B409 /* RectangleTests.xctest */,
 			);
 			name = Products;
@@ -117,7 +117,7 @@
 				9877B63929C8AC0E00F02D74 /* MASShortcut */,
 			);
 			productName = Rectangle;
-			productReference = 9824700922AF9B7D0037B409 /* Orla.app */;
+			productReference = 9824700922AF9B7D0037B409 /* Windows.app */;
 			productType = "com.apple.product-type.application";
 		};
 		9824701A22AF9B7E0037B409 /* RectangleTests */ = {
@@ -419,8 +419,8 @@
 				);
 				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
 				MARKETING_VERSION = 0.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = local.orla.windows.debug;
-				PRODUCT_NAME = Orla;
+				PRODUCT_BUNDLE_IDENTIFIER = local.janelinhas.windows.debug;
+				PRODUCT_NAME = Windows;
 				PRODUCT_MODULE_NAME = Rectangle;
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -451,8 +451,8 @@
 				);
 				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
 				MARKETING_VERSION = 0.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = local.orla.windows;
-				PRODUCT_NAME = Orla;
+				PRODUCT_BUNDLE_IDENTIFIER = local.janelinhas.windows;
+				PRODUCT_NAME = Windows;
 				PRODUCT_MODULE_NAME = Rectangle;
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -476,11 +476,11 @@
 					"@loader_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
-				PRODUCT_BUNDLE_IDENTIFIER = local.orla.tests;
+				PRODUCT_BUNDLE_IDENTIFIER = local.janelinhas.tests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SWIFT_VERSION = 5.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Orla.app/Contents/MacOS/Orla";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Windows.app/Contents/MacOS/Windows";
 			};
 			name = Debug;
 		};
@@ -499,11 +499,11 @@
 					"@loader_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
-				PRODUCT_BUNDLE_IDENTIFIER = local.orla.tests;
+				PRODUCT_BUNDLE_IDENTIFIER = local.janelinhas.tests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SWIFT_VERSION = 5.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Orla.app/Contents/MacOS/Orla";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Windows.app/Contents/MacOS/Windows";
 			};
 			name = Release;
 		};

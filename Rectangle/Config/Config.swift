@@ -37,7 +37,7 @@ extension Defaults {
             codableDefaults.removeValue(forKey: footprintAlpha.key)
         }
                 
-        let config = Config(bundleId: "local.orla.windows",
+        let config = Config(bundleId: "local.janelinhas.windows",
                             version: version,
                             shortcuts: shortcuts,
                             defaults: codableDefaults)

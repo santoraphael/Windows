@@ -329,13 +329,13 @@ final class BundleIdentityTests: XCTestCase {
     func testDebugBuildsUseTheirOwnBundleIdentifier() {
         // Keeps a build from Xcode from sharing the installed app's
         // Accessibility permission and preferences.
-        XCTAssertEqual(Bundle.main.bundleIdentifier, "local.orla.windows.debug")
+        XCTAssertEqual(Bundle.main.bundleIdentifier, "local.janelinhas.windows.debug")
     }
 
     func testExportedConfigKeepsTheReleaseBundleIdentifier() throws {
         let json = try XCTUnwrap(Defaults.encoded())
         let config = try XCTUnwrap(Defaults.convert(jsonString: json))
-        XCTAssertEqual(config.bundleId, "local.orla.windows")
+        XCTAssertEqual(config.bundleId, "local.janelinhas.windows")
     }
 }
 

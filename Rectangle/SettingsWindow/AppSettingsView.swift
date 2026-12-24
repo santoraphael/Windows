@@ -36,13 +36,13 @@ struct AppSettingsView: View {
                 Toggle("Hide menu bar icon", isOn: $viewModel.hideMenuBarIcon)
 
                 if viewModel.hideMenuBarIcon {
-                    Text("When the menu bar icon is hidden, relaunch Orla from Finder to open")
+                    Text("When the menu bar icon is hidden, relaunch Windows from Finder to open")
                         .font(.caption)
                         .foregroundColor(.secondary)
                 }
             }
             
-            Text("Orla · \(viewModel.versionString)").foregroundStyle(.secondary)
+            Text("Windows · \(viewModel.versionString)").foregroundStyle(.secondary)
 
             Section {
                 Toggle("Remove keyboard shortcut restrictions", isOn: $viewModel.allowAnyShortcut)

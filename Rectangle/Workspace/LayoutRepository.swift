@@ -21,7 +21,7 @@ struct LibraryFile: Codable {
 
 struct LayoutRepository {
     var directory: URL = FileManager.default.urls(for:.applicationSupportDirectory,in:.userDomainMask)[0]
-        .appendingPathComponent(Bundle.main.bundleIdentifier ?? "local.orla.windows",isDirectory:true)
+        .appendingPathComponent(Bundle.main.bundleIdentifier ?? "local.janelinhas.windows",isDirectory:true)
     func url(_ name: String) -> URL { directory.appendingPathComponent(name+".json") }
     func read(_ path: URL) throws -> LibraryFile {
         let size = try path.resourceValues(forKeys:[.fileSizeKey]).fileSize ?? Int.max

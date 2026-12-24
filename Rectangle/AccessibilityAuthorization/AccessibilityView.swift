@@ -10,7 +10,7 @@ struct AccessibilityView: View {
     
     var body: some View {
         VStack(spacing: 16) {
-            Text("Authorize Orla")
+            Text("Authorize Windows")
                 .font(.system(size: 20, weight: .semibold))
             
             if let appIcon = NSApp.applicationIconImage {
@@ -21,7 +21,7 @@ struct AccessibilityView: View {
                     .cornerRadius(12)
             }
             
-            Text("Orla needs your permission to control your window positions.")
+            Text("Windows needs your permission to control your window positions.")
                 .font(.system(size: 13, weight: .regular))
                 .foregroundColor(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
@@ -44,7 +44,7 @@ struct AccessibilityView: View {
             .controlSize(.large)
             .padding(.horizontal, 20)
             
-            Text("Enable Orla.app")
+            Text("Enable Windows.app")
                 .font(.system(size: 13, weight: .medium))
                 .foregroundColor(.secondary)
                 .padding(.bottom, 8)

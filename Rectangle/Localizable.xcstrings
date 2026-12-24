@@ -200,13 +200,13 @@
         }
       }
     },
-    "“Override System Protections” would let Orla control the windows of all your apps." : {
+    "“Override System Protections” would let Windows control the windows of all your apps." : {
       "comment" : "A note after the macOS 27.3+ System & App Protection Override steps.",
       "localizations" : {
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "如果选择“覆盖系统保护”，Orla 将可以控制您所有应用的窗口。"
+            "value" : "如果选择“覆盖系统保护”，Windows 将可以控制您所有应用的窗口。"
           }
         }
       }
@@ -967,7 +967,7 @@
         }
       }
     },
-    "2. In the Orla menu, select\n\"Use [Application] as Todo App\"" : {
+    "2. In the Windows menu, select\n\"Use [Application] as Todo App\"" : {
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
@@ -979,73 +979,73 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. Al menú Orla, selecciona\n\"Utilitza [Application] com a app Todo\""
+            "value" : "2. Al menú Windows, selecciona\n\"Utilitza [Application] com a app Todo\""
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. Al menú Orla, selecciona\n\"Utilitza [Application] com a app Todo\""
+            "value" : "2. Al menú Windows, selecciona\n\"Utilitza [Application] com a app Todo\""
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. V Orla menu, zvolte\n\"Vybrat [Application] jako Todo aplikaci\""
+            "value" : "2. V Windows menu, zvolte\n\"Vybrat [Application] jako Todo aplikaci\""
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. Wähle \n\"Verwende [Application] als To-do-Anwendung\" im Orla-Menü."
+            "value" : "2. Wähle \n\"Verwende [Application] als To-do-Anwendung\" im Windows-Menü."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. In the Orla menu, select\n\"Use [Application] as Todo App\""
+            "value" : "2. In the Windows menu, select\n\"Use [Application] as Todo App\""
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. En el menú de Orla, selecciona\n\"Usar [Aplicación] como aplicación 'Todo'\""
+            "value" : "2. En el menú de Windows, selecciona\n\"Usar [Aplicación] como aplicación 'Todo'\""
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. En el menú de Orla, selecciona\n\"Usar [Aplicación] como aplicación 'Todo'\""
+            "value" : "2. En el menú de Windows, selecciona\n\"Usar [Aplicación] como aplicación 'Todo'\""
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. در منوی Orla، گزینهٔ\n«استفاده از [برنامه] به‌عنوان برنامهٔ Todo» را انتخاب کنید"
+            "value" : "2. در منوی Windows، گزینهٔ\n«استفاده از [برنامه] به‌عنوان برنامهٔ Todo» را انتخاب کنید"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. Dans le menu de Orla, sélectionner\n« Utiliser [Application] comme App Todo »"
+            "value" : "2. Dans le menu de Windows, sélectionner\n« Utiliser [Application] comme App Todo »"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. Orla मेन्यू में चुनें\n\"[ऐप्लिकेशन] को टूडू ऐप के रूप में उपयोग करें\""
+            "value" : "2. Windows मेन्यू में चुनें\n\"[ऐप्लिकेशन] को टूडू ऐप के रूप में उपयोग करें\""
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. Di Menu Orla, pilih\n\"Gunakan [Application] sebagai Aplikasi Todo\""
+            "value" : "2. Di Menu Windows, pilih\n\"Gunakan [Application] sebagai Aplikasi Todo\""
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. Nel menu di Orla, seleziona \n\"Usa [Applicazione] come applicazione in evidenza\""
+            "value" : "2. Nel menu di Windows, seleziona \n\"Usa [Applicazione] come applicazione in evidenza\""
           }
         },
         "ja" : {
@@ -1057,103 +1057,103 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. Orla 메뉴에서, \n\"[Application]을 Todo 앱으로 사용\" 메뉴를 클릭합니다"
+            "value" : "2. Windows 메뉴에서, \n\"[Application]을 Todo 앱으로 사용\" 메뉴를 클릭합니다"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "„Orla“ meniu pasirinkite „Naudoti [Programą] kaip Todo programą“"
+            "value" : "„Windows“ meniu pasirinkite „Naudoti [Programą] kaip Todo programą“"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. I Orla-menyen: velg\n\"Bruk [Program] som Gjøreliste-program\""
+            "value" : "2. I Windows-menyen: velg\n\"Bruk [Program] som Gjøreliste-program\""
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. In the Orla menu, select\n\"Use [Application] as Todo App\""
+            "value" : "2. In the Windows menu, select\n\"Use [Application] as Todo App\""
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. I Orla-menyen: vel\n\"Bruk [Program] som Gjereliste-program\""
+            "value" : "2. I Windows-menyen: vel\n\"Bruk [Program] som Gjereliste-program\""
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. In the Orla menu, select\n\"Use [Application] as Todo App\""
+            "value" : "2. In the Windows menu, select\n\"Use [Application] as Todo App\""
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. No menu do Orla, selecione\n\"Usar [app] como app de tarefas\""
+            "value" : "2. No menu do Windows, selecione\n\"Usar [app] como app de tarefas\""
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. In the Orla menu, select\n\"Use [Application] as Todo App\""
+            "value" : "2. In the Windows menu, select\n\"Use [Application] as Todo App\""
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. În meniul Orla, selectează\n\"Folosește [Application] ca și Todo App\""
+            "value" : "2. În meniul Windows, selectează\n\"Folosește [Application] ca și Todo App\""
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. В меню Orla выберите\n«Использовать [Приложение] как список дел»"
+            "value" : "2. В меню Windows выберите\n«Использовать [Приложение] как список дел»"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. V Orla menu, zvoľ\n\"Použiť [Aplikácia] ako Todo aplikáciu\""
+            "value" : "2. V Windows menu, zvoľ\n\"Použiť [Aplikácia] ako Todo aplikáciu\""
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. I Orla-menyn, välj\n\"Använd [Applikation] som Att göra-app\""
+            "value" : "2. I Windows-menyn, välj\n\"Använd [Applikation] som Att göra-app\""
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. Orla menüsünde \n\"[Uygulama Adı]nı Todo App olarak kullan\" seçeneğini seçin"
+            "value" : "2. Windows menüsünde \n\"[Uygulama Adı]nı Todo App olarak kullan\" seçeneğini seçin"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. У меню Orla виберіть\n«Використовувати [Програма] як список справ»"
+            "value" : "2. У меню Windows виберіть\n«Використовувати [Програма] як список справ»"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2. Trên menu của Orla, chọn\n\"Sử dụng [Ứng dụng] làm ứng dụng Todo\""
+            "value" : "2. Trên menu của Windows, chọn\n\"Sử dụng [Ứng dụng] làm ứng dụng Todo\""
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "⒉在 Orla 菜单中，选择\n“使用［应用］作为待办应用”"
+            "value" : "⒉在 Windows 菜单中，选择\n“使用［应用］作为待办应用”"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "⒉ 在 Orla 選單中，選擇\n「使用［應用程式］作為待辦應用程式」"
+            "value" : "⒉ 在 Windows 選單中，選擇\n「使用［應用程式］作為待辦應用程式」"
           }
         },
         "zh-Hant-HK" : {
@@ -1164,85 +1164,85 @@
         }
       }
     },
-    "3. In the Orla menu, enable Todo Mode." : {
+    "3. In the Windows menu, enable Todo Mode." : {
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. في قائمة Orla ، قم بتمكين Todo Mode"
+            "value" : "3. في قائمة Windows ، قم بتمكين Todo Mode"
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. Al menú Orla, habilita el mode Todo."
+            "value" : "3. Al menú Windows, habilita el mode Todo."
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. Al menú Orla, habilita el mode Todo."
+            "value" : "3. Al menú Windows, habilita el mode Todo."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. Zapněte Todo mód v Orla menu."
+            "value" : "3. Zapněte Todo mód v Windows menu."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. Aktiviere den To-do-Modus im Orla-Menü."
+            "value" : "3. Aktiviere den To-do-Modus im Windows-Menü."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. In the Orla menu, enable Todo Mode."
+            "value" : "3. In the Windows menu, enable Todo Mode."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. En el menú de Orla, activa el modo Todo."
+            "value" : "3. En el menú de Windows, activa el modo Todo."
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. En el menú de Orla, activa el modo Todo."
+            "value" : "3. En el menú de Windows, activa el modo Todo."
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. در منوی Orla، حالت Todo را فعال کنید."
+            "value" : "3. در منوی Windows، حالت Todo را فعال کنید."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. Dans le menu de Orla, activer le mode Todo."
+            "value" : "3. Dans le menu de Windows, activer le mode Todo."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. Orla मेन्यू में टूडू मोड सक्षम करें।"
+            "value" : "3. Windows मेन्यू में टूडू मोड सक्षम करें।"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. Di Menu Orla, Aktifkan mode Todo."
+            "value" : "3. Di Menu Windows, Aktifkan mode Todo."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. Nel menu di Orla, attiva modalità In evidenza"
+            "value" : "3. Nel menu di Windows, attiva modalità In evidenza"
           }
         },
         "ja" : {
@@ -1254,103 +1254,103 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. Orla 메뉴에서, Todo 모드를 켭니다"
+            "value" : "3. Windows 메뉴에서, Todo 모드를 켭니다"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. „Orla“ meniu įjunkite Todo režimą."
+            "value" : "3. „Windows“ meniu įjunkite Todo režimą."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. I Orla-menyen: aktiver Gjøreliste-modus."
+            "value" : "3. I Windows-menyen: aktiver Gjøreliste-modus."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. In the Orla menu, enable Todo Mode."
+            "value" : "3. In the Windows menu, enable Todo Mode."
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. I Orla-menyen: aktiver Gjereliste-modus."
+            "value" : "3. I Windows-menyen: aktiver Gjereliste-modus."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. In the Orla menu, enable Todo Mode."
+            "value" : "3. In the Windows menu, enable Todo Mode."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. No menu do Orla, ative o Modo Tarefas."
+            "value" : "3. No menu do Windows, ative o Modo Tarefas."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. In the Orla menu, enable Todo Mode."
+            "value" : "3. In the Windows menu, enable Todo Mode."
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. Activează modul Todo în meniul Orla."
+            "value" : "3. Activează modul Todo în meniul Windows."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. В меню Orla выберите «Включить режим списка дел»."
+            "value" : "3. В меню Windows выберите «Включить режим списка дел»."
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. Zapni Todo režim v Orla menu."
+            "value" : "3. Zapni Todo režim v Windows menu."
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. I Orla-menyn, aktivera Att göra-läge."
+            "value" : "3. I Windows-menyn, aktivera Att göra-läge."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. Orla menüsünde,  Todo Modunu aktif edin."
+            "value" : "3. Windows menüsünde,  Todo Modunu aktif edin."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. У меню Orla виберіть «Увімкнути режим списку справ»."
+            "value" : "3. У меню Windows виберіть «Увімкнути режим списку справ»."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3. Trên menu của Orla, bật chế độ Todo."
+            "value" : "3. Trên menu của Windows, bật chế độ Todo."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "⒊在 Orla 菜单中，启用待办模式"
+            "value" : "⒊在 Windows 菜单中，启用待办模式"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "⒊ 在 Orla 選單中，啟用待辦模式。"
+            "value" : "⒊ 在 Windows 選單中，啟用待辦模式。"
           }
         },
         "zh-Hant-HK" : {
@@ -2009,7 +2009,7 @@
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Apie Orla"
+            "value" : "Apie Windows"
           }
         },
         "nb" : {
@@ -2033,7 +2033,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O Orla"
+            "value" : "O Windows"
           }
         },
         "pt-BR" : {
@@ -2110,7 +2110,7 @@
         }
       }
     },
-    "About Orla" : {
+    "About Windows" : {
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
@@ -2122,73 +2122,73 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quant a Orla"
+            "value" : "Quant a Windows"
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quant a Orla"
+            "value" : "Quant a Windows"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O aplikaci Orla"
+            "value" : "O aplikaci Windows"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Über Orla"
+            "value" : "Über Windows"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "About Orla"
+            "value" : "About Windows"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Acerca de Orla"
+            "value" : "Acerca de Windows"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Acerca de Orla"
+            "value" : "Acerca de Windows"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "دربارهٔ Orla"
+            "value" : "دربارهٔ Windows"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "À propos de Orla"
+            "value" : "À propos de Windows"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla के बारे में"
+            "value" : "Windows के बारे में"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tentang Orla"
+            "value" : "Tentang Windows"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Informazioni su Orla"
+            "value" : "Informazioni su Windows"
           }
         },
         "ja" : {
@@ -2200,103 +2200,103 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 정보"
+            "value" : "Windows 정보"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Apie Orla"
+            "value" : "Apie Windows"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Om Orla"
+            "value" : "Om Windows"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Over Orla"
+            "value" : "Over Windows"
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Om Orla"
+            "value" : "Om Windows"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O Orla"
+            "value" : "O Windows"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sobre o Orla"
+            "value" : "Sobre o Windows"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sobre o Orla"
+            "value" : "Sobre o Windows"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Despre Orla"
+            "value" : "Despre Windows"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "О приложении «Orla»"
+            "value" : "О приложении «Windows»"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O aplikácii Orla"
+            "value" : "O aplikácii Windows"
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Om Orla"
+            "value" : "Om Windows"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla Hakkında"
+            "value" : "Windows Hakkında"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Про програму «Orla»"
+            "value" : "Про програму «Windows»"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Giới thiệu Orla"
+            "value" : "Giới thiệu Windows"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "关于 Orla"
+            "value" : "关于 Windows"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "關於 Orla"
+            "value" : "關於 Windows"
           }
         },
         "zh-Hant-HK" : {
@@ -2579,55 +2579,55 @@
         }
       }
     },
-    "After Orla maximizes or almost maximizes a window, executing the same action again moves the window back to its previous size and position." : {
+    "After Windows maximizes or almost maximizes a window, executing the same action again moves the window back to its previous size and position." : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "After Orla maximizes or almost maximizes a window, executing the same action again moves the window back to its previous size and position."
+            "value" : "After Windows maximizes or almost maximizes a window, executing the same action again moves the window back to its previous size and position."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Después de que Orla maximice o casi maximice una ventana, repetir la misma acción la devuelve a su tamaño y posición anteriores."
+            "value" : "Después de que Windows maximice o casi maximice una ventana, repetir la misma acción la devuelve a su tamaño y posición anteriores."
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Después de que Orla maximice o casi maximice una ventana, repetir la misma acción la devuelve a su tamaño y posición anteriores."
+            "value" : "Después de que Windows maximice o casi maximice una ventana, repetir la misma acción la devuelve a su tamaño y posición anteriores."
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "پس از اینکه Orla پنجره‌ای را بیشینه یا تقریباً بیشینه کرد، اجرای دوبارهٔ همان عمل پنجره را به اندازه و موقعیت قبلی‌اش بازمی‌گرداند."
+            "value" : "پس از اینکه Windows پنجره‌ای را بیشینه یا تقریباً بیشینه کرد، اجرای دوبارهٔ همان عمل پنجره را به اندازه و موقعیت قبلی‌اش بازمی‌گرداند."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla द्वारा किसी विंडो को मैक्सिमाइज़ या लगभग मैक्सिमाइज़ करने के बाद, वही क्रिया फिर से करने पर विंडो अपने पिछले आकार और स्थिति में लौट आती है।"
+            "value" : "Windows द्वारा किसी विंडो को मैक्सिमाइज़ या लगभग मैक्सिमाइज़ करने के बाद, वही क्रिया फिर से करने पर विंडो अपने पिछले आकार और स्थिति में लौट आती है।"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dopo che Orla ha massimizzato o quasi massimizzato una finestra, ripetere la stessa azione riporta la finestra alla dimensione e alla posizione precedenti."
+            "value" : "Dopo che Windows ha massimizzato o quasi massimizzato una finestra, ripetere la stessa azione riporta la finestra alla dimensione e alla posizione precedenti."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla でウインドウを最大化またはほぼ最大化したあと、同じ操作をもう一度実行すると前のサイズと位置に戻します。"
+            "value" : "Windows でウインドウを最大化またはほぼ最大化したあと、同じ操作をもう一度実行すると前のサイズと位置に戻します。"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Depois que o Orla maximiza ou quase maximiza uma janela, executar a mesma ação novamente devolve a janela ao tamanho e à posição anteriores."
+            "value" : "Depois que o Windows maximiza ou quase maximiza uma janela, executar a mesma ação novamente devolve a janela ao tamanho e à posição anteriores."
           }
         },
         "ru" : {
@@ -2639,7 +2639,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla bir pencereyi büyüttükten ya da neredeyse büyüttükten sonra aynı işlemi tekrar yapmak pencereyi önceki boyutuna ve konumuna geri getirir."
+            "value" : "Windows bir pencereyi büyüttükten ya da neredeyse büyüttükten sonra aynı işlemi tekrar yapmak pencereyi önceki boyutuna ve konumuna geri getirir."
           }
         },
         "uk" : {
@@ -2651,13 +2651,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 将窗口最大化或接近最大化后，再次执行同一操作会将窗口恢复到之前的大小和位置。"
+            "value" : "Windows 将窗口最大化或接近最大化后，再次执行同一操作会将窗口恢复到之前的大小和位置。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 將視窗放到最大或近乎放到最大後，再次執行相同的動作會將視窗復原至先前的大小與位置。"
+            "value" : "Windows 將視窗放到最大或近乎放到最大後，再次執行相同的動作會將視窗復原至先前的大小與位置。"
           }
         }
       }
@@ -2740,48 +2740,48 @@
         }
       }
     },
-    "Allow Orla URL action?" : {
+    "Allow Windows URL action?" : {
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "¿Permitir la acción de URL de Orla?"
+            "value" : "¿Permitir la acción de URL de Windows?"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "¿Permitir la acción de URL de Orla?"
+            "value" : "¿Permitir la acción de URL de Windows?"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "اجازهٔ اجرای فرمان URL به Orla داده شود؟"
+            "value" : "اجازهٔ اجرای فرمان URL به Windows داده شود؟"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla URL क्रिया की अनुमति दें?"
+            "value" : "Windows URL क्रिया की अनुमति दें?"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Consentire l'azione URL di Orla?"
+            "value" : "Consentire l'azione URL di Windows?"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla の URL アクションを許可しますか？"
+            "value" : "Windows の URL アクションを許可しますか？"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Permitir ação de URL do Orla?"
+            "value" : "Permitir ação de URL do Windows?"
           }
         },
         "ru" : {
@@ -2793,7 +2793,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla URL işlemine izin verilsin mi?"
+            "value" : "Windows URL işlemine izin verilsin mi?"
           }
         },
         "uk" : {
@@ -2805,13 +2805,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "允许 Orla 执行 URL 操作？"
+            "value" : "允许 Windows 执行 URL 操作？"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "是否允許 Orla 執行 URL 動作？"
+            "value" : "是否允許 Windows 執行 URL 動作？"
           }
         }
       }
@@ -3106,56 +3106,56 @@
         }
       }
     },
-    "An external source asked Orla to perform \"%@\" on app bundle id \"%@\". Allow?" : {
+    "An external source asked Windows to perform \"%@\" on app bundle id \"%@\". Allow?" : {
       "comment" : "The text in the alert that appears when the user is not currently using the app. The argument is the string “ignore-app” or the string “unignore-app”.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "An external source asked Orla to perform \"%1$@\" on app bundle id \"%2$@\". Allow?"
+            "value" : "An external source asked Windows to perform \"%1$@\" on app bundle id \"%2$@\". Allow?"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Una fuente externa ha pedido a Orla que ejecute \"%1$@\" en la app con identificador de paquete \"%2$@\". ¿Permitirlo?"
+            "value" : "Una fuente externa ha pedido a Windows que ejecute \"%1$@\" en la app con identificador de paquete \"%2$@\". ¿Permitirlo?"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Una fuente externa ha pedido a Orla que ejecute \"%1$@\" en la app con identificador de paquete \"%2$@\". ¿Permitirlo?"
+            "value" : "Una fuente externa ha pedido a Windows que ejecute \"%1$@\" en la app con identificador de paquete \"%2$@\". ¿Permitirlo?"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "یک منبع خارجی از Orla درخواست کرده است تا «%1$@» را روی شناسهٔ بستهٔ برنامهٔ «%2$@» اجرا کند. اجازه می‌دهید؟"
+            "value" : "یک منبع خارجی از Windows درخواست کرده است تا «%1$@» را روی شناسهٔ بستهٔ برنامهٔ «%2$@» اجرا کند. اجازه می‌دهید؟"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "एक बाहरी स्रोत ने Orla से ऐप बंडल आईडी \"%2$@\" पर \"%1$@\" करने को कहा है। अनुमति दें?"
+            "value" : "एक बाहरी स्रोत ने Windows से ऐप बंडल आईडी \"%2$@\" पर \"%1$@\" करने को कहा है। अनुमति दें?"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Una fonte esterna ha chiesto a Orla di eseguire \"%1$@\" sull'app con bundle id \"%2$@\". Consentire?"
+            "value" : "Una fonte esterna ha chiesto a Windows di eseguire \"%1$@\" sull'app con bundle id \"%2$@\". Consentire?"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "外部から Orla に対して、アプリ（バンドル ID: \"%2$@\"）で「%1$@」を実行するよう要求がありました。許可しますか？"
+            "value" : "外部から Windows に対して、アプリ（バンドル ID: \"%2$@\"）で「%1$@」を実行するよう要求がありました。許可しますか？"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uma fonte externa pediu ao Orla para executar \"%1$@\" no app com bundle ID \"%2$@\". Permitir?"
+            "value" : "Uma fonte externa pediu ao Windows para executar \"%1$@\" no app com bundle ID \"%2$@\". Permitir?"
           }
         },
         "ru" : {
@@ -3167,7 +3167,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Harici bir kaynak, Orla'dan \"%2$@\" paket kimlikli uygulamada \"%1$@\" işlemini yapmasını istedi. İzin verilsin mi?"
+            "value" : "Harici bir kaynak, Windows'dan \"%2$@\" paket kimlikli uygulamada \"%1$@\" işlemini yapmasını istedi. İzin verilsin mi?"
           }
         },
         "uk" : {
@@ -3179,13 +3179,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "外部来源请求 Orla 对包标识符为“%2$@”的应用执行“%1$@”操作。是否允许？"
+            "value" : "外部来源请求 Windows 对包标识符为“%2$@”的应用执行“%1$@”操作。是否允许？"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "外部來源請求 Orla 執行「%@」動作，目標應用程式的套件識別碼為「%@」。是否允許？"
+            "value" : "外部來源請求 Windows 執行「%@」動作，目標應用程式的套件識別碼為「%@」。是否允許？"
           }
         }
       }
@@ -3621,7 +3621,7 @@
         }
       }
     },
-    "Authorize Orla" : {
+    "Authorize Windows" : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -3632,79 +3632,79 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autoritza Orla"
+            "value" : "Autoritza Windows"
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autoritza Orla"
+            "value" : "Autoritza Windows"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autorizovat Orla"
+            "value" : "Autorizovat Windows"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla autorisieren"
+            "value" : "Windows autorisieren"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Authorize Orla"
+            "value" : "Authorize Windows"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Authorise Orla"
+            "value" : "Authorise Windows"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autorizar Orla"
+            "value" : "Autorizar Windows"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autorizar Orla"
+            "value" : "Autorizar Windows"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "تأیید مجوز Orla"
+            "value" : "تأیید مجوز Windows"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autoriser Orla"
+            "value" : "Autoriser Windows"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla को अधिकृत करें"
+            "value" : "Windows को अधिकृत करें"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Izinkan Orla"
+            "value" : "Izinkan Windows"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autorizza Orla"
+            "value" : "Autorizza Windows"
           }
         },
         "ja" : {
@@ -3716,103 +3716,103 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 승인"
+            "value" : "Windows 승인"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Suteikti Orla prieigą"
+            "value" : "Suteikti Windows prieigą"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autoriser Orla"
+            "value" : "Autoriser Windows"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla toestemming geven"
+            "value" : "Windows toestemming geven"
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autoriser Orla"
+            "value" : "Autoriser Windows"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autoryzacja Orla"
+            "value" : "Autoryzacja Windows"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autorizar o Orla"
+            "value" : "Autorizar o Windows"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autorizar Orla"
+            "value" : "Autorizar Windows"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autorizare Orla"
+            "value" : "Autorizare Windows"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Разрешите доступ для Orla"
+            "value" : "Разрешите доступ для Windows"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Povoliť Orla"
+            "value" : "Povoliť Windows"
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Auktorisera Orla"
+            "value" : "Auktorisera Windows"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla'ı Yetkilendir"
+            "value" : "Windows'ı Yetkilendir"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Надайте Orla доступ"
+            "value" : "Надайте Windows доступ"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cấp phép cho Orla"
+            "value" : "Cấp phép cho Windows"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "授权 Orla"
+            "value" : "授权 Windows"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "授權 Orla"
+            "value" : "授權 Windows"
           }
         },
         "zh-Hant-HK" : {
@@ -9537,13 +9537,13 @@
         }
       }
     },
-    "Click + to add the apps whose windows you want Orla to move and resize, then click Done." : {
+    "Click + to add the apps whose windows you want Windows to move and resize, then click Done." : {
       "comment" : "Step 3 in the macOS 27.3+ System & App Protection Override process.",
       "localizations" : {
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "点按 +，添加您希望由 Orla 移动窗口并调整窗口大小的应用，然后点按“完成”。"
+            "value" : "点按 +，添加您希望由 Windows 移动窗口并调整窗口大小的应用，然后点按“完成”。"
           }
         }
       }
@@ -9938,7 +9938,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "macOS и Orla мешают друг другу"
+            "value" : "macOS и Windows мешают друг другу"
           }
         },
         "sk" : {
@@ -9956,7 +9956,7 @@
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "macOS і Orla заважають одне одному"
+            "value" : "macOS і Windows заважають одне одному"
           }
         },
         "vi" : {
@@ -12817,55 +12817,55 @@
         }
       }
     },
-    "Disable in Orla" : {
+    "Disable in Windows" : {
       "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "In Orla deaktivieren"
+            "value" : "In Windows deaktivieren"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Disable in Orla"
+            "value" : "Disable in Windows"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Desactivar en Orla"
+            "value" : "Desactivar en Windows"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Desactivar en Orla"
+            "value" : "Desactivar en Windows"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "غیرفعال‌سازی در Orla"
+            "value" : "غیرفعال‌سازی در Windows"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla में अक्षम करें"
+            "value" : "Windows में अक्षम करें"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Disattiva in Orla"
+            "value" : "Disattiva in Windows"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 側を無効化"
+            "value" : "Windows 側を無効化"
           }
         },
         "ko" : {
@@ -12877,49 +12877,49 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Desativar no Orla"
+            "value" : "Desativar no Windows"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Выключить в Orla"
+            "value" : "Выключить в Windows"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vypnúť v Orla"
+            "value" : "Vypnúť v Windows"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla'da kapat"
+            "value" : "Windows'da kapat"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Вимкнути в Orla"
+            "value" : "Вимкнути в Windows"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vô hiệu hóa trong Orla"
+            "value" : "Vô hiệu hóa trong Windows"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在 Orla 中禁用"
+            "value" : "在 Windows 中禁用"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在 Orla 中停用"
+            "value" : "在 Windows 中停用"
           }
         }
       }
@@ -13681,55 +13681,55 @@
         }
       }
     },
-    "Drag to screen edge tiling is enabled in both Orla and macOS." : {
+    "Drag to screen edge tiling is enabled in both Windows and macOS." : {
       "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Das Ziehen zum Bildschirmrand für das Anordnen von Fenstern ist sowohl in Orla als auch in den macOS Systemeinstellungen aktiviert."
+            "value" : "Das Ziehen zum Bildschirmrand für das Anordnen von Fenstern ist sowohl in Windows als auch in den macOS Systemeinstellungen aktiviert."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Drag to screen edge tiling is enabled in both Orla and macOS."
+            "value" : "Drag to screen edge tiling is enabled in both Windows and macOS."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El mosaico al arrastrar al borde de la pantalla está activado tanto en Orla como en macOS."
+            "value" : "El mosaico al arrastrar al borde de la pantalla está activado tanto en Windows como en macOS."
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El mosaico al arrastrar al borde de la pantalla está activado tanto en Orla como en macOS."
+            "value" : "El mosaico al arrastrar al borde de la pantalla está activado tanto en Windows como en macOS."
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "چیدمان کاشی‌وار با کشیدن به لبهٔ نمایشگر در هر دو برنامهٔ Orla و macOS فعال است."
+            "value" : "چیدمان کاشی‌وار با کشیدن به لبهٔ نمایشگر در هر دو برنامهٔ Windows و macOS فعال است."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "स्क्रीन के किनारे पर ड्रैग करके टाइलिंग Orla और macOS दोनों में सक्षम है।"
+            "value" : "स्क्रीन के किनारे पर ड्रैग करके टाइलिंग Windows और macOS दोनों में सक्षम है।"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L'affiancamento trascinando sul bordo dello schermo è attivo sia in Orla sia in macOS."
+            "value" : "L'affiancamento trascinando sul bordo dello schermo è attivo sia in Windows sia in macOS."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\"画面の端にドラッグしてタイル表示\"が、Orla と macOS の両方で有効になっています。"
+            "value" : "\"画面の端にドラッグしてタイル表示\"が、Windows と macOS の両方で有効になっています。"
           }
         },
         "ko" : {
@@ -13741,7 +13741,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A organização lado a lado ao arrastar para a borda da tela está ativada no Orla e no macOS."
+            "value" : "A organização lado a lado ao arrastar para a borda da tela está ativada no Windows e no macOS."
           }
         },
         "ru" : {
@@ -13753,13 +13753,13 @@
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Potiahnutie na okraj obrazovky je zapnuté v Orla aj macOS."
+            "value" : "Potiahnutie na okraj obrazovky je zapnuté v Windows aj macOS."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ekran kenarına sürükleyerek döşeme hem Orla'da hem macOS'ta açık."
+            "value" : "Ekran kenarına sürükleyerek döşeme hem Windows'da hem macOS'ta açık."
           }
         },
         "uk" : {
@@ -13771,19 +13771,19 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tính năng kéo để ghép cạnh màn hình được bật trong cả Orla và macOS."
+            "value" : "Tính năng kéo để ghép cạnh màn hình được bật trong cả Windows và macOS."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在 Orla 和 macOS 中都启用了拖移窗口至屏幕边缘实现平铺。"
+            "value" : "在 Windows 和 macOS 中都启用了拖移窗口至屏幕边缘实现平铺。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 和 macOS 都已啟用拖移視窗至螢幕邊緣來並排視窗的功能。"
+            "value" : "Windows 和 macOS 都已啟用拖移視窗至螢幕邊緣來並排視窗的功能。"
           }
         }
       }
@@ -14080,210 +14080,210 @@
         }
       }
     },
-    "Enable Orla in System Settings → Privacy & Security → Screen & System Audio Recording." : {
-      "comment" : "Alert text for enabling Screen Recording for Orla.",
+    "Enable Windows in System Settings → Privacy & Security → Screen & System Audio Recording." : {
+      "comment" : "Alert text for enabling Screen Recording for Windows.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Activa Orla en Ajustes del Sistema → Privacidad y seguridad → Grabación de pantalla y audio del sistema."
+            "value" : "Activa Windows en Ajustes del Sistema → Privacidad y seguridad → Grabación de pantalla y audio del sistema."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla'ı Sistem Ayarları → Gizlilik ve Güvenlik → Ekran ve Sistem Sesi Kaydı bölümünde etkinleştirin."
+            "value" : "Windows'ı Sistem Ayarları → Gizlilik ve Güvenlik → Ekran ve Sistem Sesi Kaydı bölümünde etkinleştirin."
           }
         }
       }
     },
-    "Enable Orla.app" : {
+    "Enable Windows.app" : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "تحقق من Orla.app"
+            "value" : "تحقق من Windows.app"
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Comprova Orla.app"
+            "value" : "Comprova Windows.app"
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Comprova Orla.app"
+            "value" : "Comprova Windows.app"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zkontrolovat Orla.app"
+            "value" : "Zkontrolovat Windows.app"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla.app prüfen"
+            "value" : "Windows.app prüfen"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Enable Orla.app"
+            "value" : "Enable Windows.app"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Activa Orla.app"
+            "value" : "Activa Windows.app"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Activa Orla.app"
+            "value" : "Activa Windows.app"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "فعال‌سازی Orla.app"
+            "value" : "فعال‌سازی Windows.app"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vérifier Orla.app"
+            "value" : "Vérifier Windows.app"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla.app सक्षम करें"
+            "value" : "Windows.app सक्षम करें"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Periksa Orla.app"
+            "value" : "Periksa Windows.app"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Controlla Orla.app"
+            "value" : "Controlla Windows.app"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla.appを確認してください"
+            "value" : "Windows.appを確認してください"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla.app 확인하기"
+            "value" : "Windows.app 확인하기"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Patikrinkite failą Orla.app."
+            "value" : "Patikrinkite failą Windows.app."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sjekk Orla.app"
+            "value" : "Sjekk Windows.app"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Controleer Orla.app"
+            "value" : "Controleer Windows.app"
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sjekk Orla.app"
+            "value" : "Sjekk Windows.app"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sprawdź Orla.app."
+            "value" : "Sprawdź Windows.app."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ative o Orla.app"
+            "value" : "Ative o Windows.app"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Verificar Orla.app"
+            "value" : "Verificar Windows.app"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Verifică Orla.app"
+            "value" : "Verifică Windows.app"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Включите Orla.app в списке"
+            "value" : "Включите Windows.app в списке"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skontrolovať Orla.app"
+            "value" : "Skontrolovať Windows.app"
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kontrollera Orla.app"
+            "value" : "Kontrollera Windows.app"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla.app'ı işaretleyerek izin verin"
+            "value" : "Windows.app'ı işaretleyerek izin verin"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Увімкніть Orla.app у списку"
+            "value" : "Увімкніть Windows.app у списку"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bật Orla.app"
+            "value" : "Bật Windows.app"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "启用 Orla.app"
+            "value" : "启用 Windows.app"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "啟用 Orla.app"
+            "value" : "啟用 Windows.app"
           }
         },
         "zh-Hant-HK" : {
@@ -14294,20 +14294,20 @@
         }
       }
     },
-    "Enable Screen Recording for Orla" : {
-      "comment" : "Alert title when the user has denied access to Screen Recording for Orla.",
+    "Enable Screen Recording for Windows" : {
+      "comment" : "Alert title when the user has denied access to Screen Recording for Windows.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Activa la grabación de pantalla para Orla"
+            "value" : "Activa la grabación de pantalla para Windows"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla için Ekran Kaydını Etkinleştir"
+            "value" : "Windows için Ekran Kaydını Etkinleştir"
           }
         }
       }
@@ -20035,7 +20035,7 @@
         }
       }
     },
-    "Hide Orla" : {
+    "Hide Windows" : {
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
@@ -20047,73 +20047,73 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Amaga Orla"
+            "value" : "Amaga Windows"
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Amaga Orla"
+            "value" : "Amaga Windows"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skrýt Orla"
+            "value" : "Skrýt Windows"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla ausblenden"
+            "value" : "Windows ausblenden"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hide Orla"
+            "value" : "Hide Windows"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ocultar Orla"
+            "value" : "Ocultar Windows"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ocultar Orla"
+            "value" : "Ocultar Windows"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "پنهان کردن Orla"
+            "value" : "پنهان کردن Windows"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Masquer Orla"
+            "value" : "Masquer Windows"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla छिपाएँ"
+            "value" : "Windows छिपाएँ"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sembunyikan Orla"
+            "value" : "Sembunyikan Windows"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nascondi Orla"
+            "value" : "Nascondi Windows"
           }
         },
         "ja" : {
@@ -20125,103 +20125,103 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 가리기"
+            "value" : "Windows 가리기"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Slėpti Orla"
+            "value" : "Slėpti Windows"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skjul Orla"
+            "value" : "Skjul Windows"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Verberg Orla"
+            "value" : "Verberg Windows"
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gøym Orla"
+            "value" : "Gøym Windows"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ukryj Orla"
+            "value" : "Ukryj Windows"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ocultar Orla"
+            "value" : "Ocultar Windows"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ocultar Orla"
+            "value" : "Ocultar Windows"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ascunde Orla"
+            "value" : "Ascunde Windows"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Скрыть Orla"
+            "value" : "Скрыть Windows"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skryť Orla"
+            "value" : "Skryť Windows"
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dölj Orla"
+            "value" : "Dölj Windows"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla'ı Gizle"
+            "value" : "Windows'ı Gizle"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сховати Orla"
+            "value" : "Сховати Windows"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ẩn Orla"
+            "value" : "Ẩn Windows"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "隐藏 Orla"
+            "value" : "隐藏 Windows"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "隱藏 Orla"
+            "value" : "隱藏 Windows"
           }
         },
         "zh-Hant-HK" : {
@@ -21774,54 +21774,54 @@
         }
       }
     },
-    "In System Settings, go to Privacy & Security → System & App Protection Override, click +, and choose Orla from the menu. If it isn't there, find it in your Applications folder." : {
+    "In System Settings, go to Privacy & Security → System & App Protection Override, click +, and choose Windows from the menu. If it isn't there, find it in your Applications folder." : {
       "comment" : "Step 1 description for macOS 27.3 and later.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sistem Ayarları'nda Gizlilik ve Güvenlik → Sistem ve Uygulama Koruması Geçersiz Kılma bölümüne gidin, + düğmesini tıklayın ve menüden Orla'ı seçin. Listede yoksa Uygulamalar klasörünüzden bulun."
+            "value" : "Sistem Ayarları'nda Gizlilik ve Güvenlik → Sistem ve Uygulama Koruması Geçersiz Kılma bölümüne gidin, + düğmesini tıklayın ve menüden Windows'ı seçin. Listede yoksa Uygulamalar klasörünüzden bulun."
           }
         }
       }
     },
-    "In the Orla menu, enable Todo Mode." : {
+    "In the Windows menu, enable Todo Mode." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "In the Orla menu, enable Todo Mode."
+            "value" : "In the Windows menu, enable Todo Mode."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En el menú de Orla, activa el modo 'Todo'."
+            "value" : "En el menú de Windows, activa el modo 'Todo'."
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En el menú de Orla, activa el modo 'Todo'."
+            "value" : "En el menú de Windows, activa el modo 'Todo'."
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "در منوی Orla، حالت Todo را فعال کنید."
+            "value" : "در منوی Windows، حالت Todo را فعال کنید."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla मेन्यू में टूडू मोड सक्षम करें।"
+            "value" : "Windows मेन्यू में टूडू मोड सक्षम करें।"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nel menu di Orla, attiva la modalità In evidenza."
+            "value" : "Nel menu di Windows, attiva la modalità In evidenza."
           }
         },
         "ja" : {
@@ -21833,77 +21833,77 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No menu do Orla, ative o Modo Tarefas."
+            "value" : "No menu do Windows, ative o Modo Tarefas."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "В меню Orla выберите «Включить режим списка дел»."
+            "value" : "В меню Windows выберите «Включить режим списка дел»."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla menüsünde Todo Modunu etkinleştirin."
+            "value" : "Windows menüsünde Todo Modunu etkinleştirin."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "У меню Orla виберіть «Увімкнути режим списку справ»."
+            "value" : "У меню Windows виберіть «Увімкнути режим списку справ»."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在 Orla 菜单中，启用待办模式。"
+            "value" : "在 Windows 菜单中，启用待办模式。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在 Orla 選單中，啟用待辦模式。"
+            "value" : "在 Windows 選單中，啟用待辦模式。"
           }
         }
       }
     },
-    "In the Orla menu, select\n\"Use [Application] as Todo App\"" : {
+    "In the Windows menu, select\n\"Use [Application] as Todo App\"" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "In the Orla menu, select\n\"Use [Application] as Todo App\""
+            "value" : "In the Windows menu, select\n\"Use [Application] as Todo App\""
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En el menú de Orla, selecciona\n\"Usar [Aplicación] como aplicación 'Todo'\""
+            "value" : "En el menú de Windows, selecciona\n\"Usar [Aplicación] como aplicación 'Todo'\""
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En el menú de Orla, selecciona\n\"Usar [Aplicación] como aplicación 'Todo'\""
+            "value" : "En el menú de Windows, selecciona\n\"Usar [Aplicación] como aplicación 'Todo'\""
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "در منوی Orla، گزینهٔ\n«استفاده از [برنامه] به‌عنوان برنامهٔ Todo» را انتخاب کنید"
+            "value" : "در منوی Windows، گزینهٔ\n«استفاده از [برنامه] به‌عنوان برنامهٔ Todo» را انتخاب کنید"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla मेन्यू में चुनें\n\"[ऐप्लिकेशन] को टूडू ऐप के रूप में उपयोग करें\""
+            "value" : "Windows मेन्यू में चुनें\n\"[ऐप्लिकेशन] को टूडू ऐप के रूप में उपयोग करें\""
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nel menu di Orla, seleziona\n\"Usa [Applicazione] come applicazione in evidenza\""
+            "value" : "Nel menu di Windows, seleziona\n\"Usa [Applicazione] come applicazione in evidenza\""
           }
         },
         "ja" : {
@@ -21915,47 +21915,47 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No menu do Orla, selecione\n\"Usar [app] como app de tarefas\""
+            "value" : "No menu do Windows, selecione\n\"Usar [app] como app de tarefas\""
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "В меню Orla выберите\n«Использовать [Приложение] как список дел»"
+            "value" : "В меню Windows выберите\n«Использовать [Приложение] как список дел»"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla menüsünde\n\"[Uygulama] uygulamasını Todo Uygulaması Olarak Kullan\"ı seçin"
+            "value" : "Windows menüsünde\n\"[Uygulama] uygulamasını Todo Uygulaması Olarak Kullan\"ı seçin"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "У меню Orla виберіть\n«Використовувати [Програма] як список справ»"
+            "value" : "У меню Windows виберіть\n«Використовувати [Програма] як список справ»"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在 Orla 菜单中，选择\n“使用［应用］作为待办应用”"
+            "value" : "在 Windows 菜单中，选择\n“使用［应用］作为待办应用”"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在 Orla 選單中，選擇\n「使用［應用程式］作為待辦應用程式」"
+            "value" : "在 Windows 選單中，選擇\n「使用［應用程式］作為待辦應用程式」"
           }
         }
       }
     },
-    "In the System & App Protection Override setting, allow Orla to control %@" : {
+    "In the System & App Protection Override setting, allow Windows to control %@" : {
       "localizations" : {
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "请在“系统与App保护覆盖”设置中允许 Orla 控制“%@”"
+            "value" : "请在“系统与App保护覆盖”设置中允许 Windows 控制“%@”"
           }
         }
       }
@@ -21979,7 +21979,7 @@
       }
     },
     "It doesn't collect your data or send it anywhere." : {
-      "comment" : "Text describing the functionality of Orla that it doesn't have.",
+      "comment" : "Text describing the functionality of Windows that it doesn't have.",
       "extractionState" : "stale",
       "isCommentAutoGenerated" : true,
       "localizations" : {
@@ -21992,7 +21992,7 @@
       }
     },
     "It doesn't read your messages, email, photos, files, or browsing history." : {
-      "comment" : "Text describing the functionality of Orla that it doesn't have.",
+      "comment" : "Text describing the functionality of Windows that it doesn't have.",
       "extractionState" : "stale",
       "isCommentAutoGenerated" : true,
       "localizations" : {
@@ -22005,7 +22005,7 @@
       }
     },
     "It doesn't read, collect, or transmit any of your data." : {
-      "comment" : "Description of the data that Orla does not collect.",
+      "comment" : "Description of the data that Windows does not collect.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "zh-Hans" : {
@@ -24975,7 +24975,7 @@
         }
       }
     },
-    "macOS shows a strong warning for every app that asks for this permission. It lists everything such an app could do, not what Orla does." : {
+    "macOS shows a strong warning for every app that asks for this permission. It lists everything such an app could do, not what Windows does." : {
       "comment" : "A description of the warning that appears on macOS when the app requests System & App Protection Override.",
       "extractionState" : "stale",
       "isCommentAutoGenerated" : true,
@@ -24983,7 +24983,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "macOS bu izni isteyen her uygulama için güçlü bir uyarı gösterir. Bu uyarı, böyle bir uygulamanın yapabileceği her şeyi listeler; Orla'ın yaptıklarını değil."
+            "value" : "macOS bu izni isteyen her uygulama için güçlü bir uyarı gösterir. Bu uyarı, böyle bir uygulamanın yapabileceği her şeyi listeler; Windows'ın yaptıklarını değil."
           }
         }
       }
@@ -29876,13 +29876,13 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla no tiene permiso para controlar tu Mac"
+            "value" : "Windows no tiene permiso para controlar tu Mac"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla no tiene permiso para controlar tu Mac"
+            "value" : "Windows no tiene permiso para controlar tu Mac"
           }
         },
         "fa" : {
@@ -32489,7 +32489,7 @@
         }
       }
     },
-    "Quit Orla" : {
+    "Quit Windows" : {
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
@@ -32501,73 +32501,73 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sortir de Orla"
+            "value" : "Sortir de Windows"
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sortir de Orla"
+            "value" : "Sortir de Windows"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ukončit Orla"
+            "value" : "Ukončit Windows"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla beenden"
+            "value" : "Windows beenden"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quit Orla"
+            "value" : "Quit Windows"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Salir de Orla"
+            "value" : "Salir de Windows"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Salir de Orla"
+            "value" : "Salir de Windows"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "خروج از Orla"
+            "value" : "خروج از Windows"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quitter Orla"
+            "value" : "Quitter Windows"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla बंद करें"
+            "value" : "Windows बंद करें"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Keluar Orla"
+            "value" : "Keluar Windows"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Esci da Orla"
+            "value" : "Esci da Windows"
           }
         },
         "ja" : {
@@ -32579,103 +32579,103 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 종료"
+            "value" : "Windows 종료"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Išeiti iš Orla"
+            "value" : "Išeiti iš Windows"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Avslutt Orla"
+            "value" : "Avslutt Windows"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla stoppen"
+            "value" : "Windows stoppen"
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Avslutt Orla"
+            "value" : "Avslutt Windows"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wyjdź z Orla."
+            "value" : "Wyjdź z Windows."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Encerrar Orla"
+            "value" : "Encerrar Windows"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sair do Orla"
+            "value" : "Sair do Windows"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Închide Orla"
+            "value" : "Închide Windows"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Завершить Orla"
+            "value" : "Завершить Windows"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ukončiť Orla"
+            "value" : "Ukončiť Windows"
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Avsluta Orla"
+            "value" : "Avsluta Windows"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla'dan Çık"
+            "value" : "Windows'dan Çık"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Завершити Orla"
+            "value" : "Завершити Windows"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Thoát Orla"
+            "value" : "Thoát Windows"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "退出 Orla"
+            "value" : "退出 Windows"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "結束 Orla"
+            "value" : "結束 Windows"
           }
         },
         "zh-Hant-HK" : {
@@ -32975,7 +32975,7 @@
         }
       }
     },
-    "Orla" : {
+    "Windows" : {
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
@@ -32987,192 +32987,192 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "zh-Hant-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         }
       }
     },
-    "Orla Help" : {
+    "Windows Help" : {
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
@@ -33184,73 +33184,73 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ajuda de Orla"
+            "value" : "Ajuda de Windows"
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ajuda de Orla"
+            "value" : "Ajuda de Windows"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla nápověda"
+            "value" : "Windows nápověda"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla-Hilfe"
+            "value" : "Windows-Hilfe"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla Help"
+            "value" : "Windows Help"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ayuda de Orla"
+            "value" : "Ayuda de Windows"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ayuda de Orla"
+            "value" : "Ayuda de Windows"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "راهنمای Orla"
+            "value" : "راهنمای Windows"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aide Orla"
+            "value" : "Aide Windows"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla सहायता"
+            "value" : "Windows सहायता"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bantuan Orla"
+            "value" : "Bantuan Windows"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aiuto su Orla"
+            "value" : "Aiuto su Windows"
           }
         },
         "ja" : {
@@ -33262,103 +33262,103 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 도움말"
+            "value" : "Windows 도움말"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla Pagalba"
+            "value" : "Windows Pagalba"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla-hjelp"
+            "value" : "Windows-hjelp"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla hulp"
+            "value" : "Windows hulp"
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla-hjelp"
+            "value" : "Windows-hjelp"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pomoc Orla"
+            "value" : "Pomoc Windows"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ajuda do Orla"
+            "value" : "Ajuda do Windows"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ajuda do Orla"
+            "value" : "Ajuda do Windows"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ajutor Orla"
+            "value" : "Ajutor Windows"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Справка Orla"
+            "value" : "Справка Windows"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pomocník pre Orla"
+            "value" : "Pomocník pre Windows"
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla-hjälp"
+            "value" : "Windows-hjälp"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla Yardım"
+            "value" : "Windows Yardım"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Довідка Orla"
+            "value" : "Довідка Windows"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Trợ giúp của Orla"
+            "value" : "Trợ giúp của Windows"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 帮助"
+            "value" : "Windows 帮助"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 輔助說明"
+            "value" : "Windows 輔助說明"
           }
         },
         "zh-Hant-HK" : {
@@ -33369,30 +33369,30 @@
         }
       }
     },
-    "Orla is open source, so anyone can check this." : {
-      "comment" : "A description of the open-source nature of Orla.",
+    "Windows is open source, so anyone can check this." : {
+      "comment" : "A description of the open-source nature of Windows.",
       "extractionState" : "stale",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla açık kaynaklıdır, bu yüzden herkes bunu doğrulayabilir."
+            "value" : "Windows açık kaynaklıdır, bu yüzden herkes bunu doğrulayabilir."
           }
         }
       }
     },
-    "Orla isn't allowed to control %@" : {
+    "Windows isn't allowed to control %@" : {
       "localizations" : {
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 未获授权控制“%@”"
+            "value" : "Windows 未获授权控制“%@”"
           }
         }
       }
     },
-    "Orla needs your permission to control your window positions." : {
+    "Windows needs your permission to control your window positions." : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -33403,73 +33403,73 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla necessita el vostre permís per controlar les posicions de les finestres."
+            "value" : "Windows necessita el vostre permís per controlar les posicions de les finestres."
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla necessita el vostre permís per controlar les posicions de les finestres."
+            "value" : "Windows necessita el vostre permís per controlar les posicions de les finestres."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla potřebuje vaše povolení, aby mohl ovládat pozice oken."
+            "value" : "Windows potřebuje vaše povolení, aby mohl ovládat pozice oken."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla benötigt deine Erlaubnis, um Fensterpositionen zu steuern."
+            "value" : "Windows benötigt deine Erlaubnis, um Fensterpositionen zu steuern."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla needs your permission to control your window positions."
+            "value" : "Windows needs your permission to control your window positions."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla necesita tu permiso para controlar la posición de las ventanas."
+            "value" : "Windows necesita tu permiso para controlar la posición de las ventanas."
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla necesita tu permiso para controlar la posición de las ventanas."
+            "value" : "Windows necesita tu permiso para controlar la posición de las ventanas."
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "برای کنترل موقعیت پنجره‌های شما، Orla به اجازه نیاز دارد."
+            "value" : "برای کنترل موقعیت پنجره‌های شما، Windows به اجازه نیاز دارد."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla requiert votre permission pour contrôler la position de vos fenêtres."
+            "value" : "Windows requiert votre permission pour contrôler la position de vos fenêtres."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla को आपकी विंडो की स्थितियाँ नियंत्रित करने के लिए आपकी अनुमति चाहिए।"
+            "value" : "Windows को आपकी विंडो की स्थितियाँ नियंत्रित करने के लिए आपकी अनुमति चाहिए।"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla memerlukan izin anda untuk mengatur posisi jendela."
+            "value" : "Windows memerlukan izin anda untuk mengatur posisi jendela."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla ha bisogno del tuo permesso per controllare le posizioni delle tue finestre."
+            "value" : "Windows ha bisogno del tuo permesso per controllare le posizioni delle tue finestre."
           }
         },
         "ja" : {
@@ -33487,97 +33487,97 @@
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla reikia jūsų leidimo valdyti langų padėtį"
+            "value" : "Windows reikia jūsų leidimo valdyti langų padėtį"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla trenger lov av deg for å kontrollere vindusposisjonene."
+            "value" : "Windows trenger lov av deg for å kontrollere vindusposisjonene."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla heeft uw toestemming nodig om uw vensterposities te kunnen aanpassen."
+            "value" : "Windows heeft uw toestemming nodig om uw vensterposities te kunnen aanpassen."
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla treng lov av deg for å kontrollera vindaugsposisjonane."
+            "value" : "Windows treng lov av deg for å kontrollera vindaugsposisjonane."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla potrzebuje twojego pozwolenia, aby móc sterować pozycjami okna."
+            "value" : "Windows potrzebuje twojego pozwolenia, aby móc sterować pozycjami okna."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O Orla precisa de sua permissão para controlar a posição das janelas."
+            "value" : "O Windows precisa de sua permissão para controlar a posição das janelas."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O Orla precisa da sua permissão para controlar as posições das janelas."
+            "value" : "O Windows precisa da sua permissão para controlar as posições das janelas."
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla are nevoie de permisiunea ta pentru a controla poziția ferestrelor tale."
+            "value" : "Windows are nevoie de permisiunea ta pentru a controla poziția ferestrelor tale."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla нужно Ваше разрешение, чтобы перемещать окна и менять их размер"
+            "value" : "Windows нужно Ваше разрешение, чтобы перемещать окна и менять их размер"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla potrebuje povolenie na ovládanie umiestnenia tvojich okien."
+            "value" : "Windows potrebuje povolenie na ovládanie umiestnenia tvojich okien."
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla behöver ditt tillstånd för att kontrollera dina fönsterpositioner."
+            "value" : "Windows behöver ditt tillstånd för att kontrollera dina fönsterpositioner."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla'ın pencere konumlarını değiştirebilmek için izninize ihtiyacı var."
+            "value" : "Windows'ın pencere konumlarını değiştirebilmek için izninize ihtiyacı var."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla потрібен ваш дозвіл, щоб переміщати вікна та змінювати їхній розмір"
+            "value" : "Windows потрібен ваш дозвіл, щоб переміщати вікна та змінювати їхній розмір"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla cần sự cho phép của bạn để điều khỉển vị trí cửa sổ."
+            "value" : "Windows cần sự cho phép của bạn để điều khỉển vị trí cửa sổ."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 需要您的允许以控制窗口位置。"
+            "value" : "Windows 需要您的允许以控制窗口位置。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 需要您的許可來控制視窗位置。"
+            "value" : "Windows 需要您的許可來控制視窗位置。"
           }
         },
         "zh-Hant-HK" : {
@@ -33588,19 +33588,19 @@
         }
       }
     },
-    "Orla needs your permission to move and resize the windows of your other apps." : {
+    "Windows needs your permission to move and resize the windows of your other apps." : {
       "comment" : "A description of the accessibility permission.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla'ın diğer uygulamalarınızın pencerelerini taşıyıp yeniden boyutlandırabilmesi için izninize ihtiyacı var."
+            "value" : "Windows'ın diğer uygulamalarınızın pencerelerini taşıyıp yeniden boyutlandırabilmesi için izninize ihtiyacı var."
           }
         }
       }
     },
-    "Orla Settings" : {
+    "Windows Settings" : {
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
@@ -33612,73 +33612,73 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Preferències de Orla"
+            "value" : "Preferències de Windows"
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Preferències de Orla"
+            "value" : "Preferències de Windows"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla předvolby"
+            "value" : "Windows předvolby"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla-Einstellungen"
+            "value" : "Windows-Einstellungen"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla Settings"
+            "value" : "Windows Settings"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ajustes de Orla"
+            "value" : "Ajustes de Windows"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ajustes de Orla"
+            "value" : "Ajustes de Windows"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "تنظیمات Orla"
+            "value" : "تنظیمات Windows"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Préférences Orla"
+            "value" : "Préférences Windows"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla सेटिंग"
+            "value" : "Windows सेटिंग"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Preferensi Orla"
+            "value" : "Preferensi Windows"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Preferenze Orla"
+            "value" : "Preferenze Windows"
           }
         },
         "ja" : {
@@ -33690,103 +33690,103 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 설정"
+            "value" : "Windows 설정"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla nustatymai"
+            "value" : "Windows nustatymai"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla-innstillinger"
+            "value" : "Windows-innstillinger"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voorkeuren Orla"
+            "value" : "Voorkeuren Windows"
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla-innstillingar"
+            "value" : "Windows-innstillingar"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Preferencje Orla"
+            "value" : "Preferencje Windows"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ajustes do Orla"
+            "value" : "Ajustes do Windows"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Preferências do Orla"
+            "value" : "Preferências do Windows"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Preferințe Orla"
+            "value" : "Preferințe Windows"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Настройки Orla"
+            "value" : "Настройки Windows"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla predvoľby"
+            "value" : "Windows predvoľby"
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla-inställningar"
+            "value" : "Windows-inställningar"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla Tercihleri"
+            "value" : "Windows Tercihleri"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Параметри Orla"
+            "value" : "Параметри Windows"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cài đặt của Orla"
+            "value" : "Cài đặt của Windows"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 设置"
+            "value" : "Windows 设置"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 設定"
+            "value" : "Windows 設定"
           }
         },
         "zh-Hant-HK" : {
@@ -42000,49 +42000,49 @@
         }
       }
     },
-    "Tiling in Orla has been disabled" : {
+    "Tiling in Windows has been disabled" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tiling in Orla has been disabled"
+            "value" : "Tiling in Windows has been disabled"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se ha desactivado el mosaico de Orla"
+            "value" : "Se ha desactivado el mosaico de Windows"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se ha desactivado el mosaico de Orla"
+            "value" : "Se ha desactivado el mosaico de Windows"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "چیدمان کاشی‌وار در Orla غیرفعال شده است"
+            "value" : "چیدمان کاشی‌وار در Windows غیرفعال شده است"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla में टाइलिंग अक्षम कर दी गई है"
+            "value" : "Windows में टाइलिंग अक्षम कर दी गई है"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L'affiancamento di Orla è stato disattivato"
+            "value" : "L'affiancamento di Windows è stato disattivato"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla のタイル表示機能が無効になりました"
+            "value" : "Windows のタイル表示機能が無効になりました"
           }
         },
         "ko" : {
@@ -42054,25 +42054,25 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A organização lado a lado do Orla foi desativada"
+            "value" : "A organização lado a lado do Windows foi desativada"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla больше не раскладывает окна у краев экрана"
+            "value" : "Windows больше не раскладывает окна у краев экрана"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla'da döşeme kapatıldı"
+            "value" : "Windows'da döşeme kapatıldı"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla більше не розкладає вікна біля країв екрана"
+            "value" : "Windows більше не розкладає вікна біля країв екрана"
           }
         },
         "vi" : {
@@ -42084,13 +42084,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 中的窗口平铺功能已被禁用"
+            "value" : "Windows 中的窗口平铺功能已被禁用"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 的視窗並排功能已停用"
+            "value" : "Windows 的視窗並排功能已停用"
           }
         }
       }
@@ -42190,84 +42190,84 @@
         }
       }
     },
-    "To let Orla manage the title bar double click functionality, you need to disable the corresponding macOS setting." : {
+    "To let Windows manage the title bar double click functionality, you need to disable the corresponding macOS setting." : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pour permettre à Orla de gérer la fonctionnalité de double-clic sur la barre de titre d'une fenêtre, vous devez désactiver le paramètre macOS correspondant."
+            "value" : "Pour permettre à Windows de gérer la fonctionnalité de double-clic sur la barre de titre d'une fenêtre, vous devez désactiver le paramètre macOS correspondant."
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "To let Orla manage the title bar double click functionality, you need to disable the corresponding macOS setting."
+            "value" : "To let Windows manage the title bar double click functionality, you need to disable the corresponding macOS setting."
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "To let Orla manage the title bar double click functionality, you need to disable the corresponding macOS setting."
+            "value" : "To let Windows manage the title bar double click functionality, you need to disable the corresponding macOS setting."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "To let Orla manage the title bar double click functionality, you need to disable the corresponding macOS setting."
+            "value" : "To let Windows manage the title bar double click functionality, you need to disable the corresponding macOS setting."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Damit Orla die Doppelklickfunktion der Titelleiste verwalten kann, muss die entsprechende macOS Systemeinstellung deaktiviert werden."
+            "value" : "Damit Windows die Doppelklickfunktion der Titelleiste verwalten kann, muss die entsprechende macOS Systemeinstellung deaktiviert werden."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "To let Orla manage the title bar double click functionality, you need to disable the corresponding macOS setting."
+            "value" : "To let Windows manage the title bar double click functionality, you need to disable the corresponding macOS setting."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Para que Orla gestione el doble clic en la barra de título, tienes que desactivar el ajuste correspondiente de macOS."
+            "value" : "Para que Windows gestione el doble clic en la barra de título, tienes que desactivar el ajuste correspondiente de macOS."
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Para que Orla gestione el doble clic en la barra de título, tienes que desactivar el ajuste correspondiente de macOS."
+            "value" : "Para que Windows gestione el doble clic en la barra de título, tienes que desactivar el ajuste correspondiente de macOS."
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "برای اینکه Orla عملکرد دوبار کلیک روی نوار عنوان را مدیریت کند، باید تنظیم مربوطه در macOS را غیرفعال کنید."
+            "value" : "برای اینکه Windows عملکرد دوبار کلیک روی نوار عنوان را مدیریت کند، باید تنظیم مربوطه در macOS را غیرفعال کنید."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pour permettre à Orla de gérer la fonctionnalité de double-clic sur la barre de titre d'une fenêtre, vous devez désactiver le paramètre macOS correspondant."
+            "value" : "Pour permettre à Windows de gérer la fonctionnalité de double-clic sur la barre de titre d'une fenêtre, vous devez désactiver le paramètre macOS correspondant."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "टाइटल बार पर डबल-क्लिक का काम Orla को सौंपने के लिए, आपको macOS की संबंधित सेटिंग अक्षम करनी होगी।"
+            "value" : "टाइटल बार पर डबल-क्लिक का काम Windows को सौंपने के लिए, आपको macOS की संबंधित सेटिंग अक्षम करनी होगी।"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "To let Orla manage the title bar double click functionality, you need to disable the corresponding macOS setting."
+            "value" : "To let Windows manage the title bar double click functionality, you need to disable the corresponding macOS setting."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Per permettere a Orla di gestire la funzione di doppio clic sulla barra del titolo, devi disabilitare l'impostazione di macOS corrispondente."
+            "value" : "Per permettere a Windows di gestire la funzione di doppio clic sulla barra del titolo, devi disabilitare l'impostazione di macOS corrispondente."
           }
         },
         "ja" : {
@@ -42285,103 +42285,103 @@
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Norėdami leisti „Orla“ valdyti antraštės juostos dvigubą spustelėjimą, turite išjungti atitinkamą „macOS“ nustatymą."
+            "value" : "Norėdami leisti „Windows“ valdyti antraštės juostos dvigubą spustelėjimą, turite išjungti atitinkamą „macOS“ nustatymą."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "For å la Orla styre dobbeltklikking i vindustittelen må du slå av den tilsvarende innstillinga i macOS."
+            "value" : "For å la Windows styre dobbeltklikking i vindustittelen må du slå av den tilsvarende innstillinga i macOS."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "To let Orla manage the title bar double click functionality, you need to disable the corresponding macOS setting."
+            "value" : "To let Windows manage the title bar double click functionality, you need to disable the corresponding macOS setting."
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "For å la Orla styra dobbeltklikking i vindaugstittelen må du slå av den tilsvarande innstillinga i macOS."
+            "value" : "For å la Windows styra dobbeltklikking i vindaugstittelen må du slå av den tilsvarande innstillinga i macOS."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "To let Orla manage the title bar double click functionality, you need to disable the corresponding macOS setting."
+            "value" : "To let Windows manage the title bar double click functionality, you need to disable the corresponding macOS setting."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Para que o Orla controle o clique duplo na barra de título, você precisa desativar a configuração correspondente do macOS."
+            "value" : "Para que o Windows controle o clique duplo na barra de título, você precisa desativar a configuração correspondente do macOS."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "To let Orla manage the title bar double click functionality, you need to disable the corresponding macOS setting."
+            "value" : "To let Windows manage the title bar double click functionality, you need to disable the corresponding macOS setting."
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "To let Orla manage the title bar double click functionality, you need to disable the corresponding macOS setting."
+            "value" : "To let Windows manage the title bar double click functionality, you need to disable the corresponding macOS setting."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Чтобы Orla реагировал на двойное нажатие на строку заголовка окна, выключите это действие в Системных настройках."
+            "value" : "Чтобы Windows реагировал на двойное нажатие на строку заголовка окна, выключите это действие в Системных настройках."
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aby Orla mohol spravovať funkciu dvojitého kliknutia v lište s názvom, musíš vypnúť príslušné nastavenie v macOS."
+            "value" : "Aby Windows mohol spravovať funkciu dvojitého kliknutia v lište s názvom, musíš vypnúť príslušné nastavenie v macOS."
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "To let Orla manage the title bar double click functionality, you need to disable the corresponding macOS setting."
+            "value" : "To let Windows manage the title bar double click functionality, you need to disable the corresponding macOS setting."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Başlık çubuğuna çift tıklama işlevini Orla'ın yönetebilmesi için ilgili macOS ayarını kapatmanız gerekir."
+            "value" : "Başlık çubuğuna çift tıklama işlevini Windows'ın yönetebilmesi için ilgili macOS ayarını kapatmanız gerekir."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Щоб Orla реагував на подвійне клацання на заголовку вікна, вимкніть цю дію в Системних параметрах."
+            "value" : "Щоб Windows реагував на подвійне клацання на заголовку вікна, вимкніть цю дію в Системних параметрах."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Để cho phép Orla quản lý chức năng nhấp đúp vào thanh tiêu đề, bạn cần phải tắt cài đặt macOS tương ứng."
+            "value" : "Để cho phép Windows quản lý chức năng nhấp đúp vào thanh tiêu đề, bạn cần phải tắt cài đặt macOS tương ứng."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "要让 Orla 管理连按标题栏的功能，需要禁用 macOS 中的相应设置。"
+            "value" : "要让 Windows 管理连按标题栏的功能，需要禁用 macOS 中的相应设置。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "若要讓 Orla 管理標題列連點功能，您需要停用對應的 macOS 設定。"
+            "value" : "若要讓 Windows 管理標題列連點功能，您需要停用對應的 macOS 設定。"
           }
         },
         "zh-Hant-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "To let Orla manage the title bar double click functionality, you need to disable the corresponding macOS setting."
+            "value" : "To let Windows manage the title bar double click functionality, you need to disable the corresponding macOS setting."
           }
         }
       }
@@ -49827,7 +49827,7 @@
         }
       }
     },
-    "Welcome to Orla!" : {
+    "Welcome to Windows!" : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -49838,73 +49838,73 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Benvingut a Orla!"
+            "value" : "Benvingut a Windows!"
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Benvingut a Orla!"
+            "value" : "Benvingut a Windows!"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vítejte do Orla!"
+            "value" : "Vítejte do Windows!"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Willkommen bei Orla!"
+            "value" : "Willkommen bei Windows!"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Welcome to Orla!"
+            "value" : "Welcome to Windows!"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "¡Bienvenido a Orla!"
+            "value" : "¡Bienvenido a Windows!"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "¡Bienvenido a Orla!"
+            "value" : "¡Bienvenido a Windows!"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "به Orla خوش آمدید!"
+            "value" : "به Windows خوش آمدید!"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bienvenue dans Orla !"
+            "value" : "Bienvenue dans Windows !"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla में आपका स्वागत है!"
+            "value" : "Windows में आपका स्वागत है!"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Selamat Datang di Orla!"
+            "value" : "Selamat Datang di Windows!"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla ti dà il benvenuto!"
+            "value" : "Windows ti dà il benvenuto!"
           }
         },
         "ja" : {
@@ -49922,97 +49922,97 @@
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sveiki atvykę į Orla!"
+            "value" : "Sveiki atvykę į Windows!"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Velkommen til Orla!"
+            "value" : "Velkommen til Windows!"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Welcome to Orla!"
+            "value" : "Welcome to Windows!"
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Velkomen til Orla!"
+            "value" : "Velkomen til Windows!"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Witaj w Orla!"
+            "value" : "Witaj w Windows!"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Boas-vindas ao Orla!"
+            "value" : "Boas-vindas ao Windows!"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bem-vindo ao Orla!"
+            "value" : "Bem-vindo ao Windows!"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bine ai venit în Orla!"
+            "value" : "Bine ai venit în Windows!"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Добро пожаловать в Orla!"
+            "value" : "Добро пожаловать в Windows!"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Víta Ťa Orla!"
+            "value" : "Víta Ťa Windows!"
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Välkommen till Orla!"
+            "value" : "Välkommen till Windows!"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla'a Hoşgeldiniz!"
+            "value" : "Windows'a Hoşgeldiniz!"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ласкаво просимо до Orla!"
+            "value" : "Ласкаво просимо до Windows!"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chào mừng đến với Orla!"
+            "value" : "Chào mừng đến với Windows!"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "欢迎使用 Orla！"
+            "value" : "欢迎使用 Windows！"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "歡迎使用 Orla！"
+            "value" : "歡迎使用 Windows！"
           }
         },
         "zh-Hant-HK" : {
@@ -50220,26 +50220,26 @@
         }
       }
     },
-    "What Orla does with this access" : {
+    "What Windows does with this access" : {
       "comment" : "A heading for the accessibility usage information.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla bu erişimle ne yapar"
+            "value" : "Windows bu erişimle ne yapar"
           }
         }
       }
     },
-    "What Orla doesn't do" : {
-      "comment" : "A heading for the list of things that Orla doesn't do.",
+    "What Windows doesn't do" : {
+      "comment" : "A heading for the list of things that Windows doesn't do.",
       "isCommentAutoGenerated" : true,
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla neler yapmaz"
+            "value" : "Windows neler yapmaz"
           }
         }
       }
@@ -50320,7 +50320,7 @@
         }
       }
     },
-    "When the menu bar icon is hidden, relaunch Orla from Finder to open" : {
+    "When the menu bar icon is hidden, relaunch Windows from Finder to open" : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -50331,73 +50331,73 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quan la icona de la barra de menús estigui amagada, torneu a iniciar Orla des del Finder per obrir el menú."
+            "value" : "Quan la icona de la barra de menús estigui amagada, torneu a iniciar Windows des del Finder per obrir el menú."
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quan la icona de la barra de menús estigui amagada, torneu a iniciar Orla des del Finder per obrir el menú."
+            "value" : "Quan la icona de la barra de menús estigui amagada, torneu a iniciar Windows des del Finder per obrir el menú."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pokud je ikona skrytá v řádku nabídek, tak znovu spusťte Orla přes Finder"
+            "value" : "Pokud je ikona skrytá v řádku nabídek, tak znovu spusťte Windows přes Finder"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wenn das Menüleistensymbol ausgeblendet ist, starte Orla im Finder neu, um die Orla-Einstellungen zu öffnen."
+            "value" : "Wenn das Menüleistensymbol ausgeblendet ist, starte Windows im Finder neu, um die Windows-Einstellungen zu öffnen."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "When the menu bar icon is hidden, relaunch Orla from Finder to open"
+            "value" : "When the menu bar icon is hidden, relaunch Windows from Finder to open"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Con el icono de la barra de menús oculto, vuelve a abrir Orla desde el Finder para ver el menú."
+            "value" : "Con el icono de la barra de menús oculto, vuelve a abrir Windows desde el Finder para ver el menú."
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Con el icono de la barra de menús oculto, vuelve a abrir Orla desde el Finder para ver el menú."
+            "value" : "Con el icono de la barra de menús oculto, vuelve a abrir Windows desde el Finder para ver el menú."
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "هنگامی که آیکون نوار منو پنهان است، برای باز کردن Orla آن را دوباره از Finder اجرا کنید"
+            "value" : "هنگامی که آیکون نوار منو پنهان است، برای باز کردن Windows آن را دوباره از Finder اجرا کنید"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lorsque l'icône de la barre des menus est masquée, relancez Orla depuis le Finder pour ouvrir le menu."
+            "value" : "Lorsque l'icône de la barre des menus est masquée, relancez Windows depuis le Finder pour ouvrir le menu."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "मेन्यू बार आइकॉन छिपा होने पर, Orla को Finder से फिर से खोलें"
+            "value" : "मेन्यू बार आइकॉन छिपा होने पर, Windows को Finder से फिर से खोलें"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Saat ikon bilah menu disembunyikan, luncurkan kembali Orla dari Finder untuk membuka menu."
+            "value" : "Saat ikon bilah menu disembunyikan, luncurkan kembali Windows dari Finder untuk membuka menu."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quando l'icona dalla barra dei menu è nascosta, rilancia Orla dal Finder per aprire il menu."
+            "value" : "Quando l'icona dalla barra dei menu è nascosta, rilancia Windows dal Finder per aprire il menu."
           }
         },
         "ja" : {
@@ -50415,97 +50415,97 @@
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jei meniu juostos piktograma yra paslėpta, paleiskite Orla programą iš Finder, kad atidarytumėte meniu."
+            "value" : "Jei meniu juostos piktograma yra paslėpta, paleiskite Windows programą iš Finder, kad atidarytumėte meniu."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Når menyradikonet er skjult kan du starte Orla fra Finder for å åpne menyen."
+            "value" : "Når menyradikonet er skjult kan du starte Windows fra Finder for å åpne menyen."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Als het menubalk-pictogram verborgen is, start u Orla opnieuw vanuit Finder om het menu te openen."
+            "value" : "Als het menubalk-pictogram verborgen is, start u Windows opnieuw vanuit Finder om het menu te openen."
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Når menyradikonet er gøymd kan du starta Orla frå Finder for å opna menyen."
+            "value" : "Når menyradikonet er gøymd kan du starta Windows frå Finder for å opna menyen."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gdy ikona paska menu jest ukryta, ponownie uruchom Orla z Findera, aby otworzyć menu."
+            "value" : "Gdy ikona paska menu jest ukryta, ponownie uruchom Windows z Findera, aby otworzyć menu."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Com o ícone da barra de menus oculto, abra o Orla novamente pelo Finder para acessá-lo"
+            "value" : "Com o ícone da barra de menus oculto, abra o Windows novamente pelo Finder para acessá-lo"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quando o ícone da barra de menus estiver oculto, reinicie o Orla do Finder para abrir o menu."
+            "value" : "Quando o ícone da barra de menus estiver oculto, reinicie o Windows do Finder para abrir o menu."
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dacă iconița din bara de meniu este ascunsă, repornește Orla din Finder"
+            "value" : "Dacă iconița din bara de meniu este ascunsă, repornește Windows din Finder"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Чтобы открыть эти настройки без значка, запустите Orla еще раз из Finder."
+            "value" : "Чтобы открыть эти настройки без значка, запустите Windows еще раз из Finder."
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ak je ikona v lište skrytá, znovu spusti Orla z Findera"
+            "value" : "Ak je ikona v lište skrytá, znovu spusti Windows z Findera"
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "När menyradens ikon är dold, starta då Orla från Finder för att öppna menyn."
+            "value" : "När menyradens ikon är dold, starta då Windows från Finder för att öppna menyn."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Menü simgesi gizlendiğinde, menüyü açmak için Orla'ı Finder ile yeniden açın."
+            "value" : "Menü simgesi gizlendiğinde, menüyü açmak için Windows'ı Finder ile yeniden açın."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Щоб відкрити ці параметри без іконки, запустіть Orla ще раз із Finder."
+            "value" : "Щоб відкрити ці параметри без іконки, запустіть Windows ще раз із Finder."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Khi biểu tượng trên thanh menu bị ẩn, khởi chạy Orla từ Finder để mở lại"
+            "value" : "Khi biểu tượng trên thanh menu bị ẩn, khởi chạy Windows từ Finder để mở lại"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "隐藏菜单栏图标后，从访达重新打开 Orla 即可打开设置"
+            "value" : "隐藏菜单栏图标后，从访达重新打开 Windows 即可打开设置"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "選單列圖示被隱藏時，從 Finder 重新啟動 Orla 來打開。"
+            "value" : "選單列圖示被隱藏時，從 Finder 重新啟動 Windows 來打開。"
           }
         },
         "zh-Hant-HK" : {
@@ -50569,7 +50569,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla видит все дисплеи как один большой. Нужно выключить «Дисплеи с разными рабочими пространствами Spaces» в Системных настройках > Рабочий стол и Dock."
+            "value" : "Windows видит все дисплеи как один большой. Нужно выключить «Дисплеи с разными рабочими пространствами Spaces» в Системных настройках > Рабочий стол и Dock."
           }
         },
         "tr" : {
@@ -50581,7 +50581,7 @@
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla бачить усі дисплеї як один великий. Потрібно вимкнути «Окремі Spaces на дисплеях» у Системних параметрах > Робочий стіл і Dock."
+            "value" : "Windows бачить усі дисплеї як один великий. Потрібно вимкнути «Окремі Spaces на дисплеях» у Системних параметрах > Робочий стіл і Dock."
           }
         },
         "zh-Hans" : {
@@ -50598,84 +50598,84 @@
         }
       }
     },
-    "While in Todo Mode, you can refresh the Todo Mode layout by selecting \"Reflow Todo\" in the Orla menu or executing the associated keyboard shortcut." : {
+    "While in Todo Mode, you can refresh the Todo Mode layout by selecting \"Reflow Todo\" in the Windows menu or executing the associated keyboard shortcut." : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "أثناء وجودك في Todo Mode ، يمكنك تحديث تخطيط Todo Mode عن طريق تحديد  'Reflow Todo ' في قائمة Orla أو تنفيذ اختصار لوحة المفاتيح المرتبط"
+            "value" : "أثناء وجودك في Todo Mode ، يمكنك تحديث تخطيط Todo Mode عن طريق تحديد  'Reflow Todo ' في قائمة Windows أو تنفيذ اختصار لوحة المفاتيح المرتبط"
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mentre esteu al mode Todo, podeu actualitzar el disseny del mode TodoO seleccionant \"Redistribuir Todo\" al menú Orla o executant la drecera de teclat associada."
+            "value" : "Mentre esteu al mode Todo, podeu actualitzar el disseny del mode TodoO seleccionant \"Redistribuir Todo\" al menú Windows o executant la drecera de teclat associada."
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mentre esteu al mode Todo, podeu actualitzar el disseny del mode TodoO seleccionant \"Redistribuir Todo\" al menú Orla o executant la drecera de teclat associada."
+            "value" : "Mentre esteu al mode Todo, podeu actualitzar el disseny del mode TodoO seleccionant \"Redistribuir Todo\" al menú Windows o executant la drecera de teclat associada."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rozložení Todo módu můžete obnovit vybráním \"Zobrazit Todo\" v Orla menu nebo exekucí nastavené zkratky."
+            "value" : "Rozložení Todo módu můžete obnovit vybráním \"Zobrazit Todo\" v Windows menu nebo exekucí nastavené zkratky."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Du kannst im To-do-Modus die To-do-Anwendung neu ausrichten indem du \"To-do neu ausrichten\" im Orla-Menü auswählst oder die zugewiesene Tastenkombination ausführst."
+            "value" : "Du kannst im To-do-Modus die To-do-Anwendung neu ausrichten indem du \"To-do neu ausrichten\" im Windows-Menü auswählst oder die zugewiesene Tastenkombination ausführst."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "While in Todo Mode, you can refresh the Todo Mode layout by selecting \"Reflow Todo\" in the Orla menu or executing the associated keyboard shortcut."
+            "value" : "While in Todo Mode, you can refresh the Todo Mode layout by selecting \"Reflow Todo\" in the Windows menu or executing the associated keyboard shortcut."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En el modo 'Todo', puedes actualizar la disposición seleccionando \"Reorganizar 'Todo'\" en el menú de Orla o usando su atajo de teclado."
+            "value" : "En el modo 'Todo', puedes actualizar la disposición seleccionando \"Reorganizar 'Todo'\" en el menú de Windows o usando su atajo de teclado."
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En el modo 'Todo', puedes actualizar la disposición seleccionando \"Reorganizar 'Todo'\" en el menú de Orla o usando su atajo de teclado."
+            "value" : "En el modo 'Todo', puedes actualizar la disposición seleccionando \"Reorganizar 'Todo'\" en el menú de Windows o usando su atajo de teclado."
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "در حین حضور در حالت Todo، می‌توانید با انتخاب «Reflow Todo» در منوی Orla یا با اجرای میانبر صفحه‌کلید مربوطه، چیدمان حالت Todo را تازه کنید."
+            "value" : "در حین حضور در حالت Todo، می‌توانید با انتخاب «Reflow Todo» در منوی Windows یا با اجرای میانبر صفحه‌کلید مربوطه، چیدمان حالت Todo را تازه کنید."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lorsque vous êtes en mode Todo, vous pouvez rafraîchir la vue en sélectionnant « Rafraîchir Todo » dans le menu de Orla ou en utilisant le raccourci clavier associé."
+            "value" : "Lorsque vous êtes en mode Todo, vous pouvez rafraîchir la vue en sélectionnant « Rafraîchir Todo » dans le menu de Windows ou en utilisant le raccourci clavier associé."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "टूडू मोड में रहते हुए, आप Orla मेन्यू में \"टूडू फिर से व्यवस्थित करें\" चुनकर या उससे जुड़ा कीबोर्ड शॉर्टकट दबाकर टूडू मोड का लेआउट रीफ़्रेश कर सकते हैं।"
+            "value" : "टूडू मोड में रहते हुए, आप Windows मेन्यू में \"टूडू फिर से व्यवस्थित करें\" चुनकर या उससे जुड़ा कीबोर्ड शॉर्टकट दबाकर टूडू मोड का लेआउट रीफ़्रेश कर सकते हैं।"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Saat dalam Mode Todo, Anda dapat menyegarkan tata letak Mode Todo dengan memilih \"Alur Ulang Todo » di menu Orla menu atau menjalankan pintasan keyboard terkait."
+            "value" : "Saat dalam Mode Todo, Anda dapat menyegarkan tata letak Mode Todo dengan memilih \"Alur Ulang Todo » di menu Windows menu atau menjalankan pintasan keyboard terkait."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Durante la modalità In evidenza, puoi reimpostarla selezionando \"Reimposta In Evidenza\" nel menu di Orla o con l'abbreviazione da tastiera impostata."
+            "value" : "Durante la modalità In evidenza, puoi reimpostarla selezionando \"Reimposta In Evidenza\" nel menu di Windows o con l'abbreviazione da tastiera impostata."
           }
         },
         "ja" : {
@@ -50687,103 +50687,103 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Todo 모드를 사용하는 동안, Orla 메뉴에서 \"Todo 재배치\"를 클릭하거나 키보드 단축키를 사용해 Todo 모드 레이아웃을 새로고칠 수 있습니다."
+            "value" : "Todo 모드를 사용하는 동안, Windows 메뉴에서 \"Todo 재배치\"를 클릭하거나 키보드 단축키를 사용해 Todo 모드 레이아웃을 새로고칠 수 있습니다."
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kai įjungtas Todo režimas, galite atnaujinti Todo režimo išdėstymą pasirinkdami „Atnaujinti Todo“ Orla meniu arba įvykdę susietą klaviatūros trumpinį."
+            "value" : "Kai įjungtas Todo režimas, galite atnaujinti Todo režimo išdėstymą pasirinkdami „Atnaujinti Todo“ Windows meniu arba įvykdę susietą klaviatūros trumpinį."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Når du er i Gjøreliste-modus kan du oppdatere Gjøreliste-oppsettet ved å velge \"Flytt om på Gjøreliste\" i Orla-menyen eller ved å benytte definerte tastatursnarveger."
+            "value" : "Når du er i Gjøreliste-modus kan du oppdatere Gjøreliste-oppsettet ved å velge \"Flytt om på Gjøreliste\" i Windows-menyen eller ved å benytte definerte tastatursnarveger."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "While in Todo Mode, you can refresh the Todo Mode layout by selecting \"Reflow Todo\" in the Orla menu or executing the associated keyboard shortcut."
+            "value" : "While in Todo Mode, you can refresh the Todo Mode layout by selecting \"Reflow Todo\" in the Windows menu or executing the associated keyboard shortcut."
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Når du er i Gjereliste-modus kan du oppdatera Gjereliste-oppsettet ved å velja \"Flytt om på Gjereliste\" i Orla-menyen eller ved å nytta definerte tastatursnarvegar."
+            "value" : "Når du er i Gjereliste-modus kan du oppdatera Gjereliste-oppsettet ved å velja \"Flytt om på Gjereliste\" i Windows-menyen eller ved å nytta definerte tastatursnarvegar."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "While in Todo Mode, you can refresh the Todo Mode layout by selecting \"Reflow Todo\" in the Orla menu or executing the associated keyboard shortcut."
+            "value" : "While in Todo Mode, you can refresh the Todo Mode layout by selecting \"Reflow Todo\" in the Windows menu or executing the associated keyboard shortcut."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No Modo Tarefas, você pode atualizar o layout escolhendo \"Reorganizar Modo Tarefas\" no menu do Orla ou usando o atalho de teclado correspondente."
+            "value" : "No Modo Tarefas, você pode atualizar o layout escolhendo \"Reorganizar Modo Tarefas\" no menu do Windows ou usando o atalho de teclado correspondente."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "While in Todo Mode, you can refresh the Todo Mode layout by selecting \"Reflow Todo\" in the Orla menu or executing the associated keyboard shortcut."
+            "value" : "While in Todo Mode, you can refresh the Todo Mode layout by selecting \"Reflow Todo\" in the Windows menu or executing the associated keyboard shortcut."
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Din Modul Todo, poți reactualiza aspectul Modului Todo selectând \"Reflow Todo\" în meniul Orla sau folosind scurtătura asociată acestuia."
+            "value" : "Din Modul Todo, poți reactualiza aspectul Modului Todo selectând \"Reflow Todo\" în meniul Windows sau folosind scurtătura asociată acestuia."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Если окна снова закрыли список дел, выберите в меню Orla «Освободить место для списка дел» или нажмите сочетание клавиш для этой команды."
+            "value" : "Если окна снова закрыли список дел, выберите в меню Windows «Освободить место для списка дел» или нажмите сочетание клавиш для этой команды."
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "V Todo režime môžeš obnoviť rozloženie Todo režimu vyberom \"Preusporiadať Todo\" v Orla menu alebo pomocou príslušnej skratky."
+            "value" : "V Todo režime môžeš obnoviť rozloženie Todo režimu vyberom \"Preusporiadať Todo\" v Windows menu alebo pomocou príslušnej skratky."
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "När du är i Att göra-läget kan du uppdatera Att göra-layouten genom att välja \"Ordna om Att göra\" i Orla-menyn eller genom att använda tilldelat tangentbordsgenväg."
+            "value" : "När du är i Att göra-läget kan du uppdatera Att göra-layouten genom att välja \"Ordna om Att göra\" i Windows-menyn eller genom att använda tilldelat tangentbordsgenväg."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Todo Modu aktifken Orla menüsündeki  \"Todo'yu Yeniden Ayarla\" seçeneği ile veya tanımladığınız klavye kısayolu ile ekran düzenini tazeleyebilirsiniz."
+            "value" : "Todo Modu aktifken Windows menüsündeki  \"Todo'yu Yeniden Ayarla\" seçeneği ile veya tanımladığınız klavye kısayolu ile ekran düzenini tazeleyebilirsiniz."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Якщо вікна знову закрили список справ, виберіть у меню Orla «Звільнити місце для списку справ» або натисніть клавіатурне скорочення для цієї команди."
+            "value" : "Якщо вікна знову закрили список справ, виберіть у меню Windows «Звільнити місце для списку справ» або натисніть клавіатурне скорочення для цієї команди."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Khi ở chế độ Todo, bạn có thể làm mới bố cục của chế độ Todo bằng cách chọn \"Làm mới Todo\" trong menu của Orla hoặc ấn phím tắt tương ứng."
+            "value" : "Khi ở chế độ Todo, bạn có thể làm mới bố cục của chế độ Todo bằng cách chọn \"Làm mới Todo\" trong menu của Windows hoặc ấn phím tắt tương ứng."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在“待办模式”下，若要刷新待办模式布局，您可以从 Orla 菜单中选择“重新排列待办”，或使用对应的键盘快捷键。"
+            "value" : "在“待办模式”下，若要刷新待办模式布局，您可以从 Windows 菜单中选择“重新排列待办”，或使用对应的键盘快捷键。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在待辦模式下，若要重新整理待辦模式佈局，您可以從 Orla 選單中選擇「重新排列待辦」，或使用相應的鍵盤快速鍵。"
+            "value" : "在待辦模式下，若要重新整理待辦模式佈局，您可以從 Windows 選單中選擇「重新排列待辦」，或使用相應的鍵盤快速鍵。"
           }
         },
         "zh-Hant-HK" : {

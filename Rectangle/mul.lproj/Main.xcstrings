@@ -524,7 +524,7 @@
       }
     },
     "1Xt-HY-uBw.title" : {
-      "comment" : "Class = \"NSMenuItem\"; title = \"Orla\"; ObjectID = \"1Xt-HY-uBw\";",
+      "comment" : "Class = \"NSMenuItem\"; title = \"Windows\"; ObjectID = \"1Xt-HY-uBw\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "ar" : {
@@ -536,187 +536,187 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "zh-Hant-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         }
       }
@@ -2102,7 +2102,7 @@
       }
     },
     "4sb-4s-VLi.title" : {
-      "comment" : "Class = \"NSMenuItem\"; title = \"Quit Orla\"; ObjectID = \"4sb-4s-VLi\";",
+      "comment" : "Class = \"NSMenuItem\"; title = \"Quit Windows\"; ObjectID = \"4sb-4s-VLi\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "ar" : {
@@ -2114,73 +2114,73 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sortir de Orla"
+            "value" : "Sortir de Windows"
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sortir de Orla"
+            "value" : "Sortir de Windows"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ukončit Orla"
+            "value" : "Ukončit Windows"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla beenden"
+            "value" : "Windows beenden"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Quit Orla"
+            "value" : "Quit Windows"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Salir de Orla"
+            "value" : "Salir de Windows"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Salir de Orla"
+            "value" : "Salir de Windows"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "خروج از Orla"
+            "value" : "خروج از Windows"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quitter Orla"
+            "value" : "Quitter Windows"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla बंद करें"
+            "value" : "Windows बंद करें"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Keluar Orla"
+            "value" : "Keluar Windows"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Esci da Orla"
+            "value" : "Esci da Windows"
           }
         },
         "ja" : {
@@ -2192,103 +2192,103 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 종료"
+            "value" : "Windows 종료"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Išeiti iš Orla"
+            "value" : "Išeiti iš Windows"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Avslutt Orla"
+            "value" : "Avslutt Windows"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla stoppen"
+            "value" : "Windows stoppen"
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Avslutt Orla"
+            "value" : "Avslutt Windows"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wyjdź z Orla"
+            "value" : "Wyjdź z Windows"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Encerrar Orla"
+            "value" : "Encerrar Windows"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sair do Orla"
+            "value" : "Sair do Windows"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Închide Orla"
+            "value" : "Închide Windows"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Завершить Orla"
+            "value" : "Завершить Windows"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ukončiť Orla"
+            "value" : "Ukončiť Windows"
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Avsluta Orla"
+            "value" : "Avsluta Windows"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla'dan Çık"
+            "value" : "Windows'dan Çık"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Завершити Orla"
+            "value" : "Завершити Windows"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Thoát Orla"
+            "value" : "Thoát Windows"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "退出 Orla"
+            "value" : "退出 Windows"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "結束 Orla"
+            "value" : "結束 Windows"
           }
         },
         "zh-Hant-HK" : {
@@ -2300,7 +2300,7 @@
       }
     },
     "5kV-Vb-QxS.title" : {
-      "comment" : "Class = \"NSMenuItem\"; title = \"About Orla\"; ObjectID = \"5kV-Vb-QxS\";",
+      "comment" : "Class = \"NSMenuItem\"; title = \"About Windows\"; ObjectID = \"5kV-Vb-QxS\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "ar" : {
@@ -2312,73 +2312,73 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quant a Orla"
+            "value" : "Quant a Windows"
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quant a Orla"
+            "value" : "Quant a Windows"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O aplikaci Orla"
+            "value" : "O aplikaci Windows"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Über Orla"
+            "value" : "Über Windows"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "About Orla"
+            "value" : "About Windows"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Acerca de Orla"
+            "value" : "Acerca de Windows"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Acerca de Orla"
+            "value" : "Acerca de Windows"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "دربارهٔ Orla"
+            "value" : "دربارهٔ Windows"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "À propos de Orla"
+            "value" : "À propos de Windows"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla के बारे में"
+            "value" : "Windows के बारे में"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tentang Orla"
+            "value" : "Tentang Windows"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Informazioni su Orla"
+            "value" : "Informazioni su Windows"
           }
         },
         "ja" : {
@@ -2390,103 +2390,103 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 정보"
+            "value" : "Windows 정보"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Apie Orla"
+            "value" : "Apie Windows"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Om Orla"
+            "value" : "Om Windows"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Over Orla"
+            "value" : "Over Windows"
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Om Orla"
+            "value" : "Om Windows"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O Orla"
+            "value" : "O Windows"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sobre o Orla"
+            "value" : "Sobre o Windows"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sobre o Orla"
+            "value" : "Sobre o Windows"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Despre Orla"
+            "value" : "Despre Windows"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "О приложении «Orla»"
+            "value" : "О приложении «Windows»"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O aplikácii Orla"
+            "value" : "O aplikácii Windows"
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Om Orla"
+            "value" : "Om Windows"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla Hakkında"
+            "value" : "Windows Hakkında"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Про програму «Orla»"
+            "value" : "Про програму «Windows»"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Giới thiệu Orla"
+            "value" : "Giới thiệu Windows"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "关于 Orla"
+            "value" : "关于 Windows"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "關於 Orla"
+            "value" : "關於 Windows"
           }
         },
         "zh-Hant-HK" : {
@@ -3866,7 +3866,7 @@
       }
     },
     "A66-A4-cGD.title" : {
-      "comment" : "Class = \"NSMenuItem\"; title = \"Quit Orla\"; ObjectID = \"A66-A4-cGD\";",
+      "comment" : "Class = \"NSMenuItem\"; title = \"Quit Windows\"; ObjectID = \"A66-A4-cGD\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "ar" : {
@@ -3878,73 +3878,73 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sortir de Orla"
+            "value" : "Sortir de Windows"
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sortir de Orla"
+            "value" : "Sortir de Windows"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ukončit Orla"
+            "value" : "Ukončit Windows"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla beenden"
+            "value" : "Windows beenden"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Quit Orla"
+            "value" : "Quit Windows"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Salir de Orla"
+            "value" : "Salir de Windows"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Salir de Orla"
+            "value" : "Salir de Windows"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "خروج از Orla"
+            "value" : "خروج از Windows"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quitter Orla"
+            "value" : "Quitter Windows"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla बंद करें"
+            "value" : "Windows बंद करें"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Keluar Orla"
+            "value" : "Keluar Windows"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Esci da Orla"
+            "value" : "Esci da Windows"
           }
         },
         "ja" : {
@@ -3956,103 +3956,103 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 종료"
+            "value" : "Windows 종료"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Išeiti iš Orla"
+            "value" : "Išeiti iš Windows"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Avslutt Orla"
+            "value" : "Avslutt Windows"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla stoppen"
+            "value" : "Windows stoppen"
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Avslutt Orla"
+            "value" : "Avslutt Windows"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wyjdź z Orla"
+            "value" : "Wyjdź z Windows"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Encerrar Orla"
+            "value" : "Encerrar Windows"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sair do Orla"
+            "value" : "Sair do Windows"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Închide Orla"
+            "value" : "Închide Windows"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Завершить Orla"
+            "value" : "Завершить Windows"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ukončiť Orla"
+            "value" : "Ukončiť Windows"
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Avsluta Orla"
+            "value" : "Avsluta Windows"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla'dan Çık"
+            "value" : "Windows'dan Çık"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Завершити Orla"
+            "value" : "Завершити Windows"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Thoát Orla"
+            "value" : "Thoát Windows"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "退出 Orla"
+            "value" : "退出 Windows"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "結束 Orla"
+            "value" : "結束 Windows"
           }
         },
         "zh-Hant-HK" : {
@@ -6862,7 +6862,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "macOS и Orla мешают друг другу"
+            "value" : "macOS и Windows мешают друг другу"
           }
         },
         "sk" : {
@@ -6880,7 +6880,7 @@
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "macOS і Orla заважають одне одному"
+            "value" : "macOS і Windows заважають одне одному"
           }
         },
         "vi" : {
@@ -8188,49 +8188,49 @@
         }
       }
     },
-    "Disable in Orla" : {
+    "Disable in Windows" : {
       "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "In Orla deaktivieren"
+            "value" : "In Windows deaktivieren"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Desactivar en Orla"
+            "value" : "Desactivar en Windows"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Desactivar en Orla"
+            "value" : "Desactivar en Windows"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "غیرفعال‌سازی در Orla"
+            "value" : "غیرفعال‌سازی در Windows"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla में अक्षम करें"
+            "value" : "Windows में अक्षम करें"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Disattiva in Orla"
+            "value" : "Disattiva in Windows"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 側を無効化"
+            "value" : "Windows 側を無効化"
           }
         },
         "ko" : {
@@ -8242,43 +8242,43 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Desativar no Orla"
+            "value" : "Desativar no Windows"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Выключить в Orla"
+            "value" : "Выключить в Windows"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vypnúť v Orla"
+            "value" : "Vypnúť v Windows"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla'da kapat"
+            "value" : "Windows'da kapat"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Вимкнути в Orla"
+            "value" : "Вимкнути в Windows"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vô hiệu hóa trong Orla"
+            "value" : "Vô hiệu hóa trong Windows"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在 Orla 中禁用"
+            "value" : "在 Windows 中禁用"
           }
         }
       }
@@ -8760,49 +8760,49 @@
         }
       }
     },
-    "Drag to screen edge tiling is enabled in both Orla and macOS." : {
+    "Drag to screen edge tiling is enabled in both Windows and macOS." : {
       "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Das Ziehen zum Bildschirmrand für das Anordnen von Fenstern ist sowohl in Orla als auch in den macOS Systemeinstellungen aktiviert."
+            "value" : "Das Ziehen zum Bildschirmrand für das Anordnen von Fenstern ist sowohl in Windows als auch in den macOS Systemeinstellungen aktiviert."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El mosaico al arrastrar al borde de la pantalla está activado tanto en Orla como en macOS."
+            "value" : "El mosaico al arrastrar al borde de la pantalla está activado tanto en Windows como en macOS."
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El mosaico al arrastrar al borde de la pantalla está activado tanto en Orla como en macOS."
+            "value" : "El mosaico al arrastrar al borde de la pantalla está activado tanto en Windows como en macOS."
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "چیدمان کاشی‌وار با کشیدن به لبهٔ نمایشگر در هر دوی Orla و macOS فعال است."
+            "value" : "چیدمان کاشی‌وار با کشیدن به لبهٔ نمایشگر در هر دوی Windows و macOS فعال است."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "स्क्रीन के किनारे पर ड्रैग करके टाइलिंग Orla और macOS दोनों में सक्षम है।"
+            "value" : "स्क्रीन के किनारे पर ड्रैग करके टाइलिंग Windows और macOS दोनों में सक्षम है।"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L'affiancamento trascinando sul bordo dello schermo è attivo sia in Orla sia in macOS."
+            "value" : "L'affiancamento trascinando sul bordo dello schermo è attivo sia in Windows sia in macOS."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "\"画面の端にドラッグしてタイル表示\"が、Orla と macOS の両方で有効になっています。"
+            "value" : "\"画面の端にドラッグしてタイル表示\"が、Windows と macOS の両方で有効になっています。"
           }
         },
         "ko" : {
@@ -8814,7 +8814,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A organização lado a lado ao arrastar para a borda da tela está ativada no Orla e no macOS."
+            "value" : "A organização lado a lado ao arrastar para a borda da tela está ativada no Windows e no macOS."
           }
         },
         "ru" : {
@@ -8826,13 +8826,13 @@
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Potiahnutie na okraj obrazovky je zapnuté v Orla aj macOS."
+            "value" : "Potiahnutie na okraj obrazovky je zapnuté v Windows aj macOS."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ekran kenarına sürükleyerek döşeme hem Orla'da hem macOS'ta açık."
+            "value" : "Ekran kenarına sürükleyerek döşeme hem Windows'da hem macOS'ta açık."
           }
         },
         "uk" : {
@@ -8844,13 +8844,13 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tính năng kéo để ghép cạnh màn hình được bật trong cả Orla và macOS."
+            "value" : "Tính năng kéo để ghép cạnh màn hình được bật trong cả Windows và macOS."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在 Orla 和 macOS 中都启用了拖移窗口至屏幕边缘实现平铺。"
+            "value" : "在 Windows 和 macOS 中都启用了拖移窗口至屏幕边缘实现平铺。"
           }
         }
       }
@@ -10107,7 +10107,7 @@
       }
     },
     "FKE-Sm-Kum.title" : {
-      "comment" : "Class = \"NSMenuItem\"; title = \"Orla Help\"; ObjectID = \"FKE-Sm-Kum\";",
+      "comment" : "Class = \"NSMenuItem\"; title = \"Windows Help\"; ObjectID = \"FKE-Sm-Kum\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "ar" : {
@@ -10119,73 +10119,73 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ajuda de Orla"
+            "value" : "Ajuda de Windows"
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ajuda de Orla"
+            "value" : "Ajuda de Windows"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla nápověda"
+            "value" : "Windows nápověda"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla-Hilfe"
+            "value" : "Windows-Hilfe"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Orla Help"
+            "value" : "Windows Help"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ayuda de Orla"
+            "value" : "Ayuda de Windows"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ayuda de Orla"
+            "value" : "Ayuda de Windows"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "راهنمای Orla"
+            "value" : "راهنمای Windows"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aide Orla"
+            "value" : "Aide Windows"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla सहायता"
+            "value" : "Windows सहायता"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bantuan Orla"
+            "value" : "Bantuan Windows"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aiuto su Orla"
+            "value" : "Aiuto su Windows"
           }
         },
         "ja" : {
@@ -10197,103 +10197,103 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 도움말"
+            "value" : "Windows 도움말"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla Pagalba"
+            "value" : "Windows Pagalba"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla-hjelp"
+            "value" : "Windows-hjelp"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla hulp"
+            "value" : "Windows hulp"
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla-hjelp"
+            "value" : "Windows-hjelp"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pomoc Orla"
+            "value" : "Pomoc Windows"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ajuda do Orla"
+            "value" : "Ajuda do Windows"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ajuda do Orla"
+            "value" : "Ajuda do Windows"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ajutor Orla"
+            "value" : "Ajutor Windows"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Справка Orla"
+            "value" : "Справка Windows"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pomocník pre Orla"
+            "value" : "Pomocník pre Windows"
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla-hjälp"
+            "value" : "Windows-hjälp"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla Yardım"
+            "value" : "Windows Yardım"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Довідка Orla"
+            "value" : "Довідка Windows"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Trợ giúp của Orla"
+            "value" : "Trợ giúp của Windows"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 帮助"
+            "value" : "Windows 帮助"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 輔助說明"
+            "value" : "Windows 輔助說明"
           }
         },
         "zh-Hant-HK" : {
@@ -11022,7 +11022,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O Orla"
+            "value" : "O Windows"
           }
         },
         "pt-BR" : {
@@ -14652,7 +14652,7 @@
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Apie Orla"
+            "value" : "Apie Windows"
           }
         },
         "nb" : {
@@ -14676,7 +14676,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O Orla"
+            "value" : "O Windows"
           }
         },
         "pt-BR" : {
@@ -18088,7 +18088,7 @@
       }
     },
     "Olw-nP-bQN.title" : {
-      "comment" : "Class = \"NSMenuItem\"; title = \"Hide Orla\"; ObjectID = \"Olw-nP-bQN\";",
+      "comment" : "Class = \"NSMenuItem\"; title = \"Hide Windows\"; ObjectID = \"Olw-nP-bQN\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "ar" : {
@@ -18100,73 +18100,73 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Amaga Orla"
+            "value" : "Amaga Windows"
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Amaga Orla"
+            "value" : "Amaga Windows"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skrýt Orla"
+            "value" : "Skrýt Windows"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla ausblenden"
+            "value" : "Windows ausblenden"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Hide Orla"
+            "value" : "Hide Windows"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ocultar Orla"
+            "value" : "Ocultar Windows"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ocultar Orla"
+            "value" : "Ocultar Windows"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "پنهان کردن Orla"
+            "value" : "پنهان کردن Windows"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Masquer Orla"
+            "value" : "Masquer Windows"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla छिपाएँ"
+            "value" : "Windows छिपाएँ"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sembunyikan Orla"
+            "value" : "Sembunyikan Windows"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nascondi Orla"
+            "value" : "Nascondi Windows"
           }
         },
         "ja" : {
@@ -18178,103 +18178,103 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 가리기"
+            "value" : "Windows 가리기"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Slėpti Orla"
+            "value" : "Slėpti Windows"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skjul Orla"
+            "value" : "Skjul Windows"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Verberg Orla"
+            "value" : "Verberg Windows"
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gøym Orla"
+            "value" : "Gøym Windows"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ukryj Orla"
+            "value" : "Ukryj Windows"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ocultar Orla"
+            "value" : "Ocultar Windows"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ocultar Orla"
+            "value" : "Ocultar Windows"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ascunde Orla"
+            "value" : "Ascunde Windows"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Скрыть Orla"
+            "value" : "Скрыть Windows"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skryť Orla"
+            "value" : "Skryť Windows"
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dölj Orla"
+            "value" : "Dölj Windows"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla'ı Gizle"
+            "value" : "Windows'ı Gizle"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сховати Orla"
+            "value" : "Сховати Windows"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ẩn Orla"
+            "value" : "Ẩn Windows"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "隐藏 Orla"
+            "value" : "隐藏 Windows"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "隱藏 Orla"
+            "value" : "隱藏 Windows"
           }
         },
         "zh-Hant-HK" : {
@@ -23098,43 +23098,43 @@
         }
       }
     },
-    "Tiling in Orla has been disabled" : {
+    "Tiling in Windows has been disabled" : {
       "extractionState" : "manual",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se ha desactivado el mosaico de Orla"
+            "value" : "Se ha desactivado el mosaico de Windows"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se ha desactivado el mosaico de Orla"
+            "value" : "Se ha desactivado el mosaico de Windows"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "چیدمان کاشی‌وار در Orla غیرفعال شده است"
+            "value" : "چیدمان کاشی‌وار در Windows غیرفعال شده است"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla में टाइलिंग अक्षम कर दी गई है"
+            "value" : "Windows में टाइलिंग अक्षम कर दी गई है"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L'affiancamento di Orla è stato disattivato"
+            "value" : "L'affiancamento di Windows è stato disattivato"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla のタイル表示機能が無効になりました"
+            "value" : "Windows のタイル表示機能が無効になりました"
           }
         },
         "ko" : {
@@ -23146,25 +23146,25 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A organização lado a lado do Orla foi desativada"
+            "value" : "A organização lado a lado do Windows foi desativada"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla больше не раскладывает окна у краев экрана"
+            "value" : "Windows больше не раскладывает окна у краев экрана"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla'da döşeme kapatıldı"
+            "value" : "Windows'da döşeme kapatıldı"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla більше не розкладає вікна біля країв екрана"
+            "value" : "Windows більше не розкладає вікна біля країв екрана"
           }
         },
         "vi" : {
@@ -23176,7 +23176,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 中的窗口平铺功能已被禁用"
+            "value" : "Windows 中的窗口平铺功能已被禁用"
           }
         }
       }
@@ -24345,7 +24345,7 @@
       }
     },
     "uQy-DD-JDr.title" : {
-      "comment" : "Class = \"NSMenu\"; title = \"Orla\"; ObjectID = \"uQy-DD-JDr\";",
+      "comment" : "Class = \"NSMenu\"; title = \"Windows\"; ObjectID = \"uQy-DD-JDr\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "ar" : {
@@ -24357,187 +24357,187 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         },
         "zh-Hant-HK" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla"
+            "value" : "Windows"
           }
         }
       }
@@ -29072,79 +29072,79 @@
       }
     },
     "yvN-PE-bxn.title" : {
-      "comment" : "Class = \"NSMenuItem\"; title = \"Quit Orla\"; ObjectID = \"yvN-PE-bxn\";",
+      "comment" : "Class = \"NSMenuItem\"; title = \"Quit Windows\"; ObjectID = \"yvN-PE-bxn\";",
       "extractionState" : "extracted_with_value",
       "localizations" : {
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sortir de Orla"
+            "value" : "Sortir de Windows"
           }
         },
         "ca-ES" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sortir de Orla"
+            "value" : "Sortir de Windows"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ukončit Orla"
+            "value" : "Ukončit Windows"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla beenden"
+            "value" : "Windows beenden"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "Quit Orla"
+            "value" : "Quit Windows"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Salir de Orla"
+            "value" : "Salir de Windows"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Salir de Orla"
+            "value" : "Salir de Windows"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "خروج از Orla"
+            "value" : "خروج از Windows"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quitter Orla"
+            "value" : "Quitter Windows"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla बंद करें"
+            "value" : "Windows बंद करें"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Keluar Orla"
+            "value" : "Keluar Windows"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Esci da Orla"
+            "value" : "Esci da Windows"
           }
         },
         "ja" : {
@@ -29156,103 +29156,103 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla 종료"
+            "value" : "Windows 종료"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Išeiti iš Orla"
+            "value" : "Išeiti iš Windows"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Avslutt Orla"
+            "value" : "Avslutt Windows"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla stoppen"
+            "value" : "Windows stoppen"
           }
         },
         "nn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Avslutt Orla"
+            "value" : "Avslutt Windows"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wyjdź z Orla."
+            "value" : "Wyjdź z Windows."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Encerrar Orla"
+            "value" : "Encerrar Windows"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sair do Orla"
+            "value" : "Sair do Windows"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Închide Orla"
+            "value" : "Închide Windows"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Завершить Orla"
+            "value" : "Завершить Windows"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ukončiť Orla"
+            "value" : "Ukončiť Windows"
           }
         },
         "sv-SE" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Avsluta Orla"
+            "value" : "Avsluta Windows"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Orla'dan Çık"
+            "value" : "Windows'dan Çık"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Завершити Orla"
+            "value" : "Завершити Windows"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Thoát Orla"
+            "value" : "Thoát Windows"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "退出 Orla"
+            "value" : "退出 Windows"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "結束 Orla"
+            "value" : "結束 Windows"
           }
         },
         "zh-Hant-HK" : {
