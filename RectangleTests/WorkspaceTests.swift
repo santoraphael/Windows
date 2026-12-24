@@ -182,3 +182,37 @@ extension WorkspaceTests {
         }
     }
 }
+
+extension WorkspaceTests {
+    func testExampleAndPrivacy() throws {
+        let path = URL(fileURLWithPath:#filePath).deletingLastPathComponent().deletingLastPathComponent().appendingPathComponent("Examples/Perfis.json")
+        let profiles = try LayoutRepository().read(path).layouts
+        XCTAssertEqual(profiles.map { $0.slots.count },[2,3,4])
+        XCTAssertTrue(profiles.allSatisfy { !$0.launch && $0.mode == .manual })
+        XCTAssertEqual(two.target(profiles[1].slots[0].target,from:.zero)?.id,"desk")
+        var personal = Desk(name:"Work",slots:[Slot(bundle:"app",app:"Demo",target:"desk",title:"sensitive",rule:.exact)],topology:two,mode:.exact,launch:true,others:.hide)
+        personal.slots[0].variant = ["desk":FrameSpec()]
+        let portable = personal.portable()
+        let data = try JSONEncoder().encode(portable)
+        let text = String(decoding:data,as:UTF8.self)
+        XCTAssertFalse(text.contains("sensitive"))
+        XCTAssertFalse(text.contains("desk"))
+        XCTAssertEqual(portable.slots.first?.target,"index:0")
+        XCTAssertEqual(portable.mode,.manual)
+        XCTAssertEqual(portable.others,.keep)
+        XCTAssertFalse(portable.launch)
+    }
+    func testMigrationAndBrokenData() throws {
+        let legacy = #"{"version":"114","bundleId":"com.knollsoft.Rectangle","defaults":{},"shortcuts":{}}"#
+        XCTAssertNil(try XCTUnwrap(Defaults.convert(jsonString:legacy)).schemaVersion)
+        XCTAssertEqual(try XCTUnwrap(Defaults.convert(jsonString:XCTUnwrap(Defaults.encoded()))).schemaVersion,1)
+        let dir = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
+        defer { try? FileManager.default.removeItem(at:dir) }
+        let repo = LayoutRepository(directory:dir)
+        try repo.save(LibraryFile(layouts:[Desk(name:"Safe")]),as:"layouts")
+        let original = try Data(contentsOf:repo.url("layouts"))
+        try Data("invalid".utf8).write(to:repo.url("input"))
+        XCTAssertThrowsError(try repo.read(repo.url("input")))
+        XCTAssertEqual(try Data(contentsOf:repo.url("layouts")),original)
+    }
+}

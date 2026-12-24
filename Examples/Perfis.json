@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "layouts": [
+    {
+      "id": "C8880B58-C51D-4696-B673-7DB67A36AE43",
+      "name": "Notebook",
+      "icon": "macbook",
+      "slots": [
+        {
+          "id": "6EDD2131-5612-4DDD-9274-305D9E24F36F",
+          "bundle": "com.openai.codex",
+          "app": "Codex",
+          "target": "internal",
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "w": 50,
+            "h": 100,
+            "anchor": 0,
+            "points": false,
+            "keepWidth": false,
+            "keepHeight": false
+          },
+          "title": "",
+          "rule": "none",
+          "remaining": false,
+          "order": 0
+        },
+        {
+          "id": "F6128828-C35D-4E9F-8787-571534ADE9B0",
+          "bundle": "com.google.Chrome",
+          "app": "Chrome",
+          "target": "internal",
+          "frame": {
+            "x": 50,
+            "y": 0,
+            "w": 50,
+            "h": 100,
+            "anchor": 0,
+            "points": false,
+            "keepWidth": false,
+            "keepHeight": false
+          },
+          "title": "",
+          "rule": "none",
+          "remaining": false,
+          "order": 0
+        }
+      ],
+      "mode": "manual",
+      "launch": false,
+      "others": "keep",
+      "raise": false
+    },
+    {
+      "id": "F3C10576-9766-4960-87A6-56CF458B65F7",
+      "name": "Escritório",
+      "icon": "briefcase",
+      "slots": [
+        {
+          "id": "9801C102-9368-4156-930D-FD354D0926B6",
+          "bundle": "com.openai.codex",
+          "app": "Codex",
+          "target": "external:0",
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "w": 66.66666666666667,
+            "h": 100,
+            "anchor": 0,
+            "points": false,
+            "keepWidth": false,
+            "keepHeight": false
+          },
+          "title": "",
+          "rule": "none",
+          "remaining": false,
+          "order": 0
+        },
+        {
+          "id": "1D8D9F9D-F906-4C59-9D02-A0DEC29F84EE",
+          "bundle": "com.google.Chrome",
+          "app": "Chrome",
+          "target": "external:0",
+          "frame": {
+            "x": 66.66666666666667,
+            "y": 0,
+            "w": 33.333333333333336,
+            "h": 100,
+            "anchor": 0,
+            "points": false,
+            "keepWidth": false,
+            "keepHeight": false
+          },
+          "title": "",
+          "rule": "none",
+          "remaining": false,
+          "order": 0
+        },
+        {
+          "id": "2F5FB8E6-BFFA-4839-AAD1-4528685E4D2D",
+          "bundle": "xyz.hypercubelabs.hyperbots",
+          "app": "Hyper Bots",
+          "target": "internal",
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 100,
+            "anchor": 0,
+            "points": false,
+            "keepWidth": false,
+            "keepHeight": false
+          },
+          "title": "",
+          "rule": "none",
+          "remaining": false,
+          "order": 0
+        }
+      ],
+      "mode": "manual",
+      "launch": false,
+      "others": "keep",
+      "raise": false
+    },
+    {
+      "id": "624CD71F-EF9C-470D-BD8D-42A34114D89B",
+      "name": "Escritório expandido",
+      "icon": "display.2",
+      "slots": [
+        {
+          "id": "C32A7902-FC98-4545-8A18-A5A1927D3122",
+          "bundle": "com.openai.codex",
+          "app": "Codex",
+          "target": "external:0",
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "w": 66.66666666666667,
+            "h": 100,
+            "anchor": 0,
+            "points": false,
+            "keepWidth": false,
+            "keepHeight": false
+          },
+          "title": "",
+          "rule": "none",
+          "remaining": false,
+          "order": 0
+        },
+        {
+          "id": "7F2086DD-3FFE-48FD-B8AF-026E4DA68095",
+          "bundle": "com.apple.Terminal",
+          "app": "Terminal",
+          "target": "external:0",
+          "frame": {
+            "x": 66.66666666666667,
+            "y": 0,
+            "w": 33.333333333333336,
+            "h": 100,
+            "anchor": 0,
+            "points": false,
+            "keepWidth": false,
+            "keepHeight": false
+          },
+          "title": "",
+          "rule": "none",
+          "remaining": false,
+          "order": 0
+        },
+        {
+          "id": "C2C08438-0A2F-4869-AAEB-9A738751653B",
+          "bundle": "com.google.Chrome",
+          "app": "Chrome",
+          "target": "external:1",
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 100,
+            "anchor": 0,
+            "points": false,
+            "keepWidth": false,
+            "keepHeight": false
+          },
+          "title": "",
+          "rule": "none",
+          "remaining": false,
+          "order": 0
+        },
+        {
+          "id": "52682231-5455-4BAD-A57F-E02DA7BE8363",
+          "bundle": "xyz.hypercubelabs.hyperbots",
+          "app": "Hyper Bots",
+          "target": "internal",
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "w": 100,
+            "h": 100,
+            "anchor": 0,
+            "points": false,
+            "keepWidth": false,
+            "keepHeight": false
+          },
+          "title": "",
+          "rule": "none",
+          "remaining": false,
+          "order": 0
+        }
+      ],
+      "mode": "manual",
+      "launch": false,
+      "others": "keep",
+      "raise": false
+    }
+  ]
+}
