@@ -1,35 +1,11 @@
-# Security Policy
+# Security and privacy
 
-Rectangle is maintained by a single developer. While I take security seriously, I appreciate your patience and responsible disclosure to help protect Rectangle users.
+Windows uses macOS Accessibility to move and resize windows. Local layout exports can contain app identifiers, display details, and optional title rules. Only import data from a source you trust. Review automatic profiles and app launch settings before applying a layout.
 
-## Supported Versions
+The optional workspace URL handler lets other applications request layout operations. Turn it off under **Layouts → Edit layouts… → Tools** when it is no longer needed.
 
-Security fixes are applied only to the latest stable release.
+## Reporting a vulnerability
 
-| Version | Supported |
-| ------- | --------- |
-| Latest  | ✅ Yes    |
-| All Past| ❌ No     |
+Please use **Security → Report a vulnerability** on this repository if private reporting is available. Otherwise, request a private contact channel from the repository owner without posting sensitive details. Do not send a report to an unrelated project's maintainers.
 
-## Scope and Privileges
-
-Rectangle requires **macOS Accessibility Permissions** (`AXUIElement`) to manage windows. 
-
-* **Local Only:** Rectangle runs entirely locally. It never collects, logs, or transmits window layouts, keystrokes, or personal data.
-* **Network Access:** Limited strictly to checking for updates via the Sparkle framework (if enabled).
-
-## Reporting a Vulneraging / Contact
-
-**Please do not open a public GitHub issue or discussion for security bugs.**
-
-If you find a vulnerability, please report it privately:
-
-* **Email:** ryan@ryanhanson.dev
-
-### Please Include:
-1. A brief description of the issue and potential impact.
-2. Step-by-step instructions (or a proof-of-concept script) to reproduce it.
-3. Your version of Rectangle and macOS.
-
-I will review your report and respond within 48 hours to coordinate a patch and public disclosure.
-
+Include the affected build, macOS version, expected behavior, and minimal reproduction steps using synthetic data. Remove personal window titles, local paths, credentials, and hardware identifiers from attachments.

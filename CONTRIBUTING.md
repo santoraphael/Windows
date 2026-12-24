@@ -1,22 +1,15 @@
-# Contributing
+# Contributing to Windows for macOS
 
-## Feature Requests
+## Report an issue
 
-Rectangle is not accepting any new feature requests at this time, sorry. You can file a feature request for a feature that you plan to implement and submit a pull request for, so that the feature can be reviewed and you will know ahead of time if the feature will be rejected.  
+Check [existing issues](https://github.com/santoraphael/Windows/issues) for the same behavior. Include your macOS and app versions, the app you were moving, the number and arrangement of displays, and the smallest sequence that reproduces the problem. Use fictional window names. See [Security](SECURITY.md) for private reports.
 
-## Bugs
+## Propose a change
 
-Please search through the existing issues, open and closed, before filing a new bug.
-Add the version of Rectangle, the version of the OS, and screenshots or videos as necessary.
+1. Start from the `windows` branch. Describe the user action and expected result in your pull request.
+2. Keep geometry and matching logic testable without moving real windows. Use synthetic displays and fictional apps in fixtures.
+3. Run `Scripts/test.sh` and `Scripts/build.sh`. The latter verifies the universal package and license notices.
+4. For a UI change, include the macOS version, display setup, and manual checks performed. Distinguish simulated display changes from physical reconnections.
+5. Update the English and Brazilian Portuguese instructions if behavior changed.
 
-## Coding Style
-
-Please match the existing coding style as much as possible.
-
-## License
-
-By contributing to Rectangle you agree that your contributions will be licensed under its MIT license.
-
-## Incentives
-
-Logic from Rectangle is used in the [Multitouch](https://multitouch.app) app. The [Rectangle Pro](https://rectangleapp.com/pro) app is entirely built on top of Rectangle. If you contribute significant code or localizations that get merged into Rectangle, you get a free license of Multitouch or Rectangle Pro. Contributors to Sparkle, MASShortcut, or Spectacle can also receive free Multitouch or Rectangle Pro licenses (just send me an email).
+Do not commit personal layout exports, signing identities, build products, or local Xcode settings. Contributions are covered by the [MIT License](LICENSE).

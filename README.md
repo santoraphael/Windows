@@ -1,75 +1,194 @@
-# Windows para macOS · 0.1.0
+<div align="center">
+  <img src="Docs/Windows.png" width="112" height="112" alt="Windows app icon">
+  <h1>Windows for macOS</h1>
+  <p>Snap a window with the keyboard. Save your whole desk. Pick up where you left off when your displays change.</p>
+  <p><a href="#build-and-install">Installation</a> · <a href="#keyboard-shortcuts">Shortcuts</a> · <a href="#save-your-first-layout">Layouts</a> · <a href="#automation">Automation</a> · <a href="README.pt-BR.md">Português do Brasil</a></p>
+</div>
 
-Gerenciador local de janelas, derivado do Rectangle MIT. O nome é uma paródia para uso pessoal. Projeto independente, sem vínculo com Microsoft ou Rectangle. A identidade, o ícone e o nome precisam de revisão antes de uma distribuição pública. A branch `windows` contém as adaptações sobre o [Rectangle 2.0.7](https://github.com/rxhanson/Rectangle/tree/79a922da41a8ecb19c5844591e19cdd90a9fb67c). [Licença MIT e crédito ao Spectacle](LICENSE).
+Windows is a menu bar app for macOS. It remembers where your windows belong on each display and lets you switch between named arrangements. You can use it with a laptop on its own, a desk full of monitors, or both.
 
-## Começar
+Imagine writing code on an ultrawide display with a terminal beside the editor and documentation on a second monitor. When you take the laptop to a meeting, you want your editor and browser side by side. Save both arrangements once, then switch from the menu or let Windows choose when the displays change.
 
-1. Se você clonou o repositório, [compile o aplicativo](#compilar-testar-e-reverter) para gerar o pacote. Extraia **Windows-0.1.0-universal.zip** em uma pasta local fora do iCloud Drive, como Downloads, e abra **Windows.app**. O app vive na barra de menus, no ícone de quatro quadrados. Para evitar dois gerenciadores reagindo ao mesmo atalho, encerre temporariamente o Rectangle oficial durante o uso do Windows. A configuração dele permanece intacta.
-2. No macOS deste teste, abra **Ajustes do Sistema → Privacidade e Segurança → Controle do Dispositivo e Acesso a Dados** e autorize **Windows** a controlar janelas. Em versões anteriores, o painel se chama **Acessibilidade**. Use o botão do próprio app para chegar à seção. Se trocar a compilação assinada localmente, o macOS pode exigir nova autorização. O núcleo de layouts não precisa de gravação da tela. As miniaturas opcionais do Layout Helper herdado são um recurso separado.
-3. No menu **Layouts → Editar layouts… → Monitores e atalhos**, habilite **Memorizar a última disposição de cada conjunto de telas**. Confirme **Conectar** e **Desconectar**. A memória é opcional e local. Para recuperar também ao despertar ou reiniciar o app, marque **Despertar** e **Iniciar**. Ative **Abrir ao iniciar sessão** nos ajustes gerais se desejar.
-4. Com as telas conectadas, organize as janelas. Aguarde o fim do arraste e pelo menos dois segundos. Para uma referência imutável, selecione **Layouts → Salvar disposição atual**. Dê um nome ao layout, escolha **Vincular às telas atuais**, confira a prévia e clique em **Salvar**.
-5. Faça o mesmo com o MacBook sozinho. Para aplicar sem automação, escolha o layout pelo menu ou grave seu atalho. **Aplicar** move as janelas sem salvar a edição. **Salvar** grava sem movimentar. Salve antes de trocar de layout.
+## Choose how Windows remembers your desk
 
-O perfil exato inclui a tela principal, a posição, o tamanho lógico, a rotação e a escala. **Mesmo hardware** tolera mudanças nessas propriedades. A ordem de escolha é exato, hardware, memória exata, memória do mesmo hardware e alternativo. Dentro de cada nível prevalece a ordem da lista. Se preferir memorizar mudanças diárias, deixe os layouts nomeados em modo manual. Um perfil intencional tem precedência sobre a memória. Nenhuma escolha automática se aplica com identificação ambígua. Defina apelidos distintos antes de salvar em monitores idênticos. Quando falta série confiável, um apelido acompanha a posição lógica entre telas iguais. Confira depois de trocar cabos ou posições.
+| What you want | What to use | What changes over time |
+| --- | --- | --- |
+| Return to a favorite arrangement whenever you want | A **Manual** layout | The saved rules stay the same until you edit them. |
+| Always start with the same arrangement at a particular desk | An **Exact configuration** or **Same hardware** profile | Windows applies the named layout on the triggers you enable. |
+| Resume wherever you left each window | **Remember the last arrangement per display setup** | Windows updates a separate snapshot as you work. |
 
-## Importar os três exemplos
+You can keep a manual layout as a reliable starting point while automatic memory follows your day-to-day changes.
 
-No rodapé da lista de layouts, escolha **Importar** e selecione [Examples/Perfis.json](Examples/Perfis.json). Use **Adicionar**. Os exemplos começam manuais, sem abrir aplicativos. Os identificadores de Codex, Chrome e Hyper Bots foram conferidos nos pacotes locais.
+## Build and install
 
-|Perfil|Tela interna|Primeira externa|Segunda externa|
-|---|---|---|---|
-|Notebook|Codex e Chrome em metades|—|—|
-|Escritório|Hyper Bots|Codex ⅔ e Chrome ⅓|—|
-|Escritório expandido|Hyper Bots|Codex ⅔ e Terminal ⅓|Chrome|
+The **0.1.0** package targets macOS 14 or later and contains both Apple silicon and Intel executables. The build and tests were run on Apple silicon with Xcode 27.3. Intel hardware testing is still pending.
 
-“Primeira externa” segue a ordem espacial do macOS. Ajuste os destinos de cada regra de acordo com a mesa. O exemplo expandido usa a primeira externa para código, sem supor que ela seja a principal do sistema. Para um perfil com tampa fechada, vincule um layout enquanto apenas as externas estiverem ativas. Para evitar sobreposição na ausência de telas, vincule os perfis antes de ativá-los. Um destino ausente em aplicação manual recai na principal.
+1. Install Xcode and select its command-line tools. The first build downloads the pinned Swift package dependency.
+2. Clone the repository and run the build script.
 
-## Mover com as setas
+   ```sh
+   git clone https://github.com/santoraphael/Windows.git
+   cd Windows
+   Scripts/build.sh
+   ```
 
-Por padrão, **Control + Option + seta** ocupa a metade correspondente da tela. **Control + Option + ⌫** restaura a posição anterior.
+3. Extract `.build/Windows/Windows-0.1.0-universal.zip`, move **Windows.app** to **Applications**, and open it. The four-pane icon appears in the menu bar.
+4. Follow the app's prompt to grant **Accessibility** access in **System Settings → Privacy & Security**. This lets Windows move and resize other apps' windows. Reopen Windows if the permission change has not taken effect.
+5. Pause any other utility that handles the same keyboard shortcuts or screen edges. Focus a resizable window and try **Control + Option + →** with the default shortcut preset.
 
-Para usar **Control + seta**, abra os atalhos de teclado do Mission Control nos Ajustes do Sistema. Libere as quatro combinações usadas por Mission Control, janelas do aplicativo e mudança de mesa para a esquerda e para a direita. Em **Windows → Shortcuts**, grave **⌃←**, **⌃→**, **⌃↑** e **⌃↓** em **Left**, **Right**, **Top** e **Bottom**. A troca vale para o Mac inteiro e não altera os gestos do trackpad.
+The build script checks both architectures, the app signature, and the bundled license notices. It produces a locally signed, unnotarized build. macOS may ask for permission again after you replace the app.
 
-Em **Behavior**, ative **Animate windows** para deslizar a janela com aceleração e desaceleração suaves. O movimento por teclado na mesma tela dura cerca de 0,18 s em janelas compatíveis. O aplicativo respeita **Reduzir Movimento**. Os atalhos, a animação e os perfis salvos são configurações locais de cada Mac.
+## Keyboard shortcuts
 
-## Editor, atalhos e ferramentas
+These are the standard bindings for the Control + Option preset. Open **Shortcuts** to inspect the active preset or record your own combinations.
 
-- Use **+ → Capturar…** para todas, tela ativa, aplicativo ou seleção múltipla com ⌘. O título só é guardado quando solicitado. A busca, os botões de ordenar e a duplicação ficam à esquerda. Selecione uma regra e arraste o retângulo ou o controle inferior direito. X e Y crescem para a direita e para baixo, em pontos lógicos ou porcentagem da área útil. A troca de unidade converte o retângulo visível e o ancora no canto superior esquerdo.
-- Use um bundle ID ou `*` como curinga. **Restantes** inclui todas as janelas ainda disponíveis. Um título pode ser exato, trecho, expressão regular ou similaridade por palavras. Se janelas indistinguíveis forem fechadas e recriadas, sua identidade anterior não pode ser garantida. A abertura de apps é opcional. O prazo de espera é de seis segundos, sem garantia de abas, documentos ou sessões.
-- Grave **Alternar layouts** para mudar de perfil com uma combinação. As setas opcionais oferecem ⌃⌥⌘ e outras combinações. Quando há conflito, o app informa os atalhos recusados. A sequência expira em 1,6 s ou ao trocar de janela. Direita seguida de cima forma o canto superior direito. A mesma direção pode variar largura, mudar de tela ou parar. **Maximizar ou restaurar** não usa tela cheia nativa.
-- Em **Ferramentas**, adicione uma grade ou ⅔ + ⅓. O arraste nativo do app precisa estar habilitado. Segure ⇧ ao mover pela barra de título, solte na prévia ou cancele com Esc. Vence a primeira zona aplicável da lista. Variações específicas de monitor têm precedência sobre resolução, orientação e medidas gerais. Favoritas e layouts aparecem em **Ações rápidas** próximo ao cursor. A sequência de uma ação personalizada reinicia após dois segundos.
-- Gestos ficam desligados inicialmente. Posicione o cursor, mantenha os modificadores selecionados, desloque e solte. Para mover livremente, mantenha ⌥ antes da combinação. Para redimensionar, mantenha ⇧. A prévia é aplicada ao soltar. Esc cancela. O trackpad funciona como ponteiro. O botão central opcional preserva o clique original.
-- **Dividir duas** e **Uma grande e duas pequenas** usam a janela ativa e outras visíveis da mesma tela. **Preencher** procura o maior retângulo encostado à borda pedida, sem sobrepor outras janelas, com mínimo de 80 × 60 pt ou o mínimo do app. Sem candidato, preserva a posição. Uma regra com bundle do app, destino e **Restantes** posiciona todas as suas janelas na mesma zona.
-- Habilite o Todo Mode nos ajustes de comportamento. Escolha app, janela, lado, unidade e largura nos controles existentes. **Ferramentas** acrescenta a tela de destino. A reserva tem teto de 75%. O painel não força a ordem de sobreposição.
+| Keys | Action |
+| --- | --- |
+| ⌃ ⌥ ← / → | Snap to the left or right half |
+| ⌃ ⌥ ↑ / ↓ | Snap to the top or bottom half |
+| ⌃ ⌥ U / I | Snap to the top-left or top-right corner |
+| ⌃ ⌥ J / K | Snap to the bottom-left or bottom-right corner |
+| ⌃ ⌥ Return | Maximize within the usable display area |
+| ⌃ ⌥ ⌫ | Restore the focused window's previous frame |
+| ⌃ ⌥ ⌘ ← / → | Move to the previous or next display |
 
-## Recuperação e privacidade
+### Use Control and a single arrow
 
-**Pausar 15 min** impede automatismos. **Desfazer layout** recupera o último lote com alterações enquanto a janela original estiver disponível. O histórico dos comandos tradicionais é independente. As gavetas usam a minimização do macOS. Clique na aba ou use **Recuperar todas as janelas**. O Dock continua disponível. O diário tenta recuperar apenas correspondências únicas de app e frame na próxima abertura. Janelas com correspondência ambígua devem ser restauradas no Dock.
+If you prefer **Control + →**, first free the corresponding shortcuts under **System Settings → Keyboard → Keyboard Shortcuts → Mission Control**. Check Mission Control, Application windows, and moving left or right a space. Reassigning these keys affects the entire Mac. You can keep the trackpad gestures.
 
-Em `~/Library/Application Support/local.janelinhas.windows/`, os arquivos `layouts.json`, `memory.json` e `drawers.json` são independentes. A memória guarda até 32 configurações, sem títulos. Desligá-la interrompe novas capturas. O diagnóstico em **Resultados** exporta índices de regras e resultados. A exportação completa de layouts pode incluir títulos autorizados e dados dos monitores. A importação dos atalhos tradicionais usa o JSON em **Ajustes do app** e aceita arquivos exportados pelo Rectangle. São criados backups locais antes da substituição.
+In **Shortcuts**, record **⌃←**, **⌃→**, **⌃↑**, and **⌃↓** for **Left**, **Right**, **Top**, and **Bottom**. To add a gentle slide, enable **Behavior → Extras → Animate windows**. A keyboard move on the same display takes about 180 ms for supported windows. The animation respects Reduce Motion.
 
-A transferência manual em **Ferramentas** usa uma pasta escolhida pelo usuário, que pode estar no iCloud Drive. A publicação envia apenas os layouts marcados, retirando títulos, variações e identificadores de tela. Nomes e rótulos definidos pelo usuário ainda são compartilhados. Receber pede confirmação para mesclar por UUID e desliga abertura, ocultação e perfis automáticos recebidos. O Finder cuida da replicação. Não há resolução automática de edições simultâneas. Dados locais continuam disponíveis sem iCloud.
+### Compose corners and cycle widths
 
-## Automação
+Open **Layouts → Edit layouts… → Displays & shortcuts → Sequential arrows** and choose a free modifier combination. This optional mode has its own arrow behavior.
 
-Com o app aberto, habilite **Permitir comandos janelinhas://** apenas se confiar nas origens das URLs. Outros apps e links externos podem solicitar as mesmas ações. Não há servidor HTTP. O comando `list` local lê apenas o arquivo do fork e imprime UUIDs e nomes. A URL `janelinhas://workspace?name=list` abre o editor. Para Atalhos do macOS use a ação Abrir URLs.
+- Press **→** followed by **↑** to place the window in the upper-right quarter.
+- Repeat **←** or **→** to cycle through half, two-thirds, and one-third widths. You can choose **Cross displays** or **Stay** instead.
+- Press **↑** on its own to maximize or **↓** to restore.
+
+A sequence resets after 1.6 seconds or when focus changes. **Reset on release** also clears the sequence when you let go of the modifiers. Check the conflict list if a combination is already taken.
+
+## Save your first layout
+
+1. Arrange the windows you want to keep. Bring them onto the visible desktop and leave native full screen.
+2. Click the menu bar icon and choose **Layouts → Save current layout**. Windows captures eligible visible windows and opens the editor.
+3. Give the layout a name such as **Writing**. Keep **Profile** on **Manual** to recall it yourself. For automatic recall, choose **Bind current screens**. This switches a manual layout to **Exact configuration**.
+4. Inspect the preview. Drag a window outline to move it or its lower-right handle to resize it. Use **Save** to keep your edits. **Apply** moves windows using the current rules.
+5. Move a window, then choose **Layouts → Writing** to try the saved arrangement. **Undo layout** reverses the last batch of changes while the original windows are available.
+
+To save just one app or display, use **+ → Capture…** in the editor. You can also select individual windows. Leave **Titles** off unless you need a title to distinguish windows of the same app.
+
+### Match windows precisely
+
+Each rule describes an app, a target display, and a frame. Use logical points for a fixed size or percentages for a frame that scales with the available area. Coordinates start at the top left. The app can enforce a minimum size.
+
+Rules can match an app by bundle identifier, use `*` for any app, or narrow the match by title. Title matching supports exact text, a substring, a regular expression, or word similarity. **Remaining** matches all eligible windows that earlier rules have left unassigned.
+
+**Launch missing apps** is optional. Windows waits up to six seconds for eligible windows. A layout stores placement rules. Reopening individual files, browser tabs, and sessions depends on the other app. Two indistinguishable windows may swap places after they are closed and recreated.
+
+## Work across multiple displays
+
+Open **Layouts → Edit layouts… → Displays & shortcuts**. Enable **Remember the last arrangement per display setup** and select **Connect** and **Disconnect**. Arrange the windows on your desk and give Windows a couple of seconds to record the changes. Disconnect the external displays, arrange the laptop screen, then reconnect to try the saved desk arrangement.
+
+You can also enable **Wake**, **Launch**, and **New window**. **Launch** runs when Windows starts. Turn on launch at login separately if you want the app to start with your Mac.
+
+When multiple profiles could apply, Windows checks them in this order.
+
+| Priority | Match |
+| --- | --- |
+| 1. Exact configuration | The same displays, primary display, positions, logical sizes, rotation, and scale |
+| 2. Same hardware | The same displays, even after rearranging them or changing resolution |
+| 3. Exact memory | The most recent snapshot of this exact configuration |
+| 4. Hardware memory | The most recent snapshot for these displays in a different arrangement |
+| 5. Fallback | A layout you marked for otherwise unmatched setups |
+
+The first named profile in a matching category wins. Move a profile higher in the list to give it priority. If an old layout keeps overriding a newer snapshot, switch that layout back to **Manual**.
+
+For two identical displays, assign distinct aliases before binding a layout. Windows pauses automatic matching when it cannot distinguish displays. If the displays lack unique identifiers, check the aliases after changing cables or swapping their positions.
+
+### Try the included examples
+
+Download [the sample layouts](Examples/Perfis.json) or use the file in your clone. In the layout editor, choose **Import → Merge**. All three examples start in Manual mode with app launching off. Edit the app and display targets to suit your desk.
+
+| Layout | Built-in display | First external display | Second external display |
+| --- | --- | --- | --- |
+| Notebook | Codex and Chrome side by side | — | — |
+| Escritório | Hyper Bots | Codex ⅔, Chrome ⅓ | — |
+| Escritório expandido | Hyper Bots | Codex ⅔, Terminal ⅓ | Chrome |
+
+External displays follow their spatial order. If you work with the lid closed, bind the layout while only the external displays are active. Applying a layout manually with a missing target can place multiple windows on the primary display.
+
+## Make room for the way you work
+
+- **Drop zones.** In **Tools**, enable Shift-drag zones and add a grid or a **⅔ + ⅓** split. With drag snapping enabled, hold Shift while dragging a title bar. Release on the preview or press Escape to cancel. The first matching zone in the list wins.
+- **Quick actions.** Assign a shortcut to open your favorite actions and layouts near the pointer. You can change the order of built-in actions in Tools.
+- **Groups.** Use **Split two** or **Large and two small** to arrange visible windows around the focused one. Optional reflow rearranges the group when a member closes or minimizes.
+- **Drawers.** Park a window at a screen edge and click its tab to bring it back. Drawers use macOS minimization, so the Dock remains a recovery option.
+- **Pointer gestures.** Enable gestures in Tools, hold the chosen modifiers, move the pointer, and release to apply the preview. Escape cancels the gesture.
+
+## Automation
+
+Run the helper from the repository root. The list command reads saved layout names and UUIDs locally.
 
 ```sh
 Scripts/windows list
-Scripts/windows apply UUID
+```
+
+For the other commands, open Windows and enable **Tools → Local automation → Allow janelinhas:// commands from other apps**. Replace the example UUID with one returned by the list command.
+
+```sh
+Scripts/windows apply 12345678-1234-1234-1234-123456789ABC
 Scripts/windows save
 Scripts/windows undo
 ```
 
-## Compilar, testar e reverter
+**Save** captures a new layout. **Undo** reverses the last layout operation. To apply a layout from Apple Shortcuts, use the **Open URLs** action with a URL like `janelinhas://workspace?name=apply&id=12345678-1234-1234-1234-123456789ABC`.
 
-Requer Xcode 27.3 no ambiente verificado. O nome do scheme e do módulo Swift permanece Rectangle para preservar os testes. O aplicativo gerado é Windows. MASShortcut está fixado na revisão 30e95b68937745394bebcdf4f72fa4ce2d90cdb5. A primeira resolução precisa de acesso ao GitHub.
+Enabling this option lets other apps and links request workspace actions. Leave it off if you only use the menu and keyboard shortcuts.
+
+## Privacy and local storage
+
+The layout engine uses macOS Accessibility and visible window geometry. It works without screen recording permission. Optional window thumbnails are a separate feature. You can use layouts offline without an account.
+
+Windows stores its data in `~/Library/Application Support/local.janelinhas.windows/`.
+
+| File | Contents |
+| --- | --- |
+| `layouts.json` | Named layouts, window rules, and any titles you chose to save |
+| `memory.json` | Up to 32 display snapshots without window titles |
+| `drawers.json` | Recovery information for parked windows |
+
+Review full JSON exports before sharing them. They may contain window titles, app identifiers, and display details. **Results → Export title-free diagnostic** is a better starting point for a bug report.
+
+For manual transfer between Macs, choose a shared folder under **Tools**, select layouts, and choose **Publish selection**. The portable copy removes window titles, display identifiers, and display-specific variations. Your layout names and labels remain visible. On the other Mac, use **Receive…** and review the merge before confirming. Avoid publishing from both Macs at once.
+
+## Troubleshooting
+
+| Symptom | What to check |
+| --- | --- |
+| A shortcut switches desktops | Free the combination in Mission Control or choose a different binding in Shortcuts. |
+| A window is missing from a capture | Bring it to the visible desktop, unminimize it, and close modal dialogs. Check Accessibility access. |
+| A window stops short of a zone | Try a larger zone. Some apps enforce a minimum window size. |
+| Windows move after a display change | Choose **Pause 15 min** while you adjust the automatic profiles. Check **Results** for the outcome of each rule. |
+| A keyboard move is instant | Check **Animate windows**, Reduce Motion, and cooperative corner resizing. Transfers between displays can be immediate. |
+| You want to undo a move | Use **⌃ ⌥ ⌫** for a single shortcut move or **Undo layout** for a batch. |
+
+## Development and testing
+
+The app uses Swift, AppKit, SwiftUI, and the macOS Accessibility APIs. The build scripts select the Xcode project and scheme. Run them from the repository root.
 
 ```sh
+Scripts/test.sh
 Scripts/build.sh
-xcodebuild -project Rectangle.xcodeproj -scheme Rectangle -destination 'platform=macOS,arch=arm64' -derivedDataPath .build/Tests CODE_SIGN_IDENTITY=- test
+Scripts/verify.sh .build/Windows/Windows-0.1.0-universal.zip
 ```
 
-Pacote em `.build/Windows/Windows-0.1.0-universal.zip`. O script verifica uma extração temporária fora da pasta sincronizada para impedir que FinderInfo, acrescentado pelo File Provider, invalide a verificação estrita. Assinatura local ad hoc. Distribuição externa exige identidade Developer ID Application, assinatura própria, notarização e revisão da marca. Sem Sparkle e sem canal oficial. Para reverter, encerre Windows, restaure um JSON pelo painel correspondente ou crie um worktree de uma revisão anterior com `git worktree add ../Windows-P0 windows-p0`. O código do Rectangle está preservado no histórico.
+The tests cover window geometry, display matching, persistence, shortcut sequences, and recovery. Physical display changes and app-specific resizing still need hands-on testing. The [test report](Docs/Testes.md) records the scenarios and limitations in Portuguese.
 
-Consulte [paridade e arquitetura](Docs/Paridade.md), [validação](Docs/Testes.md) e [documentação histórica do projeto original](Docs/Rectangle-original.md).
+When reporting a problem, include the app version, macOS version, display arrangement, and steps to reproduce it. Use fictional window titles and remove personal data from screenshots and diagnostics. See [Contributing](CONTRIBUTING.md) and [Security](SECURITY.md).
+
+## License
+
+Distributed under the [MIT License](LICENSE). The app includes the applicable copyright and license notices for its components, including [MASShortcut](https://github.com/rxhanson/MASShortcut).
+
+Windows for macOS is an independent project. It is not affiliated with or endorsed by Microsoft or Apple.

@@ -1,13 +1,13 @@
 ---
 name: Feature idea
-about: Please use the Discussions tab to share a feature idea ⬆️
-title: ''
-labels: 'enhancement'
-assignees: ''
-contact_links:
-  - name: Rectangle Discussions
-    url: https://github.com/rxhanson/Rectangle/discussions
-    about: Please discuss feature ideas here.
+about: Suggest a window layout, action, or workflow improvement
+labels: enhancement
 ---
 
-Feature ideas are now kept in the [discussions tab](https://github.com/rxhanson/Rectangle/discussions). Please create an issue there, not here.
+## What are you trying to do?
+
+Describe your workflow and where it becomes difficult.
+
+## How should it work?
+
+Give an example with a simple display arrangement and fictional windows. Mention any existing shortcuts or behaviors you want to preserve.
