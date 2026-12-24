@@ -126,6 +126,7 @@ struct FullScreenSnapGate: Equatable {
 }
 
 class SnappingManager {
+    weak var workspaceGesture: DirectionalGesture?
     
     private let fullIgnoreIds: [String] = Defaults.fullIgnoreBundleIds.typedValue ?? ["com.install4j", 
                                                                                       "com.mathworks.matlab",
@@ -363,6 +364,7 @@ class SnappingManager {
         case .keyDown:
             if box?.waitingForPlacement == true { box?.orderOut(nil) }
             guard event.keyCode == 53, nativeGesture.held else { return }
+            workspaceGesture?.cancel()
             nativeGesture.cancel()
             currentSnapArea = nil
             withdrawSnapPreview()
@@ -402,6 +404,14 @@ class SnappingManager {
             }
             nativeGesture.end()
             traceNativeInput(event, phase: "up")
+            if windowMoving, !nativeGesture.cancelled, workspaceGesture?.drag(event,windowElement,release:true) == true {
+                currentSnapArea = nil
+                nativeSizeRestore = nil
+                withdrawSnapPreview()
+                resetNativeDragState()
+                windowMoving = false
+                return
+            }
             if windowMoving, currentSnapArea != nil { WindowAnimator.shared.finish() }
             if currentSnapArea != nil {
                 // A coalesced final drag can leave the preview on the previous screen.
@@ -479,6 +489,11 @@ class SnappingManager {
                 }
             }
             if windowMoving {
+                if workspaceGesture?.drag(event,windowElement,release:false) == true {
+                    currentSnapArea = nil
+                    withdrawSnapPreview()
+                    return
+                }
                 retryNativeSizeRestore(cursor: event.cgEvent?.location)
                 if !canSnap(event) {
                     if currentSnapArea != nil {

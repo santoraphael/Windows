@@ -102,6 +102,10 @@ struct Slot: Codable, Identifiable {
         if rule == .regex { return (try? NSRegularExpression(pattern:title)) != nil }
         return true
     }
+    func resolved(_ display: Monitor) -> FrameSpec {
+        let a = display.area
+        return variant?[display.id] ?? variant?["\(Int(display.bounds.width))x\(Int(display.bounds.height))"] ?? variant?[a.width > a.height ? "landscape":"portrait"] ?? frame
+    }
     func accepts(_ window: LiveWindow) -> Bool {
         guard bundle == "*" || window.bundle == bundle else { return false }
         switch rule {
@@ -204,7 +208,7 @@ enum LayoutPlanner {
             for w in inventory where !used.contains(w.id) && (!reserved.contains(w.id) || affinity[s.id] == w.id) && s.accepts(w) {
                 guard let display = t.target(s.target,from:w.rect) ?? t.screens.first else { continue }
                 let a = display.area
-                let spec = s.variant?[display.id] ?? s.variant?["\(Int(display.bounds.width))x\(Int(display.bounds.height))"] ?? s.variant?[a.width > a.height ? "landscape":"portrait"] ?? s.frame
+                let spec = s.resolved(display)
                 let r = spec.frame(in:a,original:w.rect)
                 let distance = hypot(w.rect.midX-r.midX,w.rect.midY-r.midY)
                 let cost: CGFloat = affinity[s.id] == w.id ? -1 : distance + abs(CGFloat(w.order)-CGFloat(s.order))*0.01

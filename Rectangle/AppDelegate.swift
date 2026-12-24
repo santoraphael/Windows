@@ -7,6 +7,7 @@ import os.log
 @main
 class AppDelegate: NSObject, NSApplicationDelegate {
 
+    lazy var workspaceActions = WorkspaceActions(layouts)
     lazy var layouts = LayoutCoordinator()
     private let layoutItem = NSMenuItem(title:"Layouts",action:nil,keyEquivalent:"")
     private let accessibilityAuthorization = AccessibilityAuthorization()
@@ -187,6 +188,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
             self?.openPreferences(NSApp as Any)
             (self?.settingsWindowController?.contentViewController as? SettingsTabViewController)?.selectedTabViewItemIndex = SettingsTabViewController.Tab.layouts.rawValue
         }
+        snappingManager.workspaceGesture = workspaceActions.gesture
         layouts.start()
         checkForProblematicApps()
         MacTilingDefaults.checkForBuiltInTiling(skipIfAlreadyNotified: true)
