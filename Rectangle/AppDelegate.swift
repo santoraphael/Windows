@@ -7,6 +7,8 @@ import os.log
 @main
 class AppDelegate: NSObject, NSApplicationDelegate {
 
+    lazy var layouts = LayoutCoordinator()
+    private let layoutItem = NSMenuItem(title:"Layouts",action:nil,keyEquivalent:"")
     private let accessibilityAuthorization = AccessibilityAuthorization()
     private let statusItem = RectangleStatusItem.instance
     static let windowHistory = WindowHistory()
@@ -68,6 +70,8 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         mainStatusMenu.autoenablesItems = false
         addMenuIcons()
         addAppNotAllowedMenuItem()
+        mainStatusMenu.insertItem(layoutItem,at:0)
+        layoutItem.submenu = layouts.menu()
         addWindowActionMenuItems()
 
         NotificationCenter.default.addObserver(self, selector: #selector(rebuildMenu), name: .showAdditionalSizesInMenuChanged, object: nil)
@@ -178,6 +182,12 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         self.greenButtonManager = GreenButtonManager()
         self.newWindowActionManager = NewWindowActionManager()
         self.initializeTodo()
+        layouts.onEdit = { [weak self] in
+            SettingsTabViewController.currentTab = .layouts
+            self?.openPreferences(NSApp as Any)
+            (self?.settingsWindowController?.contentViewController as? SettingsTabViewController)?.selectedTabViewItemIndex = SettingsTabViewController.Tab.layouts.rawValue
+        }
+        layouts.start()
         checkForProblematicApps()
         MacTilingDefaults.checkForBuiltInTiling(skipIfAlreadyNotified: true)
     }
@@ -333,6 +343,7 @@ extension AppDelegate: NSMenuDelegate {
             return
         }
 
+        layoutItem.submenu = layouts.menu()
         let appNotAllowed = AppControlAccess.frontmostAppNotAllowed()
         appNotAllowedMenuItem.representedObject = appNotAllowed
         appNotAllowedMenuItem.isHidden = appNotAllowed == nil

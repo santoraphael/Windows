@@ -47,9 +47,11 @@ class SettingsTabViewController: NSTabViewController {
         case snapAreas
         case behavior
         case appSettings
+        case layouts
         
         var label: String {
             switch self {
+            case .layouts: return "Layouts"
             case .shortcuts:   return String(localized:"Shortcuts")
             case .snapAreas:   return String(localized:"Snap Areas")
             case .behavior:    return String(localized:"Behavior")
@@ -59,6 +61,7 @@ class SettingsTabViewController: NSTabViewController {
         
         var imageName: String {
             switch self {
+            case .layouts: return "snapAreaTemplate"
             case .shortcuts:   return "keyboardToolbarTemplate"
             case .snapAreas:   return "snapAreaTemplate"
             case .behavior:    return "toolbarSettingsTemplate"
@@ -68,6 +71,7 @@ class SettingsTabViewController: NSTabViewController {
         
         var defaultSize: NSSize? {
             switch self {
+            case .layouts: return NSSize(width:960,height:625)
             case .shortcuts:   return NSSize(width: 500, height: 540)
             default: return nil
             }
@@ -75,6 +79,7 @@ class SettingsTabViewController: NSTabViewController {
         
         func makeViewController() -> NSViewController {
             switch self {
+            case .layouts: return NSHostingController(rootView: WorkspaceView(model:AppDelegate.instance.layouts))
             case .shortcuts:
                 return ShortcutsViewController()
             case .snapAreas:
@@ -99,7 +104,7 @@ class SettingsTabViewController: NSTabViewController {
         for tab in Tab.allCases {
             let item = NSTabViewItem(viewController: tab.makeViewController())
             item.label = tab.label
-            item.image = NSImage(imageLiteralResourceName: tab.imageName)
+            item.image = tab == .layouts ? NSImage(systemSymbolName:"rectangle.3.group",accessibilityDescription:"Layouts") : NSImage(imageLiteralResourceName: tab.imageName)
             addTabViewItem(item)
         }
         selectedTabViewItemIndex = SettingsTabViewController.currentTab.rawValue
