@@ -158,6 +158,7 @@ class SnappingManager {
     private var initialCursorLocation: CGPoint?
     private var initialEventWindowID: CGWindowID?
     private var nativeGesture = NativeSnapGesture()
+    private var dividerDrag: SharedDividerDrag?
     private var pendingReleasedRestore: UUID?
     private struct NativeSizeRestore {
         let windowID: CGWindowID
@@ -200,6 +201,7 @@ class SnappingManager {
         }
         Notification.Name.frontAppChanged.onPost(using: frontAppChanged)
         Notification.Name.windowActionWillExecute.onPost { [weak self] notification in
+            self?.dividerDrag?.cancel()
             guard let self, self.box?.waitingForPlacement == true,
                   (notification.object as? ExecutionParameters)?.source != .dragToSnap else { return }
             self.box?.orderOut(nil)
@@ -270,6 +272,8 @@ class SnappingManager {
     }
     
     @objc func receiveScreenChangeNote(_ notification: Notification) {
+        dividerDrag?.cancel()
+        dividerDrag = nil
         checkFullScreen()
     }
         
@@ -312,6 +316,8 @@ class SnappingManager {
     }
     
     private func stopEventMonitor() {
+        dividerDrag?.cancel()
+        dividerDrag = nil
         if box?.waitingForPlacement == true { box?.orderOut(nil) }
         pendingReleasedRestore = nil
         // A restarted monitor judges the first gesture it sees on its own.
@@ -364,11 +370,14 @@ class SnappingManager {
         case .keyDown:
             if box?.waitingForPlacement == true { box?.orderOut(nil) }
             guard event.keyCode == 53, nativeGesture.held else { return }
+            dividerDrag?.cancel()
             workspaceGesture?.cancel()
             nativeGesture.cancel()
             currentSnapArea = nil
             withdrawSnapPreview()
         case .leftMouseDown:
+            dividerDrag?.cancel()
+            dividerDrag = nil
             // Left alone, as every gesture was while listening stopped for a
             // fullscreen window: no window lookup, no drag tracking.
             ignoringGesture = fullScreenGate.ignoresGesture(at: event.cgEvent?.location)
@@ -390,6 +399,9 @@ class SnappingManager {
                 let id = $0.getIntegerValueField(.mouseEventWindowUnderMousePointerThatCanHandleThisEvent)
                 return id > 0 ? CGWindowID(exactly: id) : nil
             }
+            if !event.modifierFlags.contains(.option) {
+                dividerDrag = SharedDividerDrag(initialCursorLocation, eventWindow: initialEventWindowID)
+            }
             if !Defaults.obtainWindowOnClick.userDisabled {
                 windowElement = AccessibilityElement.getWindowElementUnderCursor(at: initialCursorLocation, eventWindowID: initialEventWindowID)
                 windowId = windowElement?.getWindowId()
@@ -402,6 +414,7 @@ class SnappingManager {
                 ignoringGesture = false
                 return
             }
+            if nativeGesture.observedDrag && !nativeGesture.cancelled { dividerDrag?.finish() }
             nativeGesture.end()
             traceNativeInput(event, phase: "up")
             if windowMoving, !nativeGesture.cancelled, workspaceGesture?.drag(event,windowElement,release:true) == true {
@@ -459,6 +472,7 @@ class SnappingManager {
             nativeGesture.drag()
 
             if nativeGesture.cancelled { return }
+            dividerDrag?.drag()
             if windowId == nil, windowIdAttempt < 20 {
                 if let lastWindowIdAttempt = lastWindowIdAttempt {
                     if event.timestamp - lastWindowIdAttempt < 0.1 {

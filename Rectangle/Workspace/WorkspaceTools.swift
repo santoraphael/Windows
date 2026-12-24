@@ -51,6 +51,7 @@ struct WorkspaceTools: View {
     @AppStorage("windows.long") var longer = 150.0
     @AppStorage("windows.quickGesture") var quick = false
     @AppStorage("windows.zones") var zones = false
+    @AppStorage(SharedDivider.preference) var sharedDivider = true
     @AppStorage("windows.retile") var reflow = false
     @AppStorage("windows.step") var step = 20
     @State private var change = 0
@@ -58,6 +59,11 @@ struct WorkspaceTools: View {
     var body: some View {
         Form {
             Section(localizedUI("Zonas e grupos", "Zones and groups")) {
+                Toggle(localizedUI("Redimensionar juntas as janelas com borda comum",
+                                   "Resize adjacent windows together"), isOn: $sharedDivider)
+                Text(localizedUI("Arraste a divisória. Segure ⌥ antes de arrastar para ajustar só uma janela.",
+                                 "Drag the shared edge. Hold ⌥ before dragging to resize just one window."))
+                    .font(.caption).foregroundStyle(.secondary)
                 Toggle(
                     localizedUI(
                         "Segure ⇧ ao arrastar uma janela. Esc cancela. A primeira zona da lista vence.",
