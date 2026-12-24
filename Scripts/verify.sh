@@ -11,4 +11,11 @@ archs="$(lipo -archs "$app/Contents/MacOS/Windows")"
 [[ " $archs " == *" arm64 "* && " $archs " == *" x86_64 "* ]]
 test "$(plutil -extract CFBundleIdentifier raw "$app/Contents/Info.plist")" = local.janelinhas.windows
 test ! -d "$app/Contents/Frameworks/Sparkle.framework"
+for notice in Windows MASShortcut; do
+  cmp "$(dirname "$0")/../Rectangle/$notice-LICENSE.txt" "$app/Contents/Resources/$notice-LICENSE.txt"
+done
+if LC_ALL=C grep -aFq '/Users/' "$app/Contents/MacOS/Windows"; then
+  echo "Unexpected local user path in packaged executable" >&2
+  exit 1
+fi
 echo "$archs"
