@@ -280,7 +280,7 @@ class TodoManager {
             sidebarWidth = convert(width: sidebarWidth, toUnit: .pixels, visibleFrameWidth: visibleFrameWidth)
         }
         
-        return sidebarWidth
+        return min(sidebarWidth,visibleFrameWidth * 0.75)
     }
     
     static func changeSidebarWidthUnit(to unit: TodoSidebarWidthUnit) {
@@ -304,7 +304,11 @@ class TodoManager {
     static func refreshTodoScreen() {
         let todoWindow = getTodoWindowElement()
         let screens = ScreenDetection().detectScreens(using: todoWindow)
-        TodoManager.todoScreen = screens?.currentScreen
+        let preferred = UserDefaults.standard.string(forKey:"windows.todoScreen") ?? ""
+        if !preferred.isEmpty,let display = ScreenTopologyService.current().screens.first(where:{ $0.id == preferred }),
+           let screen = NSScreen.screens.first(where:{ $0.frame.screenFlipped == display.bounds }) {
+            TodoManager.todoScreen = screen
+        } else { TodoManager.todoScreen = screens?.currentScreen }
     }
     
     private static func shiftWindowOffSidebar(_ w: AccessibilityElement, screenVisibleFrame: CGRect) {

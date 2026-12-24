@@ -161,3 +161,24 @@ final class WorkspaceTests: XCTestCase {
         XCTAssertEqual(Set(windows.values.compactMap { $0.screen }).count,2)
     }
 }
+
+extension WorkspaceTests {
+    func testFreeSpaceAndUnavailable() {
+        let r = CGRect(x:0,y:0,width:1200,height:800)
+        let b = CGRect(x:720,y:0,width:480,height:800)
+        XCTAssertEqual(FreeSpace.best(in:r,obstacles:[b],minimum:.zero,right:false)?.width,720)
+        XCTAssertNil(FreeSpace.best(in:r,obstacles:[b],minimum:.zero,right:true))
+        XCTAssertNil(FreeSpace.best(in:r,obstacles:[b],minimum:CGSize(width:800,height:300),right:false))
+    }
+    func testDirectionsAndGrid() {
+        XCTAssertEqual(DirectionalGesture.sector(1,1),1)
+        XCTAssertEqual(DirectionalGesture.sector(-1,-1),5)
+        for n in [2,3,4,5] {
+            let zones = WorkspaceActions.grid(n,n)
+            let frames = zones.compactMap { $0.slots.first?.frame.frame(in:b) }
+            XCTAssertEqual(frames.count,n*n)
+            XCTAssertEqual(frames.reduce(CGFloat(0)) { $0+$1.width*$1.height },b.width*b.height)
+            XCTAssertEqual(Set(zones.map(\.id)).count,n*n)
+        }
+    }
+}
