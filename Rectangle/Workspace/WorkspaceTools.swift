@@ -120,6 +120,7 @@ struct WorkspaceTools: View {
                     }.id(change)
                 }
             }
+            StockMenuSettings()
             DrawerSettings()
             AdditionalSettings(model: model)
             AutomationSettings(model: model)
@@ -159,5 +160,76 @@ struct AdditionalSettings: View {
                 ForEach(model.topology.screens) { s in Text(s.label).tag(s.id) }
             }.onChange(of: target) { TodoManager.moveAllIfNeeded(false) }
         }
+    }
+}
+
+struct StockMenuSettings: View {
+    @AppStorage("windows.menuCustom") private var custom = false
+    @State private var filter = ""
+    @State private var order =
+        UserDefaults.standard.stringArray(forKey: "windows.menuOrder")
+        ?? WindowAction.active.filter { !$0.excludedFromMenu }.map(\.name)
+    @State private var favorites = UserDefaults.standard.stringArray(forKey: "windows.favorites") ?? []
+    var body: some View {
+        Section(localizedUI("Menu de ações originais", "Built-in actions menu")) {
+            Toggle(
+                localizedUI("Escolher ações e ordem em lista simples", "Choose actions and order in a flat list"),
+                isOn: $custom
+            )
+            .onChange(of: custom) { save() }
+            if custom {
+                TextField(localizedUI("Buscar ação", "Find action"), text: $filter)
+                DisclosureGroup(localizedUI("Ações e favoritas", "Actions and favorites")) {
+                    ForEach(actions, id: \.name) { action in
+                        HStack {
+                            Toggle(
+                                action.displayName ?? action.name,
+                                isOn: Binding(
+                                    get: { order.contains(action.name) },
+                                    set: { enabled in
+                                        order.removeAll { $0 == action.name }
+                                        if enabled { order.append(action.name) }
+                                        save()
+                                    }))
+                            Spacer()
+                            if let i = order.firstIndex(of: action.name) {
+                                ForEach([-1, 1], id: \.self) { offset in
+                                    Button {
+                                        if order.indices.contains(i + offset) {
+                                            order.swapAt(i, i + offset)
+                                            save()
+                                        }
+                                    } label: {
+                                        Image(systemName: offset < 0 ? "arrow.up" : "arrow.down")
+                                    }
+                                }
+                            }
+                            Button {
+                                if favorites.contains(action.name) {
+                                    favorites.removeAll { $0 == action.name }
+                                } else {
+                                    favorites.append(action.name)
+                                }
+                                save()
+                            } label: {
+                                Image(systemName: favorites.contains(action.name) ? "star.fill" : "star")
+                            }
+                            .help(localizedUI("Mostrar no painel rápido", "Show in quick menu"))
+                        }
+                    }
+                }
+            }
+        }
+    }
+    var actions: [WindowAction] {
+        WindowAction.active.filter {
+            !$0.excludedFromMenu
+                && (filter.isEmpty || ($0.displayName ?? $0.name).localizedCaseInsensitiveContains(filter))
+        }.sorted { (order.firstIndex(of: $0.name) ?? Int.max) < (order.firstIndex(of: $1.name) ?? Int.max) }
+    }
+    func save() {
+        UserDefaults.standard.set(order, forKey: "windows.menuOrder")
+        UserDefaults.standard.set(favorites, forKey: "windows.favorites")
+        AppDelegate.instance.rebuildMenu()
     }
 }

@@ -153,14 +153,15 @@ final class LayoutCoordinator: NSObject, ObservableObject {
             return false
         }
     }
-    func commit(_ list: [Desk], choose: UUID?, backup: Bool = false) {
-        guard store(list, as: "layouts", backup: backup) else { return }
+    @discardableResult func commit(_ list: [Desk], choose: UUID?, backup: Bool = false) -> Bool {
+        guard store(list, as: "layouts", backup: backup) else { return false }
         desks = list
         selected = choose
         refreshObservers()
         bind()
         summary = localizedUI("Salvo localmente", "Saved locally")
         onChange()
+        return true
     }
     func put(_ desk: Desk) {
         var list = desks

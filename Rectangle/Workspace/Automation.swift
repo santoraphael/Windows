@@ -141,7 +141,7 @@ struct AutomationSettings: View {
                 guard !incoming.isEmpty, confirm(incoming, replace: false) else { return }
                 let ids = Set(incoming.map(\.id))
                 let combined = model.desks.filter { !ids.contains($0.id) } + incoming
-                model.commit(combined, choose: incoming.first?.id, backup: true)
+                guard model.commit(combined, choose: incoming.first?.id, backup: true) else { return }
             }
             model.summary = localizedUI("Transferência local concluída", "Local transfer complete")
         } catch { model.summary = error.localizedDescription }

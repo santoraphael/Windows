@@ -424,14 +424,17 @@ extension AppDelegate: NSMenuDelegate {
         let firstIndex = mainStatusMenu.index(of: appNotAllowedSeparator) + 1
         var menuIndex = firstIndex
         var categoryMenus: [CategoryMenu] = []
-        for action in WindowAction.active {
+        let custom = UserDefaults.standard.bool(forKey:"windows.menuCustom")
+        let keys = UserDefaults.standard.stringArray(forKey:"windows.menuOrder") ?? []
+        let actions = custom ? keys.compactMap { name in WindowAction.active.first { $0.name == name } } : WindowAction.active
+        for action in actions {
             guard !action.excludedFromMenu, let displayName = action.displayName else { continue }
             let newMenuItem = NSMenuItem(title: displayName, action: #selector(executeMenuWindowAction), keyEquivalent: "")
             newMenuItem.representedObject = action
             if #available(macOS 27.0, *) {
                 newMenuItem.preferredImageVisibility = .visible
             }
-            if !showAllActions, let category = action.category {
+            if !custom, !showAllActions, let category = action.category {
                 // When additional sizes are off, keep Thirds and Size as flat items
                 if submenuOnlyWhenAdditional.contains(category) && !showAdditional {
                     // Fall through to flat item handling below

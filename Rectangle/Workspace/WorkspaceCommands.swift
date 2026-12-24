@@ -72,6 +72,10 @@ extension LayoutCoordinator {
 
     func performCommand(_ key: String) {
         guard checkAccess() else { return }
+        if key.hasPrefix("stock-"), let action = WindowAction.active.first(where: { "stock-" + $0.name == key }) {
+            action.postMenu()
+            return
+        }
         switch key {
         case "save": scan { if !$0.isEmpty { self.capture($0) } }
         case "edit": onEdit()
@@ -135,6 +139,13 @@ extension LayoutCoordinator {
                 "pause.circle")
             for (key, title) in commands { item(key, title) }
             menu.addItem(.separator())
+        }
+        if quick, UserDefaults.standard.bool(forKey: "windows.menuCustom") {
+            for name in UserDefaults.standard.stringArray(forKey: "windows.favorites") ?? [] {
+                if let action = WindowAction.active.first(where: { $0.name == name }) {
+                    item("stock-" + name, action.displayName ?? name)
+                }
+            }
         }
         for d in desks where d.hidden != true && (!quick || d.action != true || d.favorite == true) {
             item(d.id.uuidString, d.name, d.icon)
