@@ -8,6 +8,7 @@ import os.log
 class AppDelegate: NSObject, NSApplicationDelegate {
 
     lazy var workspaceActions = WorkspaceActions(layouts)
+    lazy var drawers = DrawerManager(layouts)
     lazy var layouts = LayoutCoordinator()
     private let layoutItem = NSMenuItem(title:"Layouts",action:nil,keyEquivalent:"")
     private let accessibilityAuthorization = AccessibilityAuthorization()
@@ -96,6 +97,13 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         }
     }
     
+    func applicationWillTerminate(_ notification: Notification) {
+        if shortcutManager != nil {
+            layouts.cancel()
+            drawers.restoreAll()
+        }
+    }
+
     func checkVersion() {
         let currentVersion = Bundle.main.infoDictionary?["CFBundleVersion"] as? String
         if let lastVersion = Defaults.lastVersion.value,
@@ -189,7 +197,10 @@ class AppDelegate: NSObject, NSApplicationDelegate {
             (self?.settingsWindowController?.contentViewController as? SettingsTabViewController)?.selectedTabViewItemIndex = SettingsTabViewController.Tab.layouts.rawValue
         }
         snappingManager.workspaceGesture = workspaceActions.gesture
+        workspaceActions.additional = { [weak self] key in self?.drawers.command(key) }
+        layouts.onStable = { [weak self] in self?.drawers.restoreAll(); self?.workspaceActions.gesture.cancel() }
         layouts.start()
+        drawers.configure()
         checkForProblematicApps()
         MacTilingDefaults.checkForBuiltInTiling(skipIfAlreadyNotified: true)
     }
@@ -692,6 +703,8 @@ extension AppDelegate {
                     
                 let name = (components.queryItems?.first { $0.name == "name" })?.value
                 switch (components.host, name) {
+                case ("workspace", _):
+                    self.layouts.handleURL(components)
                 case ("execute-action", _):
                     let action = (WindowAction.active.first { windowAction in
                         if let aliasName = windowAction.aliasName, getUrlName(aliasName) == name {

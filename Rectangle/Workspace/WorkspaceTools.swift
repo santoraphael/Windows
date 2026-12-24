@@ -93,7 +93,9 @@ struct WorkspaceTools: View {
                     }.id(change)
                 }
             }
+            DrawerSettings()
             AdditionalSettings(model:model)
+            AutomationSettings(model:model)
             Section("JSON") {
                 Button(localizedUI("Exportar layouts e atalhos","Export layouts and shortcuts")) { model.exportLibrary() }
                 Button(localizedUI("Importar com prévia","Preview import")) { model.importLibrary() }

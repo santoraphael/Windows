@@ -101,7 +101,7 @@ final class AppSettingsViewModel {
         openPanel.allowedContentTypes = [.json]
         
         if openPanel.runModal() == .OK, let url = openPanel.url {
-            Defaults.load(fileUrl: url)
+            Defaults.previewImport(url)
         }
         Notification.Name.windowSnapping.post(object: true)
     }

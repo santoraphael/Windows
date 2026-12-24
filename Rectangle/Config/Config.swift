@@ -103,6 +103,7 @@ extension Defaults {
 }
 
 struct Config: Codable {
+    var schemaVersion: Int? = 1
     let bundleId: String
     let version: String
     let shortcuts: [String: Shortcut]

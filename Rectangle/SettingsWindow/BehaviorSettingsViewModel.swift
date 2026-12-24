@@ -346,7 +346,7 @@ final class BehaviorSettingsViewModel {
         if enabled && !TitleBarManager.systemSettingDisabled {
             let openSettings = String(localized: "Open System Settings")
             let conflictTitleText = String(localized: "Conflict with system setting")
-            let conflictDescriptionText = String(localized: "To let Rectangle manage the title bar double click functionality, you need to disable the corresponding macOS setting.")
+            let conflictDescriptionText = String(localized: "To let Windows manage the title bar double click functionality, you need to disable the corresponding macOS setting.")
             let closeText = String(localized: "Close")
             
             Task {
@@ -376,7 +376,7 @@ final class BehaviorSettingsViewModel {
         Notification.Name.windowSnapping.post(object: false)
         let savePanel = NSSavePanel()
         savePanel.allowedContentTypes = [.json]
-        savePanel.nameFieldStringValue = "RectangleConfig"
+        savePanel.nameFieldStringValue = "WindowsConfig"
         
         if savePanel.runModal() == .OK, let url = savePanel.url {
             do {
@@ -396,7 +396,7 @@ final class BehaviorSettingsViewModel {
         openPanel.allowedContentTypes = [.json]
         
         if openPanel.runModal() == .OK, let url = openPanel.url {
-            Defaults.load(fileUrl: url)
+            Defaults.previewImport(url)
         }
         Notification.Name.windowSnapping.post(object: true)
     }

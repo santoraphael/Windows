@@ -1,0 +1,10 @@
+#!/bin/bash
+set -euo pipefail
+case "${1:-}" in
+  list) plutil -extract layouts json -o - "$HOME/Library/Application Support/local.janelinhas.windows/layouts.json" | /usr/bin/osascript -l JavaScript -e 'function run(){ ObjC.import("Foundation"); var bytes=$.NSFileHandle.fileHandleWithStandardInput.readDataToEndOfFile;var text=ObjC.unwrap($.NSString.alloc.initWithDataEncoding(bytes, $.NSUTF8StringEncoding));return JSON.parse(text).map(function(d){return d.id+"  "+d.name}).join("\n") }' ;;
+  apply) [[ $# = 2 && $2 =~ ^[0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12}$ ]] || exit 64
+    open -g -b local.janelinhas.windows "janelinhas://workspace?name=apply&id=$2" ;;
+  save|undo) [[ $# = 1 ]] || exit 64
+    open -g -b local.janelinhas.windows "janelinhas://workspace?name=$1" ;;
+  *) echo "windows list | apply UUID | save | undo" >&2;exit 64 ;;
+esac

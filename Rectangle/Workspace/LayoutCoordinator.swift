@@ -199,7 +199,9 @@ final class LayoutCoordinator: NSObject, ObservableObject {
         } else if memory { scheduleMemory() }
     }
     func scan(titles: Bool = false, only: Set<String>? = nil, completion: @escaping ([LiveWindow])->Void) {
-        let ignored = Defaults.disabledApps.typedValue ?? []
+        var excludes = Defaults.disabledApps.typedValue ?? []
+        if Defaults.todoMode.enabled,let bundle = Defaults.todoApplication.value { excludes.insert(bundle) }
+        let ignored = excludes
         worker.async {
             let items = self.inventory.scan(titles:titles,only:only,ignoring:ignored)
             DispatchQueue.main.async { completion(items) }
@@ -282,7 +284,9 @@ final class LayoutCoordinator: NSObject, ObservableObject {
                 }
             }
         }
-        let ignored = Defaults.disabledApps.typedValue ?? []
+        var excludes = Defaults.disabledApps.typedValue ?? []
+        if Defaults.todoMode.enabled,let bundle = Defaults.todoApplication.value { excludes.insert(bundle) }
+        let ignored = excludes
         let link = affinity
         let deadline = Date().addingTimeInterval(d.launch ? 6 : (automatic ? 1.15 : 0))
         let focus = NSWorkspace.shared.frontmostApplication
