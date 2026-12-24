@@ -130,7 +130,7 @@ final class WorkspaceActions {
             model.affinity[slot.id] = w.id
             d.slots.append(slot)
         }
-        model.apply(d)
+        model.apply(d,strict:true)
     }
     func step(_ key: String,_ e: AccessibilityElement) {
         let n = CGFloat(max(UserDefaults.standard.integer(forKey:"windows.step"),1))

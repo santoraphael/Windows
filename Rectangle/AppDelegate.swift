@@ -79,9 +79,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         NotificationCenter.default.addObserver(self, selector: #selector(rebuildMenu), name: .showAdditionalSizesInMenuChanged, object: nil)
 
         updatesMenuItem.isHidden = true
-        
-        
-        
+
         Notification.Name.configImported.onPost(using: { _ in
             
             self.statusItem.refreshVisibility()
@@ -106,15 +104,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
 
     func checkVersion() {
         let currentVersion = Bundle.main.infoDictionary?["CFBundleVersion"] as? String
-        if let lastVersion = Defaults.lastVersion.value,
-           let intLastVersion = Int(lastVersion) {
-            if intLastVersion < 46 {
-                MASShortcutMigration.migrate()
-            }
-            if intLastVersion < 64 {
-                SnapAreaModel.instance.migrate()
-            }
-        } else {
+        if Defaults.lastVersion.value == nil {
             Defaults.installVersion.value = currentVersion
             Defaults.allowAnyShortcut.enabled = true
         }
@@ -207,6 +197,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
     
     func checkForConflictingApps() {
         let conflictingAppsIds: [String: String] = [
+            "com.knollsoft.Rectangle": "Rectangle",
             "com.divisiblebyzero.Spectacle": "Spectacle",
             "com.crowdcafe.windowmagnet": "Magnet",
             "com.hegenberg.BetterSnapTool": "BetterSnapTool",

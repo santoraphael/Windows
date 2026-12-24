@@ -35,6 +35,13 @@ extension LayoutCoordinator {
         guard UserDefaults.standard.bool(forKey:"windows.scripts"), c.scheme == "janelinhas", c.host == "workspace",
               c.user == nil,c.password == nil,c.port == nil,c.path.isEmpty,c.fragment == nil,
               let q = c.queryItems,let action = q.first(where:{ $0.name == "name" })?.value else { return }
+        if transitioning {
+            DispatchQueue.main.asyncAfter(deadline:.now()+1) { [weak self] in
+                guard let self,!self.transitioning else { return }
+                self.handleURL(c)
+            }
+            return
+        }
         switch action {
         case "apply" where q.count == 2:
             if let raw = q.first(where:{ $0.name == "id" })?.value,let id = UUID(uuidString:raw),

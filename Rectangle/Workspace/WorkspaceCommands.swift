@@ -33,6 +33,7 @@ extension LayoutCoordinator {
             }
         }
         guard arrows else { return }
+        guard [0x1c0000,0xc0000,0xe0000,0x1a0000].contains(flags) else { return }
         let mods = NSEvent.ModifierFlags(rawValue:UInt(flags))
         for code in 123...126 {
             register(MASShortcut(keyCode:code,modifierFlags:mods)) { [weak self] in

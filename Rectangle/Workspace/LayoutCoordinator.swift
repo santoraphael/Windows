@@ -62,7 +62,27 @@ final class LayoutCoordinator: NSObject, ObservableObject {
         selected = desks.first?.id
     }
 
+    // CoreGraphics announces the beginning before AppKit updates NSScreen.
+    // Freeze the last committed snapshot without enumerating displaced windows.
+    private static let reconfiguration: CGDisplayReconfigurationCallBack = { _, flags, pointer in
+        guard let pointer else { return }
+        let model = Unmanaged<LayoutCoordinator>.fromOpaque(pointer).takeUnretainedValue()
+        if flags.contains(.beginConfigurationFlag) { model.epoch.invalidate() }
+        DispatchQueue.main.async { model.transition(nil) }
+    }
+    private var registeredDisplayCallback = false
+    deinit {
+        if registeredDisplayCallback {
+            CGDisplayRemoveReconfigurationCallback(Self.reconfiguration,Unmanaged.passUnretained(self).toOpaque())
+        }
+        for token in observations {
+            NSWorkspace.shared.notificationCenter.removeObserver(token)
+            NotificationCenter.default.removeObserver(token)
+        }
+    }
+
     func start() {
+        registeredDisplayCallback = CGDisplayRegisterReconfigurationCallback(Self.reconfiguration,Unmanaged.passUnretained(self).toOpaque()) == .success
         topology = ScreenTopologyService.current()
         let center = NotificationCenter.default
         let workspace = NSWorkspace.shared.notificationCenter
@@ -86,6 +106,7 @@ final class LayoutCoordinator: NSObject, ObservableObject {
                 }
             }
         }
+        observe(workspace,NSWorkspace.activeSpaceDidChangeNotification) { [weak self] _ in self?.cancelIfMoving() }
         observe(center,.shortcutRecording) { [weak self] n in
             self?.suspended = n.object as? Bool ?? false
             DispatchQueue.main.async { self?.bind() }
@@ -151,10 +172,12 @@ final class LayoutCoordinator: NSObject, ObservableObject {
     }
 
     var wakePending = false
+    var loginPending = false
     func transition(_ event: Trigger?) {
         cancel()
         transitioning = true
         if event == .wake { wakePending = true }
+        if event == .login { loginPending = true }
         settle(ScreenTopologyService.current(), event, epoch.current)
     }
     func settle(_ candidate: Topology, _ event: Trigger?, _ stamp: UInt64) {
@@ -165,11 +188,12 @@ final class LayoutCoordinator: NSObject, ObservableObject {
                 self.settle(now,event,stamp); return
             }
             let old = self.topology
-            let trigger: Trigger = self.wakePending ? .wake : event ?? (now.screens.count < old.screens.count ? .disconnect : .connect)
+            let trigger: Trigger = self.wakePending ? .wake : self.loginPending ? .login : event ?? (now.screens.count < old.screens.count ? .disconnect : .connect)
             self.wakePending = false
+            self.loginPending = false
             self.topology = now
             self.transitioning = false
-            if event == nil && old == now && trigger != .wake { return }
+            if event == nil && old == now && trigger != .wake && trigger != .login { return }
             self.onStable()
             guard !self.paused, self.autoEnabled else { return }
             guard now.safe else { self.summary = localizedUI("Identifique as telas repetidas","Map duplicate displays"); return }
@@ -262,7 +286,7 @@ final class LayoutCoordinator: NSObject, ObservableObject {
         }
         return true
     }
-    func apply(_ d: Desk, automatic: Bool = false, target: AccessibilityElement? = nil, undo: Bool = false) {
+    func apply(_ d: Desk, automatic: Bool = false, target: AccessibilityElement? = nil, undo: Bool = false, strict: Bool = false) {
         guard checkAccess(),!transitioning,!sleeping,(!d.slots.isEmpty || undo), !automatic || !paused else { return }
         if d.action == true && target == nil {
             guard let front = AccessibilityElement.getFrontWindowElement() else { return }
@@ -275,6 +299,8 @@ final class LayoutCoordinator: NSObject, ObservableObject {
         guard !t.screens.isEmpty, !automatic || t == topology else { transition(nil); return }
         summary = localizedUI("Localizando janelas…","Finding windows…")
         let bundles = Set(d.slots.map(\.bundle)).subtracting(["*"])
+        let includeOnly = target?.bundleIdentifier.map { Set([$0]) }
+        let selection = includeOnly ?? (d.others == .keep && !d.slots.contains(where:{ $0.bundle == "*" }) ? bundles : nil)
         if d.launch && !undo {
             for id in bundles where NSRunningApplication.runningApplications(withBundleIdentifier:id).isEmpty {
                 if let url = NSWorkspace.shared.urlForApplication(withBundleIdentifier:id) {
@@ -301,9 +327,10 @@ final class LayoutCoordinator: NSObject, ObservableObject {
             repeat {
                 guard stamp == self.epoch.current else { return }
                 list = self.inventory.scan(titles:d.slots.contains { $0.rule != .none },
-                                           only:d.others == .keep && !d.slots.contains(where:{ $0.bundle == "*" }) ? bundles : nil,ignoring:ignored)
+                                           only:selection,ignoring:ignored)
                 let filtered = list.filter { target == nil || self.inventory.elements[$0.id] == target }
-                plan = LayoutPlanner.plan(d,t,filtered,affinity:link)
+                let pinned = Set(d.slots.compactMap { link[$0.id] })
+                plan = LayoutPlanner.plan(d,t,undo || strict ? filtered.filter { pinned.contains($0.id) } : filtered,affinity:link)
                 if plan.missing.isEmpty || Date() >= deadline { break }
                 Thread.sleep(forTimeInterval:0.25)
             } while true
@@ -329,10 +356,10 @@ final class LayoutCoordinator: NSObject, ObservableObject {
             DispatchQueue.main.async {
                 guard stamp == self.epoch.current else { return }
                 self.applying = false
-                if d.raise && !automatic { focus?.activate() }
+                if d.raise && !automatic && NSWorkspace.shared.frontmostApplication == focus { focus?.activate() }
                 self.finish(d,t,final,report,effects,undo:undo)
                 if automatic && report.results.contains(where: { $0.1 == .cancelled }) {
-                    self.transition(.init(rawValue:"connect"))
+                    self.transition(.connect)
                 }
             }
         }
@@ -348,6 +375,8 @@ final class LayoutCoordinator: NSObject, ObservableObject {
             lastUndo = back
             sideEffects = effects
         }
+        let keep = Set((desks+saved+[lastUndo].compactMap { $0 }).flatMap { $0.slots.map(\.id) })
+        affinity = affinity.filter { keep.contains($0.key) }
         results = report.results.map { id,outcome in
             let number = (d.slots.firstIndex { $0.id == id } ?? 0)+1
             return "#\(number) · \(outcome.rawValue)"

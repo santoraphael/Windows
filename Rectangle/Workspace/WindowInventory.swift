@@ -36,7 +36,9 @@ enum ScreenTopologyService {
 // never an image source. No private AX window number is necessary.
 final class WindowInventory {
     private var ids: [AccessibilityElement:UUID] = [:]
-    private(set) var elements: [UUID:AccessibilityElement] = [:]
+    private let access = NSLock()
+    private var latest: [UUID:AccessibilityElement] = [:]
+    var elements: [UUID:AccessibilityElement] { access.withLock { latest } }
 
     func scan(titles: Bool, only: Set<String>? = nil, ignoring: Set<String> = []) -> [LiveWindow] {
         guard AXIsProcessTrusted(), let infos = CGWindowListCopyWindowInfo([.optionOnScreenOnly,.excludeDesktopElements],0) as? [[String:Any]] else { return [] }
@@ -78,7 +80,7 @@ final class WindowInventory {
         // Keep identities across brief Space/display transitions and filtered scans.
         if ids.count > 2048 { ids = [:] }
         ids.merge(next) { _,new in new }
-        elements = live
+        access.withLock { latest = live }
         return results
     }
 
