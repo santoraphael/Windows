@@ -21,7 +21,7 @@ You can keep a manual layout as a reliable starting point while automatic memory
 
 ## Build and install
 
-The **0.1.0** package targets macOS 14 or later and contains both Apple silicon and Intel executables. The build and tests were run on Apple silicon with Xcode 27.3. Intel hardware testing is still pending.
+The **0.1.1** package targets macOS 14 or later and contains both Apple silicon and Intel executables. The build and tests were run on Apple silicon with Xcode 27.3. Intel hardware testing is still pending.
 
 1. Install Xcode and select its command-line tools. The first build downloads the pinned Swift package dependency.
 2. Clone the repository and run the build script.
@@ -32,7 +32,7 @@ The **0.1.0** package targets macOS 14 or later and contains both Apple silicon 
    Scripts/build.sh
    ```
 
-3. Extract `.build/Windows/Windows-0.1.0-universal.zip`, move **Windows.app** to **Applications**, and open it. The four-pane icon appears in the menu bar.
+3. Extract `.build/Windows/Windows-0.1.1-universal.zip`, move **Windows.app** to **Applications**, and open it. The four-pane icon appears in the menu bar.
 4. Follow the app's prompt to grant **Accessibility** access in **System Settings → Privacy & Security**. This lets Windows move and resize other apps' windows. Reopen Windows if the permission change has not taken effect.
 5. Pause any other utility that handles the same keyboard shortcuts or screen edges. Focus a resizable window and try **Control + Option + →** with the default shortcut preset.
 
@@ -67,6 +67,14 @@ Open **Layouts → Edit layouts… → Displays & shortcuts → Sequential arrow
 - Press **↑** on its own to maximize or **↓** to restore.
 
 A sequence resets after 1.6 seconds or when focus changes. **Reset on release** also clears the sequence when you let go of the modifiers. Check the conflict list if a combination is already taken.
+
+## Resize two windows with one drag
+
+Place two windows side by side with their top and bottom edges aligned, or stack them with matching left and right edges. They can start at any split. With drag snapping enabled, move the pointer over the shared edge until the resize cursor appears. Drag from either side. The other window follows while the outer edges stay in place. For example, a 50/50 split can become 65/35 in one drag.
+
+Hold **Option** before grabbing the edge to resize a single window using macOS behavior. To switch off linked resizing, go to **Layouts → Edit layouts… → Tools → Resize adjacent windows together**. This option is on by default and works with keyboard animations.
+
+Both windows must be visible, resizable, and on the same display. A gap or overlap of up to two logical points is allowed. Drag along the straight edge, away from the corners. An app's minimum size may limit the split when you release the mouse.
 
 ## Save your first layout
 
@@ -180,7 +188,7 @@ The app uses Swift, AppKit, SwiftUI, and the macOS Accessibility APIs. The build
 ```sh
 Scripts/test.sh
 Scripts/build.sh
-Scripts/verify.sh .build/Windows/Windows-0.1.0-universal.zip
+Scripts/verify.sh .build/Windows/Windows-0.1.1-universal.zip
 ```
 
 The tests cover window geometry, display matching, persistence, shortcut sequences, and recovery. Physical display changes and app-specific resizing still need hands-on testing. The [test report](Docs/Testes.md) records the scenarios and limitations in Portuguese.

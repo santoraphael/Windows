@@ -1,4 +1,4 @@
-# Windows para macOS · 0.1.0
+# Windows para macOS · 0.1.1
 
 [English](README.md) · **Português do Brasil**
 
@@ -6,7 +6,7 @@ Organize as janelas com o teclado, salve layouts e recupere a última disposiç�
 
 ## Começar
 
-1. Se você clonou o repositório, [compile o aplicativo](#compilar-testar-e-reverter) para gerar o pacote. Extraia **Windows-0.1.0-universal.zip** em uma pasta local fora do iCloud Drive, como Downloads, e abra **Windows.app**. O app vive na barra de menus, no ícone de quatro quadrados. Para evitar dois gerenciadores reagindo ao mesmo atalho, encerre temporariamente outros gerenciadores de janelas durante o uso do Windows. A configuração dele permanece intacta.
+1. Se você clonou o repositório, [compile o aplicativo](#compilar-testar-e-reverter) para gerar o pacote. Extraia **Windows-0.1.1-universal.zip** em uma pasta local fora do iCloud Drive, como Downloads, e abra **Windows.app**. O app vive na barra de menus, no ícone de quatro quadrados. Para evitar dois gerenciadores reagindo ao mesmo atalho, encerre temporariamente outros gerenciadores de janelas durante o uso do Windows. A configuração dele permanece intacta.
 2. No macOS deste teste, abra **Ajustes do Sistema → Privacidade e Segurança → Controle do Dispositivo e Acesso a Dados** e autorize **Windows** a controlar janelas. Em versões anteriores, o painel se chama **Acessibilidade**. Use o botão do próprio app para chegar à seção. Se trocar a compilação assinada localmente, o macOS pode exigir nova autorização. O núcleo de layouts não precisa de gravação da tela. As miniaturas opcionais do Layout Helper herdado são um recurso separado.
 3. No menu **Layouts → Editar layouts… → Monitores e atalhos**, habilite **Memorizar a última disposição de cada conjunto de telas**. Confirme **Conectar** e **Desconectar**. A memória é opcional e local. Para recuperar também ao despertar ou reiniciar o app, marque **Despertar** e **Iniciar**. Ative **Abrir ao iniciar sessão** nos ajustes gerais se desejar.
 4. Com as telas conectadas, organize as janelas. Aguarde o fim do arraste e pelo menos dois segundos. Para uma referência imutável, selecione **Layouts → Salvar disposição atual**. Dê um nome ao layout e mantenha o perfil em **Manual**. Para restaurar automaticamente, use **Vincular às telas atuais**, que troca o modo manual por **Telas e resolução exatas**. Confira a prévia e clique em **Salvar**.
@@ -33,6 +33,14 @@ Por padrão, **Control + Option + seta** ocupa a metade correspondente da tela. 
 Para usar **Control + seta**, abra os atalhos de teclado do Mission Control nos Ajustes do Sistema. Libere as quatro combinações usadas por Mission Control, janelas do aplicativo e mudança de mesa para a esquerda e para a direita. Em **Windows → Shortcuts**, grave **⌃←**, **⌃→**, **⌃↑** e **⌃↓** em **Left**, **Right**, **Top** e **Bottom**. A troca vale para o Mac inteiro e não altera os gestos do trackpad.
 
 Em **Behavior → Extras**, ative **Animate windows** para deslizar a janela com aceleração e desaceleração suaves. O movimento por teclado na mesma tela dura cerca de 0,18 s em janelas compatíveis. O aplicativo respeita **Reduzir Movimento**. Os atalhos, a animação e os perfis salvos são configurações locais de cada Mac.
+
+## Redimensionar duas janelas juntas
+
+Encoste duas janelas lado a lado, com topo e base alinhados, ou uma acima da outra, com as laterais alinhadas. Com o encaixe por arraste ligado, passe o cursor sobre a borda comum até aparecer a seta de redimensionamento. Arraste por qualquer lado da divisória para aumentar uma janela e reduzir a outra. As bordas externas ficam no lugar. Você pode passar de 50/50 para 65/35 em um único movimento.
+
+Para ajustar só uma janela, segure **Option (⌥)** antes de arrastar. Para desligar o recurso, abra **Layouts → Editar layouts… → Ferramentas → Redimensionar juntas as janelas com borda comum**. A opção vem ligada e funciona junto com as animações dos atalhos.
+
+As janelas precisam estar visíveis e aceitar redimensionamento na mesma tela. A tolerância de espaço ou sobreposição é de dois pontos lógicos. Arraste pela parte reta da borda, longe dos cantos. O tamanho mínimo de cada app pode limitar a divisão ao soltar o mouse.
 
 ## Editor, atalhos e ferramentas
 
@@ -72,6 +80,6 @@ Scripts/build.sh
 Scripts/test.sh
 ```
 
-Pacote em `.build/Windows/Windows-0.1.0-universal.zip`. O script verifica uma extração temporária fora da pasta sincronizada para impedir que FinderInfo, acrescentado pelo File Provider, invalide a verificação estrita. Assinatura local ad hoc. Distribuição externa exige identidade Developer ID Application, assinatura própria, notarização e revisão da marca. Sem Sparkle e sem canal oficial. Para reverter, encerre Windows, restaure um JSON pelo painel correspondente ou crie um worktree de uma revisão anterior com `git worktree add ../Windows-P0 windows-p0`.
+Pacote em `.build/Windows/Windows-0.1.1-universal.zip`. O script verifica uma extração temporária fora da pasta sincronizada para impedir que FinderInfo, acrescentado pelo File Provider, invalide a verificação estrita. Assinatura local ad hoc. Distribuição externa exige identidade Developer ID Application, assinatura própria, notarização e revisão da marca. Sem Sparkle e sem canal oficial. Para reverter, encerre Windows, restaure um JSON pelo painel correspondente ou crie um worktree de uma revisão anterior com `git worktree add ../Windows-P0 windows-p0`.
 
 Consulte os [resultados dos testes](Docs/Testes.md).
