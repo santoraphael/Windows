@@ -1,6 +1,6 @@
 import AppKit
 
-func orla(_ pt: String, _ en: String) -> String {
+func localizedUI(_ pt: String, _ en: String) -> String {
     Locale.preferredLanguages.first?.hasPrefix("pt") == true ? pt : en
 }
 

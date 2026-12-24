@@ -5,8 +5,8 @@ struct ActionOptions: View {
     @ObservedObject var model: LayoutCoordinator
     var body: some View {
         HStack {
-            Toggle(orla("Favorita","Favorite"),isOn:Binding(get:{desk.favorite == true},set:{desk.favorite = $0}))
-            Toggle(orla("Zona de arraste","Drop zone"),isOn:Binding(get:{desk.zone == true},set:{desk.zone = $0}))
+            Toggle(localizedUI("Favorita","Favorite"),isOn:Binding(get:{desk.favorite == true},set:{desk.favorite = $0}))
+            Toggle(localizedUI("Zona de arraste","Drop zone"),isOn:Binding(get:{desk.zone == true},set:{desk.zone = $0}))
         }
     }
 }
@@ -15,8 +15,8 @@ struct WorkspaceTools: View {
     var body: some View {
         Form {
             Section("JSON") {
-                Button(orla("Exportar layouts e atalhos","Export layouts and shortcuts")) { model.exportLibrary() }
-                Button(orla("Importar com prévia","Preview import")) { model.importLibrary() }
+                Button(localizedUI("Exportar layouts e atalhos","Export layouts and shortcuts")) { model.exportLibrary() }
+                Button(localizedUI("Importar com prévia","Preview import")) { model.importLibrary() }
             }
         }.formStyle(.grouped)
     }

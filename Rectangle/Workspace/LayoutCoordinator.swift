@@ -57,7 +57,7 @@ final class LayoutCoordinator: NSObject, ObservableObject {
             do {
                 let file = try repository.read(repository.url(name))
                 if name == "layouts" { desks = file.layouts } else { saved = file.layouts }
-            } catch { blockedFiles.insert(name); summary = orla("Arquivo inválido preservado","Invalid file preserved")+" · "+name }
+            } catch { blockedFiles.insert(name); summary = localizedUI("Arquivo inválido preservado","Invalid file preserved")+" · "+name }
         }
         selected = desks.first?.id
     }
@@ -116,7 +116,7 @@ final class LayoutCoordinator: NSObject, ObservableObject {
             try repository.save(LibraryFile(layouts:values),as:name,backup:backup)
             blockedFiles.remove(name)
             return true
-        } catch { summary = orla("Não foi possível salvar. Confira as regras e o arquivo.","Could not save. Check rules and file."); return false }
+        } catch { summary = localizedUI("Não foi possível salvar. Confira as regras e o arquivo.","Could not save. Check rules and file."); return false }
     }
     func commit(_ list: [Desk], choose: UUID?, backup: Bool = false) {
         guard store(list,as:"layouts",backup:backup) else { return }
@@ -124,7 +124,7 @@ final class LayoutCoordinator: NSObject, ObservableObject {
         selected = choose
         refreshObservers()
         bind()
-        summary = orla("Salvo localmente","Saved locally")
+        summary = localizedUI("Salvo localmente","Saved locally")
         onChange()
     }
     func put(_ desk: Desk) {
@@ -172,7 +172,7 @@ final class LayoutCoordinator: NSObject, ObservableObject {
             if event == nil && old == now && trigger != .wake { return }
             self.onStable()
             guard !self.paused, self.autoEnabled else { return }
-            guard now.safe else { self.summary = orla("Identifique as telas repetidas","Map duplicate displays"); return }
+            guard now.safe else { self.summary = localizedUI("Identifique as telas repetidas","Map duplicate displays"); return }
             if self.triggers.contains(trigger.rawValue), let desk = self.automatic(now) {
                 self.apply(desk,automatic:true)
             } else if self.memory && self.saved.allSatisfy({ $0.topology?.signature != now.signature }) {
@@ -241,7 +241,7 @@ final class LayoutCoordinator: NSObject, ObservableObject {
     }
     func capture(_ items: [LiveWindow], titles: Bool = false, action: Bool = false) {
         let t = ScreenTopologyService.current()
-        var d = Desk(name:action ? orla("Nova zona","New zone") : "Layout \(desks.count+1)",topology:t)
+        var d = Desk(name:action ? localizedUI("Nova zona","New zone") : "Layout \(desks.count+1)",topology:t)
         for w in items {
             if var s = w.slot(t,titles:titles) {
                 if action { s.bundle = "*"; s.app = "*"; s.target = "current"; s.rule = .none; s.title = "" }
@@ -255,7 +255,7 @@ final class LayoutCoordinator: NSObject, ObservableObject {
     }
     func checkAccess() -> Bool {
         guard AXIsProcessTrusted() else {
-            summary = orla("Autorize Windows em Privacidade e Segurança e reabra o app.","Allow Windows in Privacy & Security and reopen the app.")
+            summary = localizedUI("Autorize Windows em Privacidade e Segurança e reabra o app.","Allow Windows in Privacy & Security and reopen the app.")
             return false
         }
         return true
@@ -271,7 +271,7 @@ final class LayoutCoordinator: NSObject, ObservableObject {
         let stamp = epoch.current
         let t = ScreenTopologyService.current()
         guard !t.screens.isEmpty, !automatic || t == topology else { transition(nil); return }
-        summary = orla("Localizando janelas…","Finding windows…")
+        summary = localizedUI("Localizando janelas…","Finding windows…")
         let bundles = Set(d.slots.map(\.bundle)).subtracting(["*"])
         if d.launch && !undo {
             for id in bundles where NSRunningApplication.runningApplications(withBundleIdentifier:id).isEmpty {
@@ -348,7 +348,7 @@ final class LayoutCoordinator: NSObject, ObservableObject {
             let number = (d.slots.firstIndex { $0.id == id } ?? 0)+1
             return "#\(number) · \(outcome.rawValue)"
         }
-        summary = "\(report.moved.count) " + orla("movidas","moved") + " · \(plan.missing.count) " + orla("ausentes","missing")
+        summary = "\(report.moved.count) " + localizedUI("movidas","moved") + " · \(plan.missing.count) " + localizedUI("ausentes","missing")
         if memory && plan.missing.isEmpty && !report.moved.isEmpty { scheduleMemory() }
     }
     func undo() {

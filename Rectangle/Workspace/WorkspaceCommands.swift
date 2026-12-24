@@ -3,12 +3,12 @@ import MASShortcut
 
 extension LayoutCoordinator {
     var commands: [(String,String)] {
-        [("save",orla("Salvar disposição atual","Save current layout")),
-         ("undo",orla("Desfazer layout","Undo layout")),
-         ("cycle",orla("Alternar layouts","Cycle layouts")),
-         ("zoom",orla("Maximizar ou restaurar","Maximize or restore")),
-         ("next",orla("Próxima tela proporcional","Next proportional display")),
-         ("previous",orla("Tela anterior proporcional","Previous proportional display"))]
+        [("save",localizedUI("Salvar disposição atual","Save current layout")),
+         ("undo",localizedUI("Desfazer layout","Undo layout")),
+         ("cycle",localizedUI("Alternar layouts","Cycle layouts")),
+         ("zoom",localizedUI("Maximizar ou restaurar","Maximize or restore")),
+         ("next",localizedUI("Próxima tela proporcional","Next proportional display")),
+         ("previous",localizedUI("Tela anterior proporcional","Previous proportional display"))]
     }
     var allKeys: [String] { commands.map(\.0) + extraKeys + desks.map { $0.id.uuidString } }
     func bind() {
@@ -24,7 +24,7 @@ extension LayoutCoordinator {
                 guard !ApplicationToggle.shortcutsDisabled,!MissionControl.isActive,AXIsProcessTrusted() else { return }
                 action()
             }) {
-                conflicts.append(Shortcut(masShortcut:shortcut).displayString()+" · "+(conflict?.shortcutName ?? orla("ocupado","taken")))
+                conflicts.append(Shortcut(masShortcut:shortcut).displayString()+" · "+(conflict?.shortcutName ?? localizedUI("ocupado","taken")))
             } else { registered.append(shortcut) }
         }
         for name in allKeys {
@@ -105,8 +105,8 @@ extension LayoutCoordinator {
             if let image { button.image = NSImage(systemSymbolName:image,accessibilityDescription:nil) }
         }
         if !quick {
-            item("edit",orla("Editar layouts…","Edit layouts…"),"slider.horizontal.3")
-            item("pause",paused ? orla("Retomar","Resume") : orla("Pausar 15 min","Pause 15 min"),"pause.circle")
+            item("edit",localizedUI("Editar layouts…","Edit layouts…"),"slider.horizontal.3")
+            item("pause",paused ? localizedUI("Retomar","Resume") : localizedUI("Pausar 15 min","Pause 15 min"),"pause.circle")
             for (key,title) in commands { item(key,title) }
             menu.addItem(.separator())
         }
