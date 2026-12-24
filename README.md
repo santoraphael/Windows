@@ -1,10 +1,10 @@
 # Windows para macOS · 0.1.0
 
-Gerenciador local de janelas, derivado do Rectangle MIT. O nome é uma paródia para uso pessoal. Projeto independente, sem vínculo com Microsoft ou Rectangle. A identidade, o ícone e o nome precisam de revisão antes de uma distribuição pública. O código está na branch local `windows`, sem remoto. [Licença MIT e crédito ao Spectacle](LICENSE).
+Gerenciador local de janelas, derivado do Rectangle MIT. O nome é uma paródia para uso pessoal. Projeto independente, sem vínculo com Microsoft ou Rectangle. A identidade, o ícone e o nome precisam de revisão antes de uma distribuição pública. A branch `windows` contém as adaptações sobre o [Rectangle 2.0.7](https://github.com/rxhanson/Rectangle/tree/79a922da41a8ecb19c5844591e19cdd90a9fb67c). [Licença MIT e crédito ao Spectacle](LICENSE).
 
 ## Começar
 
-1. Extraia **Windows-0.1.0-universal.zip** em uma pasta local fora do iCloud Drive, como Downloads, e abra **Windows.app**. O app vive na barra de menus, no ícone de quatro quadrados. Para evitar dois gerenciadores reagindo ao mesmo atalho, encerre temporariamente o Rectangle oficial durante o uso do Windows. A configuração dele permanece intacta.
+1. Se você clonou o repositório, [compile o aplicativo](#compilar-testar-e-reverter) para gerar o pacote. Extraia **Windows-0.1.0-universal.zip** em uma pasta local fora do iCloud Drive, como Downloads, e abra **Windows.app**. O app vive na barra de menus, no ícone de quatro quadrados. Para evitar dois gerenciadores reagindo ao mesmo atalho, encerre temporariamente o Rectangle oficial durante o uso do Windows. A configuração dele permanece intacta.
 2. No macOS deste teste, abra **Ajustes do Sistema → Privacidade e Segurança → Controle do Dispositivo e Acesso a Dados** e autorize **Windows** a controlar janelas. Em versões anteriores, o painel se chama **Acessibilidade**. Use o botão do próprio app para chegar à seção. Se trocar a compilação assinada localmente, o macOS pode exigir nova autorização. O núcleo de layouts não precisa de gravação da tela. As miniaturas opcionais do Layout Helper herdado são um recurso separado.
 3. No menu **Layouts → Editar layouts… → Monitores e atalhos**, habilite **Memorizar a última disposição de cada conjunto de telas**. Confirme **Conectar** e **Desconectar**. A memória é opcional e local. Para recuperar também ao despertar ou reiniciar o app, marque **Despertar** e **Iniciar**. Ative **Abrir ao iniciar sessão** nos ajustes gerais se desejar.
 4. Com as telas conectadas, organize as janelas. Aguarde o fim do arraste e pelo menos dois segundos. Para uma referência imutável, selecione **Layouts → Salvar disposição atual**. Dê um nome ao layout, escolha **Vincular às telas atuais**, confira a prévia e clique em **Salvar**.
@@ -23,6 +23,14 @@ No rodapé da lista de layouts, escolha **Importar** e selecione [Examples/Perfi
 |Escritório expandido|Hyper Bots|Codex ⅔ e Terminal ⅓|Chrome|
 
 “Primeira externa” segue a ordem espacial do macOS. Ajuste os destinos de cada regra de acordo com a mesa. O exemplo expandido usa a primeira externa para código, sem supor que ela seja a principal do sistema. Para um perfil com tampa fechada, vincule um layout enquanto apenas as externas estiverem ativas. Para evitar sobreposição na ausência de telas, vincule os perfis antes de ativá-los. Um destino ausente em aplicação manual recai na principal.
+
+## Mover com as setas
+
+Por padrão, **Control + Option + seta** ocupa a metade correspondente da tela. **Control + Option + ⌫** restaura a posição anterior.
+
+Para usar **Control + seta**, abra os atalhos de teclado do Mission Control nos Ajustes do Sistema. Libere as quatro combinações usadas por Mission Control, janelas do aplicativo e mudança de mesa para a esquerda e para a direita. Em **Windows → Shortcuts**, grave **⌃←**, **⌃→**, **⌃↑** e **⌃↓** em **Left**, **Right**, **Top** e **Bottom**. A troca vale para o Mac inteiro e não altera os gestos do trackpad.
+
+Em **Behavior**, ative **Animate windows** para deslizar a janela com aceleração e desaceleração suaves. O movimento por teclado na mesma tela dura cerca de 0,18 s em janelas compatíveis. O aplicativo respeita **Reduzir Movimento**. Os atalhos, a animação e os perfis salvos são configurações locais de cada Mac.
 
 ## Editor, atalhos e ferramentas
 
