@@ -9,6 +9,12 @@ Windows is a menu bar app for macOS. It remembers where your windows belong on e
 
 Imagine writing code on an ultrawide display with a terminal beside the editor and documentation on a second monitor. When you take the laptop to a meeting, you want your editor and browser side by side. Save both arrangements once, then switch from the menu or let Windows choose when the displays change.
 
+## Find Windows in Dock
+
+In **0.2.22**, pause over a running app in the Dock to see its windows, including minimized ones. Pause briefly over a thumbnail to see a larger preview without restoring the window. Move away to dismiss the preview. Type part of a title, then click the result or press Return. Press Escape to dismiss the panel. Toggle **Find Windows in Dock** in the menu bar to disable it.
+
+The panel uses Accessibility for the Dock and the selected app. If Screen Recording is already authorized, it can also display thumbnails. Otherwise you get icons and titles. Choose **Enable previews** in the gallery to request access. The gallery releases its images when it closes.
+
 ## Choose how Windows remembers your desk
 
 | What you want | What to use | What changes over time |
@@ -21,7 +27,13 @@ You can keep a manual layout as a reliable starting point while automatic memory
 
 ## Build and install
 
-The **0.1.1** package targets macOS 14 or later and contains both Apple silicon and Intel executables. The build and tests were run on Apple silicon with Xcode 27.3. Intel hardware testing is still pending.
+[Download Windows 0.2.22 for Mac](https://windows.hypercubelabs.xyz/Windows-0.2.22-universal.dmg) · [Watch the demos](https://windows.hypercubelabs.xyz/?lang=en) · [SHA-256](https://windows.hypercubelabs.xyz/Windows-0.2.22-universal.dmg.sha256)
+
+Open the DMG, drag Windows to Applications and launch it. Allow window control in Privacy & Security. The download is signed by Hypercube Labs and notarized by Apple.
+
+### Build from source
+
+The **0.2.22** package targets macOS 14 or later and contains both Apple silicon and Intel executables. The build and tests were run on Apple silicon with Xcode 27.3. Intel hardware testing is still pending.
 
 1. Install Xcode and select its command-line tools. The first build downloads the pinned Swift package dependency.
 2. Clone the repository and run the build script.
@@ -32,7 +44,7 @@ The **0.1.1** package targets macOS 14 or later and contains both Apple silicon 
    Scripts/build.sh
    ```
 
-3. Extract `.build/Windows/Windows-0.1.1-universal.zip`, move **Windows.app** to **Applications**, and open it. The four-pane icon appears in the menu bar.
+3. Extract `.build/Windows/Windows-0.2.22-universal.zip`, move **Windows.app** to **Applications**, and open it. The four-pane icon appears in the menu bar.
 4. Follow the app's prompt to grant **Accessibility** access in **System Settings → Privacy & Security**. This lets Windows move and resize other apps' windows. Reopen Windows if the permission change has not taken effect.
 5. Pause any other utility that handles the same keyboard shortcuts or screen edges. Focus a resizable window and try **Control + Option + →** with the default shortcut preset.
 
@@ -68,13 +80,52 @@ Open **Layouts → Edit layouts… → Displays & shortcuts → Sequential arrow
 
 A sequence resets after 1.6 seconds or when focus changes. **Reset on release** also clears the sequence when you let go of the modifiers. Check the conflict list if a combination is already taken.
 
-## Resize two windows with one drag
+## Glass snapping
+
+With drag snapping enabled, move a window by its title bar toward another window. Release when the two glass edges connect. The windows match heights with a 12-point gap. To split a column, bring a third window above or below one of the pair. Both orientations work. Hold **Option** to bypass glass snapping or press **Esc** to cancel the preview. Display edges and configured drop zones take priority.
+
+When two side-by-side windows fill the available height, drag a third by its title bar until **the pointer is in the lower half of the desired column**. Release when the T-shaped preview appears. Use the top 30% to insert above. If you close or drag a window out of the last intact group, the others fill its space. Minimizing the group preserves the layout.
+
+Some apps only reveal their minimum size when resized. Windows recalculates the split using the accepted sizes. If the group still cannot fit, Windows tries to restore the previous positions.
+
+Open **Layouts → Edit layouts… → Tools** to turn off **Glass snapping**. With Reduce Transparency enabled, a separate switch allows translucency in Windows only. Reduce Motion makes the placement immediate. Enable **Minimize and restore the last group together** before joining windows to link their yellow buttons. This follows the latest intact group in apps that report miniaturization. The Dock uses the system animation.
+
+If a window is larger than the display, snapping uses the available space on the display under the pointer. The group can shrink, grow or shift to accommodate the minimum sizes reported by the applications.
+
+## Resize two or three windows with one drag
+
+Hover in the gap until the white handle appears. Drag the long divider of a T layout to resize all three windows. Drag the short divider to change only the split within that column or row.
+
+To give the browser above Terminal more space, drag the horizontal handle down. Terminal resizes in whole rows. On release, Windows fits the browser to the height Terminal accepted and restores the original gap.
 
 Place two windows side by side with their top and bottom edges aligned, or stack them with matching left and right edges. They can start at any split. With drag snapping enabled, move the pointer over the shared edge until the resize cursor appears. Drag from either side. The other window follows while the outer edges stay in place. For example, a 50/50 split can become 65/35 in one drag.
 
 Hold **Option** before grabbing the edge to resize a single window using macOS behavior. To switch off linked resizing, go to **Layouts → Edit layouts… → Tools → Resize adjacent windows together**. This option is on by default and works with keyboard animations.
 
-Both windows must be visible, resizable, and on the same display. A gap or overlap of up to two logical points is allowed. Drag along the straight edge, away from the corners. An app's minimum size may limit the split when you release the mouse.
+Both windows must be visible, resizable, and on the same display. A gap of up to 14 points or an overlap of up to two points is allowed. When a stack of two windows matches the height of its neighbor, dragging the vertical divider adjusts all three. Drag along the straight edge, away from the corners. An app's minimum size may limit the split when you release the mouse.
+
+## Align displays
+
+Choose **Align Displays…** in the Windows menu. Drag displays as many times as you like. **Discard** clears the draft. **Save** starts a 15-second preview on the macOS desktop. Displays snap to a shared edge. The white bar marks the main display. **Keep** saves the arrangement. **Revert now** restores the previous positions, as does letting the 15-second countdown expire. The preview can move open windows. It keeps the same main display and resolutions.
+
+Select **Align pointer…** to calibrate movement. With a MacBook below two neighboring displays, the guide has two steps.
+
+1. Look at your external displays. Use **Up** and **Down** to bring the yellow line level with the blue one.
+2. Select **Next → MacBook**. Use **Left** and **Right** to place the yellow line under the gap between the monitors. Move the pointer up on each side of the line to test both paths, then choose **Done**.
+
+The split applies in both directions with continuous movement enabled. Return to **Arrange** and choose **MacBook below the seam** to place the matching layout in the draft. Pointer adjustments are saved as you go. Choose **Advanced** for individual pairs, or use the following controls directly on other setups.
+
+Select two neighboring displays, check their diagonals in inches, then drag one display or align their tops, centers or bottoms. For stacked displays, align their left edges, centers or right edges.
+
+Choose **Test with line**. Adjust the selected display with the arrow buttons until the cyan line looks straight across the two screens. Move the slider to check other parts of the seam. If the line matches at one end but drifts at the other, check both diagonals. Enable continuous movement to test the pointer. **Esc** hides the line when the alignment window has focus. Changes are saved for this display set without changing the macOS arrangement.
+
+## Move through blocked screen edges
+
+Open **Layouts → Edit layouts… → Passages** and turn on **Screen passages**. When two displays share only part of an edge, keep pushing the pointer against the blocked part to cross. You can also drag a window by its title bar. Hold **Option (⌥)** to bypass passages. With **Continuous movement** off, native crossings stay unchanged.
+
+Enable **Continuous movement** to keep the same physical height or horizontal position across neighboring screens. Under **Physical layout**, check each diagonal in inches, then drag the screens to match your desk. Fine-tune the offsets in millimeters. The map starts with centers aligned. Your adjustments are saved per display set and leave macOS display settings unchanged. Where the other screen falls short, ordinary macOS behavior and blocked edge rules still apply.
+
+Under **Blocked edges**, select a gray segment on the map or use **From**. Drag the blue endpoints to narrow the blocked area you want to use and the orange endpoints to set where you arrive. If several displays touch that side, choose one under **To**. Windows saves the ranges for each set of displays. **Restore automatic range** resets the selected passage.
 
 ## Save your first layout
 
@@ -188,7 +239,7 @@ The app uses Swift, AppKit, SwiftUI, and the macOS Accessibility APIs. The build
 ```sh
 Scripts/test.sh
 Scripts/build.sh
-Scripts/verify.sh .build/Windows/Windows-0.1.1-universal.zip
+Scripts/verify.sh .build/Windows/Windows-0.2.22-universal.zip
 ```
 
 The tests cover window geometry, display matching, persistence, shortcut sequences, and recovery. Physical display changes and app-specific resizing still need hands-on testing. The [test report](Docs/Testes.md) records the scenarios and limitations in Portuguese.

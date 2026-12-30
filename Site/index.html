@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-en="Windows for Mac · Hypercube Labs">Windows para Mac · Hypercube Labs</title>
+<meta name="description" content="Encaixe janelas, ajuste divisórias e recupere seus layouts ao trocar de monitor no Mac. Teste o encaixe no navegador." data-en="Snap windows together, resize groups and restore layouts when you switch displays on your Mac. Try it in your browser.">
+<link rel="alternate" hreflang="pt-BR" href="?lang=pt-BR">
+<link rel="alternate" hreflang="en" href="?lang=en">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="language.js"></script>
+<script defer src="demo.js"></script>
+</head>
+<body id="inicio">
+<header>
+  <a class="brand" href="#inicio"><img src="icon.svg" width="34" height="34" alt="">Windows</a>
+  <nav>
+    <a href="#como" data-en="How it works">Como funciona</a>
+    <a class="source" href="https://github.com/santoraphael/Windows" aria-label="Código-fonte no GitHub" data-en-label="Source code on GitHub">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7-5 5 5 5M17 7l5 5-5 5M14 4l-4 16"/></svg>GitHub
+    </a>
+    <div class="languages" role="group" aria-label="Idioma" data-en-label="Language">
+      <a href="?lang=pt-BR" lang="pt-BR" hreflang="pt-BR" aria-label="Português do Brasil" aria-current="true">PT-BR</a>
+      <a href="?lang=en" lang="en" hreflang="en" aria-label="English">EN</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <div class="hero show-film">
+    <section class="intro">
+      <h1><span data-en="Every window">Cada janela</span> <em data-en="in its place.">no seu lugar.</em></h1>
+      <p data-en="Snap windows together and resize them with a single drag. Reconnect your display to bring your layout back.">Encaixe janelas e ajuste o grupo com um só gesto. Ao reconectar o monitor, recupere seu layout.</p>
+      <div class="actions">
+        <a href="Windows-0.2.22-universal.dmg" download class="download"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 1.2c0 2.6-1.9 5.1-4.6 5.1-.1-2.6 2-4.9 4.6-5.1M20 17.3c-.5 1.3-2.5 5.3-4.5 5.3-1.2 0-2.2-.9-3.7-.9s-2.4.9-3.6.9c-2.6 0-5.7-5.7-5.7-10C2.5 9.1 4.8 6.5 8 6.5c1.5 0 2.7 1 3.7 1s2.6-1.1 4.2-1.1c1.9 0 3.6.9 4.5 2.3-4.3 2.5-3.4 7.1-.4 8.6"/></svg><span data-en="Download for Mac">Baixar para Mac</span></a>
+        <button id="switch-demo" type="button" aria-controls="demo">
+          <span class="during-film" data-en="Try it now">Experimentar</span>
+          <span class="after-film" data-en="Replay video">Rever vídeo</span>
+          <svg class="during-film" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14m-6-6 6 6-6 6"/></svg>
+          <svg class="after-film" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 3v5h5M3.5 8a7 7 0 1 1 1.3 6.6"/></svg>
+        </button>
+      </div>
+      <small><span><span data-en="Version">Versão</span> 0.2.22</span> <span>macOS 14+</span> <span data-en="Intel and Apple silicon">Intel e Apple Silicon</span></small>
+    </section>
+    <section class="demo" id="demo" aria-label="Demonstração interativa" data-en-label="Interactive demo">
+      <div class="film-choice" role="group" aria-label="Demonstrações" data-en-label="Demos">
+        <button type="button" data-film="Windows" aria-pressed="true" data-en="Windows">Janelas</button>
+        <button type="button" data-film="Arrange" aria-pressed="false" data-en="Displays">Monitores</button>
+      </div>
+      <div class="desktop">
+        <video id="film" muted playsinline preload="metadata" aria-label="Windows em ação, animação sem som" data-en-label="Windows in action, silent animation"></video>
+        <div class="group" id="group" inert>
+          <article class="photo"><div class="bar"><i></i>Madeira.jpg</div>
+            <div class="print"><div>Madeira<span>PORTUGAL</span></div></div>
+          </article>
+          <div class="grip x" tabindex="0" role="separator" aria-label="Largura das três janelas" data-en-label="Width of all three windows" aria-orientation="vertical" aria-valuemin="30" aria-valuemax="70" aria-valuenow="56"></div>
+          <div class="column">
+            <article class="notes">
+              <div class="bar"><i></i><span data-en="Notes">Notas</span></div>
+              <div class="pad">
+                <h2 data-en="Weekend plans">Fim de semana</h2>
+                <label><input type="checkbox" checked><span class="full" data-en="Book a guesthouse">Reservar a pousada</span><span class="short" data-en="Lodging">Pousada</span></label>
+                <label><input type="checkbox"><span class="full" data-en="Hike to the lookout">Caminhar até o mirante</span><span class="short" data-en="Hike">Trilha</span></label>
+                <label><input type="checkbox"><span class="full" data-en="Photograph the sunset">Fotografar o pôr do sol</span><span class="short" data-en="Sunset">Pôr do sol</span></label>
+              </div>
+            </article>
+            <div class="grip y" tabindex="0" role="separator" aria-label="Altura das janelas da direita" data-en-label="Height of the two windows on the right" aria-orientation="horizontal" aria-valuemin="30" aria-valuemax="70" aria-valuenow="55"></div>
+            <article class="weather"><div class="bar"><i></i><span data-en="Weather">Tempo</span></div>
+              <div class="forecast"><div>Funchal<strong>24°</strong></div><div class="sun"></div></div>
+            </article>
+          </div>
+        </div>
+      </div>
+      <div class="movie-bar during-film">
+        <button type="button" id="play">
+          <span class="play-label" data-en="Play">Reproduzir</span>
+          <span class="pause-label" data-en="Pause">Pausar</span>
+        </button>
+        <input type="range" min="0" max="18.5" step="0.1" value="0" aria-label="Posição do vídeo em segundos" data-en-label="Video position in seconds">
+        <span class="elapsed">0:00</span>
+        <a id="save-film" download href="Windows-pt-BR.mp4" data-en="Save video">Salvar vídeo</a>
+      </div>
+      <div class="hint after-film">
+        <span data-en="Drag the white dividers to try it.">Arraste as divisórias brancas para testar.</span>
+        <button type="button" id="reset">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 3v5h5M3.5 8a7 7 0 1 1 1.3 6.6"/></svg>
+          <span data-en="Reset layout">Restaurar layout</span>
+        </button>
+      </div>
+    </section>
+  </div>
+  <section id="como">
+    <h2><span data-en="Two snaps,">Dois encaixes,</span><br><em data-en="three windows.">três janelas.</em></h2>
+    <div class="guide">
+      <details open>
+        <summary data-en="How do I group windows?">Como montar o grupo?</summary>
+        <p data-en="Drag one window toward another and release when their glass edges meet. To add a third window below either one, drop it in the lower half of that column. The group adjusts to fit each app’s minimum size.">Aproxime duas janelas e solte quando as bordas de vidro se unirem. Para encaixar a terceira embaixo, solte com o ponteiro na metade inferior da coluna. O grupo se ajusta aos tamanhos mínimos dos apps.</p>
+      </details>
+      <details>
+        <summary data-en="How do I move a divider?">Como ajustar uma divisória?</summary>
+        <p data-en="Hover over the gap. Drag the white handle on the long divider to resize all three windows, or use the short one to resize just two. Hold Option (⌥) while dragging a window to move it freely.">Passe o ponteiro no vão. Arraste a alça branca da divisão longa para ajustar as três janelas ou a curta para ajustar apenas duas. Segure Option (⌥) ao arrastar uma janela para movê-la livremente.</p>
+      </details>
+      <details>
+        <summary data-en="Can I minimize all three at once?">Posso minimizar as três juntas?</summary>
+        <p data-en="In Layouts, open Tools and turn on “Minimize and restore the last group together”. When you minimize or restore one window, the rest of the group follows.">Em Layouts, abra Ferramentas e ative a minimização em grupo. Quando você minimizar ou restaurar uma janela, as outras do último grupo acompanham o gesto.</p>
+      </details>
+      <details>
+        <summary data-en="How do I align displays with different resolutions?">Como alinhar telas com resoluções diferentes?</summary>
+        <p data-en="Choose Align Displays in the menu bar. Drag the screens into place, choose Save, then Keep. Use Align Pointer to line up the guides on the two monitors and mark the split on the MacBook.">Abra Alinhar monitores na barra de menus. Arraste as telas, clique em Salvar e confirme em Manter. Em Ajustar o mouse, alinhe as linhas dos monitores e marque a divisão no MacBook.</p>
+        <a href="#monitores" data-en="Watch the three-display demo">Ver vídeo com três telas</a>
+      </details>
+      <details>
+        <summary data-en="What if I switch displays?">E quando eu trocar de monitor?</summary>
+        <p data-en="In Layouts, open Displays &amp; shortcuts. Turn on layout memory and choose when to restore window positions. Your layouts stay on your Mac.">Em Layouts, abra Monitores e atalhos. Ative a memória de disposição e escolha quando restaurar as posições. Os layouts ficam no Mac.</p>
+      </details>
+      <details>
+        <summary data-en="How do I find a window in the Dock?">Como encontrar uma janela pelo Dock?</summary>
+        <p data-en="Hover over an open app in the Dock to see its windows, including minimized ones. Type part of a title to filter the list. Hover over a thumbnail for a larger preview, then click to open the window.">Pare o ponteiro sobre um app aberto no Dock para ver suas janelas, inclusive as minimizadas. Digite parte do título para filtrar a lista. Passe o ponteiro sobre uma miniatura para ampliar a prévia e clique para abrir a janela.</p>
+        <p data-en="To see thumbnails, choose Enable previews and allow Screen Recording in macOS. Without permission, you can still search by title.">Para ver miniaturas, clique em Ativar prévias e autorize a Gravação da Tela no macOS. Sem essa permissão, você ainda pode buscar pelo título.</p>
+      </details>
+      <details>
+        <summary data-en="How do I install Windows?">Como instalar o Windows?</summary>
+        <p data-en="Open the DMG, drag Windows to Applications and open it. Allow window control in Privacy &amp; Security. This version is signed by Hypercube Labs and notarized by Apple.">Abra o DMG, arraste o Windows para Aplicativos e abra o app. Autorize o controle de janelas em Privacidade e Segurança. Esta versão foi assinada pela Hypercube Labs e notarizada pela Apple.</p>
+        <a href="Windows-0.2.22-universal.dmg.sha256" download data-en="Download SHA-256 checksum">Baixar soma SHA-256</a>
+      </details>
+    </div>
+  </section>
+</main>
+<footer id="hypercube">
+  <div class="byline">
+    <span data-en="An open source project by">Um projeto de código aberto da</span>
+    <a href="https://hypercubelabs.xyz">
+      <img src="hypercube-labs-logo-claro.svg" width="185" height="31" alt="Hypercube Labs">
+    </a>
+  </div>
+  <div class="project-links">
+    <a href="https://github.com/santoraphael/Windows">
+      <span data-en="Source on GitHub">Código no GitHub</span>
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg>
+    </a>
+    <a href="https://github.com/santoraphael/Windows/blob/windows/LICENSE">
+      <span data-en="MIT License">Licença MIT</span>
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg>
+    </a>
+  </div>
+</footer>
+</body>
+</html>

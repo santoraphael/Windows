@@ -51,6 +51,9 @@ struct WorkspaceTools: View {
     @AppStorage("windows.long") var longer = 150.0
     @AppStorage("windows.quickGesture") var quick = false
     @AppStorage("windows.zones") var zones = false
+    @AppStorage(GlassOverlay.translucency) var translucency = false
+    @AppStorage(GlassGroup.preference) var glassMinimize = false
+    @AppStorage(GlassJoin.preference) var glassJoin = true
     @AppStorage(SharedDivider.preference) var sharedDivider = true
     @AppStorage("windows.retile") var reflow = false
     @AppStorage("windows.step") var step = 20
@@ -59,10 +62,22 @@ struct WorkspaceTools: View {
     var body: some View {
         Form {
             Section(localizedUI("Zonas e grupos", "Zones and groups")) {
+                Toggle(localizedUI("Encaixe de vidro", "Glass snapping"), isOn: $glassJoin)
+                Text(localizedUI("Aproxime duas bordas e solte quando o vidro se unir. Segure ⌥ para mover livremente.",
+                                 "Bring two edges together and release when the glass connects. Hold ⌥ to move freely."))
+                    .font(.caption).foregroundStyle(.secondary)
+                if NSWorkspace.shared.accessibilityDisplayShouldReduceTransparency {
+                    Toggle(localizedUI("Usar vidro translúcido mesmo com Reduzir Transparência",
+                                       "Use translucent glass even with Reduce Transparency"), isOn: $translucency)
+                        .disabled(!glassJoin)
+                }
+                Toggle(localizedUI("Minimizar e restaurar o último grupo junto",
+                                   "Minimize and restore the last group together"), isOn: $glassMinimize)
+                    .disabled(!glassJoin)
                 Toggle(localizedUI("Redimensionar juntas as janelas com borda comum",
                                    "Resize adjacent windows together"), isOn: $sharedDivider)
-                Text(localizedUI("Arraste a divisória. Segure ⌥ antes de arrastar para ajustar só uma janela.",
-                                 "Drag the shared edge. Hold ⌥ before dragging to resize just one window."))
+                Text(localizedUI("Passe o ponteiro entre as janelas e arraste a alça branca. Segure ⌥ para ajustar só uma janela.",
+                                 "Hover between windows and drag the white handle. Hold ⌥ to resize just one window."))
                     .font(.caption).foregroundStyle(.secondary)
                 Toggle(
                     localizedUI(

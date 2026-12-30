@@ -13,10 +13,13 @@ final class LayoutCoordinator: NSObject, ObservableObject {
     @Published var desks: [Desk] = []
     @Published var selected: UUID?
     @Published var windows: [LiveWindow] = []
-    @Published var topology = Topology(screens: [])
+    let passages = PassageController()
+    @Published var topology = Topology(screens: []) {
+        didSet { passages.configure(topology) }
+    }
     @Published var summary = ""
     @Published var results = [String]()
-    @Published var pausedUntil = Date.distantPast
+    @Published var pausedUntil = Date.distantPast { didSet { passages.refreshAvailability() } }
     @Published var conflicts = [String]()
     @Published var memory = UserDefaults.standard.bool(forKey: "windows.memory")
     @Published var arrows = UserDefaults.standard.bool(forKey: "windows.arrows")
@@ -27,9 +30,9 @@ final class LayoutCoordinator: NSObject, ObservableObject {
     var affinity = [UUID: UUID]()
     @Published var lastUndo: Desk?
     var sideEffects: [(AccessibilityElement, Bool)] = []
-    var transitioning = false
+    var transitioning = false { didSet { passages.refreshAvailability() } }
     var applying = false
-    var sleeping = false
+    var sleeping = false { didSet { passages.refreshAvailability() } }
     var settleTask: DispatchWorkItem?
     var saveTask: DispatchWorkItem?
     var creationTask: DispatchWorkItem?
@@ -40,7 +43,7 @@ final class LayoutCoordinator: NSObject, ObservableObject {
     var selectedDesk: Desk? { desks.first { $0.id == selected } }
     var registered = [MASShortcut]()
     var machine = ArrowMachine()
-    var suspended = false
+    var suspended = false { didSet { passages.refreshAvailability() } }
     var flagsObserver: Any?
     var extraKeys = [String]()
     var extraMenu = [(String, String)]()
@@ -90,6 +93,10 @@ final class LayoutCoordinator: NSObject, ObservableObject {
             CGDisplayRegisterReconfigurationCallback(Self.reconfiguration, Unmanaged.passUnretained(self).toOpaque())
             == .success
         topology = ScreenTopologyService.current()
+        passages.start { [weak self] in
+            guard let self else { return false }
+            return !self.transitioning && !self.sleeping && !self.paused && !self.suspended
+        }
         let center = NotificationCenter.default
         let workspace = NSWorkspace.shared.notificationCenter
         func observe(_ c: NotificationCenter, _ n: Notification.Name, _ f: @escaping (Notification) -> Void) {
@@ -222,7 +229,7 @@ final class LayoutCoordinator: NSObject, ObservableObject {
             self.sawDifferentSetup = false
             if !changedDuringBurst && event == nil && old == now && trigger != .wake && trigger != .login { return }
             self.onStable()
-            guard !self.paused, self.autoEnabled else { return }
+            guard !self.passages.previewing, !self.paused, self.autoEnabled else { return }
             guard now.safe else {
                 self.summary = localizedUI("Identifique as telas repetidas", "Map duplicate displays")
                 return
@@ -240,7 +247,7 @@ final class LayoutCoordinator: NSObject, ObservableObject {
         LayoutPlanner.profile(desks, t, memories: memory ? saved : [])
     }
     func windowEvent(_ name: String) {
-        guard !transitioning, !applying, !sleeping, !paused else { return }
+        guard !passages.previewing, !transitioning, !applying, !sleeping, !paused else { return }
         onWindowEvent(name)
         if name == kAXWindowCreatedNotification, triggers.contains("created"), autoEnabled {
             creationTask?.cancel()

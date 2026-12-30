@@ -123,7 +123,7 @@ class AccessibilityElement {
         set {
             guard let newValue = newValue else { return }
             wrappedElement.setValue(.position, newValue)
-            Logger.log("AX position proposed: \(newValue.debugDescription), result: \(position?.debugDescription ?? "N/A")")
+            if Logger.logging { Logger.log("AX position proposed: \(newValue.debugDescription), result: \(position?.debugDescription ?? "N/A")") }
         }
     }
     
@@ -142,7 +142,7 @@ class AccessibilityElement {
         set {
             guard let newValue = newValue else { return }
             wrappedElement.setValue(.size, newValue)
-            Logger.log("AX sizing proposed: \(newValue.debugDescription), result: \(size?.debugDescription ?? "N/A")")
+            if Logger.logging { Logger.log("AX sizing proposed: \(newValue.debugDescription), result: \(size?.debugDescription ?? "N/A")") }
         }
     }
 
@@ -214,8 +214,59 @@ class AccessibilityElement {
         }
     }
 
-    private func performFrameAdjustment(_ adjustment: () -> Void) {
-        let appElement = applicationElement
+    // A live three-way drag already validated all members. Do not wait
+    // for extra app-property and position reads on every pointer event.
+    // The worker checks WindowServer geometry again before the next write.
+    func setLiveDividerFrame(_ target: CGRect, from previous: CGRect,
+                             anchor: (CGRect) -> CGRect) -> CGRect {
+        let grow = target.width > previous.width || target.height > previous.height
+        var origin = previous.origin
+        if grow && target.origin != origin {
+            position = target.origin
+            origin = target.origin
+        }
+        if previous.size != target.size { size = target.size }
+        guard let actual = size else { return .null }
+        let placed = anchor(CGRect(origin: target.origin, size: actual))
+        if placed.origin != origin { position = placed.origin }
+        return placed
+    }
+
+    /// A divider never switches displays. Resize once, then anchor the
+    /// accepted size (which may be rounded to whole terminal rows/columns).
+    func setDividerFrame(_ target: CGRect, from before: CGRect, anchor: (CGRect) -> CGRect) -> CGRect {
+        var result = CGRect.null
+        performFrameAdjustment(knownWindow: true) {
+            let growing = target.height > before.height || target.width > before.width
+            var origin = before.origin
+            if growing && origin != target.origin {
+                // Free space before growing against the bottom/right screen edge.
+                position = target.origin
+                origin = target.origin
+            }
+            if before.size != target.size { size = target.size }
+            guard var accepted = size else { return }
+            // At the bottom display edge Terminal can reject a single-row
+            // shrink even when it accepts the same height further up. Only
+            // retry a refused, bottom-anchored request, then restore the edge.
+            let reduction = before.height - target.height
+            if accepted.height == before.height, (8...24).contains(reduction),
+               target.maxY == before.maxY, bundleIdentifier == "com.apple.Terminal" {
+                origin.y -= 16
+                position = origin
+                size = target.size
+                accepted = size ?? accepted
+            }
+            let anchored = anchor(CGRect(origin: target.origin, size: accepted)).origin
+            if origin != anchored { position = anchored }
+            guard let actual = position else { return }
+            result = CGRect(origin: actual, size: accepted)
+        }
+        return result
+    }
+
+    private func performFrameAdjustment(knownWindow: Bool = false, _ adjustment: () -> Void) {
+        let appElement = knownWindow ? pid.map { AccessibilityElement($0) } : applicationElement
         let builtInAssistiveTechnologyEnabled = NSWorkspace.shared.isVoiceOverEnabled
             || NSWorkspace.shared.isSwitchControlEnabled
         Defaults.enhancedUI.value.performWindowAdjustment(
@@ -344,6 +395,12 @@ class AccessibilityElement {
         windowElement?.wrappedElement.getValue(.minimized) as? Bool
     }
 
+    var minimizeButtonFrame: CGRect? {
+        guard let button = getElementValue(.minimizeButton),
+              button.axElement.getValue(.enabled) as? Bool == true else { return nil }
+        return button.frame
+    }
+
     var title: String? {
         wrappedElement.getValue(.title) as? String
     }
@@ -383,7 +440,7 @@ class AccessibilityElement {
         return AccessibilityElement(pid)
     }
     
-    private var focusedWindowElement: AccessibilityElement? {
+    var focusedWindowElement: AccessibilityElement? {
         applicationElement?.getElementValue(.focusedWindow)
     }
     

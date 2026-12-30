@@ -7,7 +7,13 @@ class ApplicationToggle: NSObject {
     private var disabledApps = Set<String>()
     public private(set) static var frontAppId: String? = Bundle.main.bundleIdentifier
     public private(set) static var frontAppName: String? = "Windows"
-    public private(set) static var shortcutsDisabled: Bool = false
+    // Also read by the pointer event tap, independent of the main queue.
+    private static let stateLock = NSLock()
+    private static var disabled = false
+    public private(set) static var shortcutsDisabled: Bool {
+        get { stateLock.withLock { disabled } }
+        set { stateLock.withLock { disabled = newValue } }
+    }
 
     private let shortcutManager: ShortcutManager
     

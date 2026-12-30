@@ -17,6 +17,7 @@ struct WorkspaceView: View {
             Picker("", selection: $section) {
                 Text("Layouts").tag(0)
                 Text(localizedUI("Monitores e atalhos", "Displays & shortcuts")).tag(1)
+                Text(localizedUI("Passagens", "Passages")).tag(4)
                 Text(localizedUI("Ferramentas", "Tools")).tag(2)
                 Text(localizedUI("Resultados", "Results")).tag(3)
             }.pickerStyle(.segmented).labelsHidden().padding(.horizontal)
@@ -37,6 +38,8 @@ struct WorkspaceView: View {
                 }
             } else if section == 1 {
                 ProfileSettings(model: model)
+            } else if section == 4 {
+                PassageSettings(control: model.passages, topology: model.topology)
             } else if section == 2 {
                 WorkspaceTools(model: model)
             } else {

@@ -159,6 +159,9 @@ class SnappingManager {
     private var initialEventWindowID: CGWindowID?
     private var nativeGesture = NativeSnapGesture()
     private var dividerDrag: SharedDividerDrag?
+    private let glass = GlassJoinSession()
+    private var dividerHandle: DividerHandle?
+    private var bypassGlass = false
     private var pendingReleasedRestore: UUID?
     private struct NativeSizeRestore {
         let windowID: CGWindowID
@@ -201,7 +204,9 @@ class SnappingManager {
         }
         Notification.Name.frontAppChanged.onPost(using: frontAppChanged)
         Notification.Name.windowActionWillExecute.onPost { [weak self] notification in
+            self?.dividerHandle?.cancel()
             self?.dividerDrag?.cancel()
+            self?.glass.cancel()
             guard let self, self.box?.waitingForPlacement == true,
                   (notification.object as? ExecutionParameters)?.source != .dragToSnap else { return }
             self.box?.orderOut(nil)
@@ -254,6 +259,9 @@ class SnappingManager {
     }
     
     @objc func receiveWorkspaceNote(_ notification: Notification) {
+        dividerHandle?.cancel()
+        glass.reset()
+        dividerDrag?.cancel()
         if box?.waitingForPlacement == true { box?.orderOut(nil) }
         checkFullScreen()
     }
@@ -272,6 +280,8 @@ class SnappingManager {
     }
     
     @objc func receiveScreenChangeNote(_ notification: Notification) {
+        dividerHandle?.cancel()
+        glass.reset()
         dividerDrag?.cancel()
         dividerDrag = nil
         checkFullScreen()
@@ -310,12 +320,19 @@ class SnappingManager {
     }
     
     private func startEventMonitor() {
+        dividerHandle = DividerHandle(glass: glass)
         let mask: NSEvent.EventTypeMask = [.leftMouseDown, .leftMouseUp, .leftMouseDragged, .keyDown]
         eventMonitor = Defaults.missionControlDragging.userDisabled ? ActiveEventMonitor(mask: mask, filterer: filter, handler: handle) : PassiveEventMonitor(mask: mask, handler: handle)
         eventMonitor?.start()
+        DispatchQueue.main.async { [weak self] in
+            guard let self, self.eventMonitor?.running == true else { return }
+            self.glass.group.resumeTiles()
+        }
     }
     
     private func stopEventMonitor() {
+        dividerHandle?.cancel()
+        glass.reset()
         dividerDrag?.cancel()
         dividerDrag = nil
         if box?.waitingForPlacement == true { box?.orderOut(nil) }
@@ -323,6 +340,7 @@ class SnappingManager {
         // A restarted monitor judges the first gesture it sees on its own.
         ignoringGesture = false
         eventMonitor?.stop()
+        dividerHandle = nil
         eventMonitor = nil
     }
     
@@ -366,16 +384,19 @@ class SnappingManager {
     func handle(event: NSEvent) {
         // Must stay first: Layout Helper claims chooser events and ends its session before any drag starts.
         if LayoutHelperManager.enabled, LayoutHelperManager.shared.filter(event) { return }
+        if dividerHandle?.owns(event) == true { return }
         switch event.type {
         case .keyDown:
             if box?.waitingForPlacement == true { box?.orderOut(nil) }
             guard event.keyCode == 53, nativeGesture.held else { return }
+            glass.cancel()
             dividerDrag?.cancel()
             workspaceGesture?.cancel()
             nativeGesture.cancel()
             currentSnapArea = nil
             withdrawSnapPreview()
         case .leftMouseDown:
+            glass.cancel()
             dividerDrag?.cancel()
             dividerDrag = nil
             // Left alone, as every gesture was while listening stopped for a
@@ -399,8 +420,12 @@ class SnappingManager {
                 let id = $0.getIntegerValueField(.mouseEventWindowUnderMousePointerThatCanHandleThisEvent)
                 return id > 0 ? CGWindowID(exactly: id) : nil
             }
-            if !event.modifierFlags.contains(.option) {
+            bypassGlass = event.modifierFlags.contains(.option)
+            glass.group.press(windowID: initialEventWindowID, at: initialCursorLocation, bypass: bypassGlass)
+            if !bypassGlass {
                 dividerDrag = SharedDividerDrag(initialCursorLocation, eventWindow: initialEventWindowID)
+                dividerDrag?.onFrames = { [weak self] in self?.glass.divider($0) }
+                dividerDrag?.onSettled = { [weak self] in self?.glass.group.refreshLayout() }
             }
             if !Defaults.obtainWindowOnClick.userDisabled {
                 windowElement = AccessibilityElement.getWindowElementUnderCursor(at: initialCursorLocation, eventWindowID: initialEventWindowID)
@@ -414,10 +439,14 @@ class SnappingManager {
                 ignoringGesture = false
                 return
             }
+            glass.group.release(at: event.cgEvent?.location,
+                                bypass: nativeGesture.cancelled || event.modifierFlags.contains(.option))
             if nativeGesture.observedDrag && !nativeGesture.cancelled { dividerDrag?.finish() }
             nativeGesture.end()
             traceNativeInput(event, phase: "up")
             if windowMoving, !nativeGesture.cancelled, workspaceGesture?.drag(event,windowElement,release:true) == true {
+                glass.cancel()
+                glass.group.detached(windowId, initial: initialWindowServerRect ?? initialWindowRect)
                 currentSnapArea = nil
                 nativeSizeRestore = nil
                 withdrawSnapPreview()
@@ -431,6 +460,16 @@ class SnappingManager {
                 // Commit the release event's position, including withdrawal from an edge.
                 currentSnapArea = snapAreaForNativeRelease(event)
                 if currentSnapArea == nil { withdrawSnapPreview() }
+            }
+            if windowMoving && !nativeGesture.cancelled {
+                if currentSnapArea == nil, !bypassGlass, !event.modifierFlags.contains(.option),
+                   canSnap(event), snapAreaContainingCursor(priorSnapArea: nil, event: event) == nil,
+                   glass.release(pointer: event.cgEvent?.location) {
+                    resetNativeDragState()
+                    return
+                }
+                glass.cancel()
+                glass.group.detached(windowId, initial: initialWindowServerRect ?? initialWindowRect)
             }
             if let currentSnapArea = self.currentSnapArea {
                 nativeSizeRestore = nil
@@ -504,12 +543,14 @@ class SnappingManager {
             }
             if windowMoving {
                 if workspaceGesture?.drag(event,windowElement,release:false) == true {
+                    glass.cancel()
                     currentSnapArea = nil
                     withdrawSnapPreview()
                     return
                 }
                 retryNativeSizeRestore(cursor: event.cgEvent?.location)
                 if !canSnap(event) {
+                    glass.cancel()
                     if currentSnapArea != nil {
                         withdrawSnapPreview()
                         currentSnapArea = nil
@@ -518,6 +559,7 @@ class SnappingManager {
                 }
                 
                 if let snapArea = snapAreaContainingCursor(priorSnapArea: currentSnapArea, event: event) {
+                    glass.cancel()
                     if snapArea == currentSnapArea {
                         return
                     }
@@ -539,6 +581,10 @@ class SnappingManager {
                     
                     currentSnapArea = snapArea
                 } else {
+                    glass.track(windowId, frame: currentRect ?? dragGeometry()?.currentFrame,
+                                initial: initialWindowServerRect ?? initialWindowRect,
+                                bypass: bypassGlass || event.modifierFlags.contains(.option),
+                                pointer: event.cgEvent?.location)
                     if currentSnapArea != nil {
                         withdrawSnapPreview()
                         currentSnapArea = nil

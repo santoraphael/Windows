@@ -1,12 +1,22 @@
-# Windows para macOS · 0.1.1
+# Windows para macOS · 0.2.22
 
 [English](README.md) · **Português do Brasil**
 
 Organize as janelas com o teclado, salve layouts e recupere a última disposição de cada conjunto de monitores. O Windows fica na barra de menus do Mac. As configurações e os layouts são locais. [Licença MIT](LICENSE).
 
+## Buscar janelas no Dock
+
+Na **versão 0.2.22**, pare o ponteiro sobre o ícone de um app aberto no Dock. Passe o ponteiro sobre uma miniatura para ver a versão ampliada sem restaurar a janela. Afaste o ponteiro para sair da prévia. Digite parte do título e clique na janela ou pressione Enter. A busca inclui janelas minimizadas. Esc fecha o painel. Para desativar, desmarque **Buscar janelas no Dock** no menu do Windows.
+
+A busca usa a permissão de Acessibilidade do Dock e do app escolhido. Se o Windows já puder gravar a tela, ele também pode exibir miniaturas. Sem essa permissão, você vê ícones e títulos. Clique em **Ativar prévias** na galeria para solicitar acesso. As imagens são descartadas ao fechar o painel.
+
 ## Começar
 
-1. Se você clonou o repositório, [compile o aplicativo](#compilar-testar-e-reverter) para gerar o pacote. Extraia **Windows-0.1.1-universal.zip** em uma pasta local fora do iCloud Drive, como Downloads, e abra **Windows.app**. O app vive na barra de menus, no ícone de quatro quadrados. Para evitar dois gerenciadores reagindo ao mesmo atalho, encerre temporariamente outros gerenciadores de janelas durante o uso do Windows. A configuração dele permanece intacta.
+[Baixar o Windows 0.2.22 para Mac](https://windows.hypercubelabs.xyz/Windows-0.2.22-universal.dmg) · [Ver demonstrações](https://windows.hypercubelabs.xyz/?lang=pt-BR) · [SHA-256](https://windows.hypercubelabs.xyz/Windows-0.2.22-universal.dmg.sha256)
+
+O instalador é assinado pela Hypercube Labs e notarizado pela Apple. Requer macOS 14 ou mais recente, em Macs com Apple silicon ou Intel.
+
+1. Abra o DMG, arraste o Windows para Aplicativos e abra **Windows.app**. O app vive na barra de menus, no ícone de quatro quadrados. Para evitar dois gerenciadores reagindo ao mesmo atalho, encerre temporariamente outros gerenciadores de janelas durante o uso do Windows. A configuração dele permanece intacta.
 2. No macOS deste teste, abra **Ajustes do Sistema → Privacidade e Segurança → Controle do Dispositivo e Acesso a Dados** e autorize **Windows** a controlar janelas. Em versões anteriores, o painel se chama **Acessibilidade**. Use o botão do próprio app para chegar à seção. Se trocar a compilação assinada localmente, o macOS pode exigir nova autorização. O núcleo de layouts não precisa de gravação da tela. As miniaturas opcionais do Layout Helper herdado são um recurso separado.
 3. No menu **Layouts → Editar layouts… → Monitores e atalhos**, habilite **Memorizar a última disposição de cada conjunto de telas**. Confirme **Conectar** e **Desconectar**. A memória é opcional e local. Para recuperar também ao despertar ou reiniciar o app, marque **Despertar** e **Iniciar**. Ative **Abrir ao iniciar sessão** nos ajustes gerais se desejar.
 4. Com as telas conectadas, organize as janelas. Aguarde o fim do arraste e pelo menos dois segundos. Para uma referência imutável, selecione **Layouts → Salvar disposição atual**. Dê um nome ao layout e mantenha o perfil em **Manual**. Para restaurar automaticamente, use **Vincular às telas atuais**, que troca o modo manual por **Telas e resolução exatas**. Confira a prévia e clique em **Salvar**.
@@ -34,13 +44,52 @@ Para usar **Control + seta**, abra os atalhos de teclado do Mission Control nos 
 
 Em **Behavior → Extras**, ative **Animate windows** para deslizar a janela com aceleração e desaceleração suaves. O movimento por teclado na mesma tela dura cerca de 0,18 s em janelas compatíveis. O aplicativo respeita **Reduzir Movimento**. Os atalhos, a animação e os perfis salvos são configurações locais de cada Mac.
 
-## Redimensionar duas janelas juntas
+## Encaixe de vidro
+
+Com o encaixe por arraste habilitado, leve uma janela pela barra de título até a lateral de outra. Quando as duas saliências se unirem, solte. As janelas ficam com a mesma altura e um espaço de 12 pontos. Para dividir uma coluna, aproxime uma terceira janela por baixo ou por cima de uma delas. O mesmo gesto funciona com os eixos invertidos.
+
+Se duas janelas lado a lado já ocupam a altura útil da tela, arraste a terceira pela barra de título até o **ponteiro ficar na metade inferior da coluna desejada**. Solte quando aparecer a prévia em T. Para encaixar em cima, use os 30% superiores. Ao fechar ou arrastar uma janela para fora do último grupo intacto, as demais ocupam o espaço liberado. Minimizar o grupo preserva a disposição.
+
+Segure **⌥** para passar por outras janelas sem encaixar. **Esc** cancela a prévia. As zonas de arraste e os atalhos das bordas da tela têm prioridade. Use janelas visíveis e redimensionáveis na mesma tela. Alguns aplicativos só revelam o tamanho mínimo quando são redimensionados. O Windows recalcula a divisão com as medidas aceitas. Se o grupo ainda não couber, tenta restaurar as posições anteriores.
+
+Em **Layouts → Editar layouts… → Ferramentas**, você pode desligar **Encaixe de vidro**. Se o Mac estiver com **Reduzir Transparência** ativo, há uma opção para usar vidro translúcido só no Windows. **Reduzir Movimento** mantém o encaixe imediato. Para usar o botão amarelo em conjunto, ative **Minimizar e restaurar o último grupo junto** antes de encaixar. Vale para o grupo mais recente enquanto as bordas continuarem juntas e os apps enviarem os eventos de minimização. O Dock usa a animação do sistema.
+
+Se uma janela for maior que o monitor, o encaixe usa a área útil da tela onde está o ponteiro. O conjunto pode encolher, crescer ou mudar de posição para acomodar os tamanhos mínimos informados pelos aplicativos.
+
+## Redimensionar duas ou três janelas juntas
+
+Passe o ponteiro no espaço entre as janelas até aparecer a alça branca. Em uma disposição em T, arraste a divisória longa para ajustar as três janelas. A divisória curta ajusta só as duas janelas da mesma coluna ou linha.
+
+Para dar mais espaço ao navegador que está acima do Terminal, arraste a alça horizontal para baixo. O Terminal muda de tamanho em linhas inteiras. Ao soltar, o Windows ajusta o navegador à altura aceita pelo Terminal e preserva o espaço original entre as janelas.
 
 Encoste duas janelas lado a lado, com topo e base alinhados, ou uma acima da outra, com as laterais alinhadas. Com o encaixe por arraste ligado, passe o cursor sobre a borda comum até aparecer a seta de redimensionamento. Arraste por qualquer lado da divisória para aumentar uma janela e reduzir a outra. As bordas externas ficam no lugar. Você pode passar de 50/50 para 65/35 em um único movimento.
 
 Para ajustar só uma janela, segure **Option (⌥)** antes de arrastar. Para desligar o recurso, abra **Layouts → Editar layouts… → Ferramentas → Redimensionar juntas as janelas com borda comum**. A opção vem ligada e funciona junto com as animações dos atalhos.
 
-As janelas precisam estar visíveis e aceitar redimensionamento na mesma tela. A tolerância de espaço ou sobreposição é de dois pontos lógicos. Arraste pela parte reta da borda, longe dos cantos. O tamanho mínimo de cada app pode limitar a divisão ao soltar o mouse.
+As janelas precisam estar visíveis e aceitar redimensionamento na mesma tela. O divisor aceita até 14 pontos de espaço ou dois de sobreposição. Quando duas janelas empilhadas completam a altura da vizinha, arrastar a divisão vertical ajusta as três. Arraste pela parte reta da borda, longe dos cantos. O tamanho mínimo de cada app pode limitar a divisão ao soltar o mouse.
+
+## Alinhar monitores
+
+No menu do Windows, abra **Alinhar monitores…**. Arraste as telas quantas vezes quiser. **Descartar** limpa o rascunho. **Salvar** inicia uma prévia de 15 segundos no macOS. As bordas se encaixam e a barra branca indica a tela principal. Clique em **Manter** para salvar. **Restaurar agora** ou aguardar 15 segundos devolve as telas às posições anteriores. A prévia pode deslocar janelas abertas e preserva as resoluções e a tela principal.
+
+Use **Ajustar o mouse…** para calibrar o movimento. Com o MacBook abaixo de dois monitores lado a lado, o guia tem duas etapas.
+
+1. Olhe para os monitores externos. Use **Subir** e **Descer** até que a linha amarela fique na mesma altura da azul.
+2. Clique em **Próximo → MacBook**. Use **Esquerda** e **Direita** para colocar a linha amarela logo abaixo da divisão entre os monitores. Suba o ponteiro dos dois lados da linha para testar os dois caminhos e clique em **Concluído**.
+
+Com o movimento contínuo ativo, a divisão funciona nos dois sentidos. Volte para **Disposição** e clique em **MacBook sob a divisão** para colocar essa organização no rascunho. A calibração do mouse é salva a cada ajuste. Para configurar pares individuais, use **Avançado**. Em outras disposições, os controles abaixo aparecem diretamente.
+
+Selecione duas telas vizinhas e confira as diagonais em polegadas. Arraste uma das telas ou alinhe pelo topo, centro ou base. Para telas empilhadas, escolha esquerda, centro ou direita.
+
+Clique em **Testar com linha**. Use as setas de ajuste fino até a linha azul ficar reta entre as duas telas. Mova o controle deslizante para conferir outros trechos da borda. Se a linha coincidir em uma ponta e desviar na outra, confira as duas diagonais. Ative o movimento contínuo para testar o ponteiro. Com a janela de alinhamento em foco, **Esc** oculta a linha. O Windows salva as mudanças por conjunto de telas e preserva a disposição do macOS.
+
+## Passagens entre telas
+
+Abra **Layouts → Editar layouts… → Passagens** e ative **Passagens entre telas**. Quando duas telas compartilham só parte de uma borda, continue empurrando o ponteiro contra o trecho bloqueado para atravessar. Também dá para levar uma janela pela barra de título. Segure **Option (⌥)** para ignorar as passagens. Com **Movimento contínuo** desligado, as travessias normais do macOS continuam iguais.
+
+Ative **Movimento contínuo** para manter a altura ou a posição horizontal do ponteiro entre telas vizinhas. Em **Posição física**, confira as diagonais em polegadas e arraste as telas para reproduzir sua mesa. Use os controles em milímetros para o ajuste fino. O mapa começa com os centros alinhados. Os ajustes ficam salvos por conjunto de telas e preservam a disposição do macOS. Onde a outra tela não alcança, valem o comportamento do macOS e as regras das bordas bloqueadas.
+
+Em **Bordas bloqueadas**, selecione um trecho cinza no mapa ou use **Saída**. Arraste as pontas azuis para limitar a faixa de saída e as laranjas para ajustar onde o ponteiro chega. Quando houver mais de uma tela vizinha desse lado, escolha o destino em **Entrada**. O Windows salva os ajustes por conjunto de telas. **Restaurar automático** redefine a passagem selecionada.
 
 ## Editor, atalhos e ferramentas
 
@@ -80,6 +129,6 @@ Scripts/build.sh
 Scripts/test.sh
 ```
 
-Pacote em `.build/Windows/Windows-0.1.1-universal.zip`. O script verifica uma extração temporária fora da pasta sincronizada para impedir que FinderInfo, acrescentado pelo File Provider, invalide a verificação estrita. Assinatura local ad hoc. Distribuição externa exige identidade Developer ID Application, assinatura própria, notarização e revisão da marca. Sem Sparkle e sem canal oficial. Para reverter, encerre Windows, restaure um JSON pelo painel correspondente ou crie um worktree de uma revisão anterior com `git worktree add ../Windows-P0 windows-p0`.
+Pacote em `.build/Windows/Windows-0.2.22-universal.zip`. O script verifica uma extração temporária fora da pasta sincronizada para impedir que FinderInfo, acrescentado pelo File Provider, invalide a verificação estrita. Assinatura local ad hoc. Distribuição externa exige identidade Developer ID Application, assinatura própria, notarização e revisão da marca. Sem Sparkle e sem canal oficial. Para reverter, encerre Windows, restaure um JSON pelo painel correspondente ou crie um worktree de uma revisão anterior com `git worktree add ../Windows-P0 windows-p0`.
 
 Consulte os [resultados dos testes](Docs/Testes.md).

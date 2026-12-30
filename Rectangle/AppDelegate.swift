@@ -10,6 +10,8 @@ class AppDelegate: NSObject, NSApplicationDelegate {
     lazy var workspaceActions = WorkspaceActions(layouts)
     lazy var drawers = DrawerManager(layouts)
     lazy var layouts = LayoutCoordinator()
+    private let dockFinder = DockWindowFinder()
+    private lazy var displayAlignment = AlignmentWindowController(control: layouts.passages)
     private let layoutItem = NSMenuItem(title:"Layouts",action:nil,keyEquivalent:"")
     private let accessibilityAuthorization = AccessibilityAuthorization()
     private let statusItem = RectangleStatusItem.instance
@@ -73,6 +75,12 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         addMenuIcons()
         addAppNotAllowedMenuItem()
         mainStatusMenu.insertItem(layoutItem,at:0)
+        let align = NSMenuItem(title: localizedUI("Alinhar monitores…", "Align Displays…"),
+                               action: #selector(alignDisplays), keyEquivalent: "")
+        align.image = NSImage(systemSymbolName: "display.2", accessibilityDescription: nil)
+        align.target = self
+        mainStatusMenu.insertItem(align, at: 1)
+        mainStatusMenu.insertItem(dockFinder.menuItem(), at: 2)
         layoutItem.submenu = layouts.menu()
         addWindowActionMenuItems()
 
@@ -97,6 +105,10 @@ class AppDelegate: NSObject, NSApplicationDelegate {
     
     func applicationWillTerminate(_ notification: Notification) {
         if shortcutManager != nil {
+            if displayAlignment.isOpen {
+                UserDefaults.standard.set(true, forKey: "windows.resumeAlignment")
+            }
+            dockFinder.stop()
             layouts.cancel()
             drawers.restoreAll()
         }
@@ -190,6 +202,17 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         workspaceActions.additional = { [weak self] key in self?.drawers.command(key) }
         layouts.onStable = { [weak self] in self?.drawers.restoreAll(); self?.workspaceActions.gesture.cancel() }
         layouts.start()
+        dockFinder.start()
+        if CommandLine.arguments.contains("--enable-dock-previews") {
+            DispatchQueue.main.async {
+                NSLog("Windows Dock previews authorized: %@", CGPreflightScreenCaptureAccess() ? "yes" : "no")
+                DockWindowFinder.enablePreviews()
+            }
+        }
+        if UserDefaults.standard.bool(forKey: "windows.resumeAlignment") {
+            UserDefaults.standard.removeObject(forKey: "windows.resumeAlignment")
+            DispatchQueue.main.async { [weak self] in self?.alignDisplays() }
+        }
         drawers.configure()
         checkForProblematicApps()
         MacTilingDefaults.checkForBuiltInTiling(skipIfAlreadyNotified: true)
@@ -295,6 +318,10 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         return true
     }
     
+    @objc func alignDisplays() {
+        displayAlignment.present()
+    }
+
     @IBAction func openPreferences(_ sender: Any) {
         if settingsWindowController == nil {
             let controller = SettingsWindowController()

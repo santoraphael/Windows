@@ -19,6 +19,14 @@ class WindowUtil {
         if !forceRefresh, let infos = windowListCache[ids] {
             return infos
         }
+        let infos = snapshot(ids: ids, all: all)
+        windowListCache[ids] = infos
+        return infos
+    }
+
+    // One WindowServer round trip for all members of a drag. The resize
+    // worker must not read or mutate the main thread's window list cache.
+    static func snapshot(ids: [CGWindowID]?, all: Bool = false) -> [WindowInfo] {
         var infos = [WindowInfo]()
         var rawInfos: CFArray?
         if let ids {
@@ -57,7 +65,6 @@ class WindowUtil {
                 infos.append(info)
             }
         }
-        windowListCache[ids] = infos
         return infos
     }
 }

@@ -231,7 +231,8 @@ final class LayoutHelperPreviewStore {
     private var failures: [LayoutHelperPreviewKey: TimeInterval] = [:]
     private var suspensionReasons = Set<String>()
     private var waitsForFootprint = true
-    private var canCapture: Bool { suspensionReasons.isEmpty && Defaults.layoutHelper.userEnabled && LayoutHelperCapturePermission.previewsAllowed }
+    private let captureAllowed: () -> Bool
+    private var canCapture: Bool { suspensionReasons.isEmpty && captureAllowed() }
 
     private lazy var queue: LayoutHelperCaptureQueue<LayoutHelperPreviewKey, CGImage> = {
         let queue = LayoutHelperCaptureQueue<LayoutHelperPreviewKey, CGImage>(maxConcurrent: 4) { [weak self] key in
@@ -255,7 +256,10 @@ final class LayoutHelperPreviewStore {
         return queue
     }()
 
-    init() {
+    init(captureAllowed: @escaping () -> Bool = {
+        Defaults.layoutHelper.userEnabled && LayoutHelperCapturePermission.previewsAllowed
+    }) {
+        self.captureAllowed = captureAllowed
         let source = DispatchSource.makeMemoryPressureSource(eventMask: [.warning, .critical], queue: .main)
         source.setEventHandler { [weak self] in self?.clear() }
         source.resume()

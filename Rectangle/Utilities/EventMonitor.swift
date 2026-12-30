@@ -60,6 +60,14 @@ public class ActiveEventMonitor: EventMonitor {
     private var appTaps = [pid_t: CFMachPort]()
     private var workspaceObservers = [NSObjectProtocol]()
     private let mask: NSEvent.EventTypeMask
+    // In-place transforms run on the tap thread before delivery. Never call
+    // AX, wait on the main queue or post a second event from a transform.
+    fileprivate var transform: ((CGEventType, CGEvent) -> Void)?
+    convenience init(mask: NSEvent.EventTypeMask, transform: @escaping (CGEventType, CGEvent) -> Void) {
+        self.init(mask: mask, filterer: { _ in false }, handler: { _ in })
+        self.transform = transform
+    }
+
     public let filterer: (NSEvent) -> Bool
     public let handler: (NSEvent) -> Void
 
@@ -220,6 +228,8 @@ fileprivate func tapCallback(proxy: CGEventTapProxy, type: CGEventType, event: C
         let eventMonitor = CUtil.bridge(ptr: ptr) as ActiveEventMonitor
         if type == .tapDisabledByTimeout || type == .tapDisabledByUserInput {
             eventMonitor.reEnable()
+        } else if let transform = eventMonitor.transform {
+            transform(type, event)
         } else {
             if let nsEvent = NSEvent(cgEvent: event) {
                 filtered = eventMonitor.filterer(nsEvent)
