@@ -6,5 +6,10 @@
   "routes": [
     { "pattern": "windows.hypercubelabs.xyz", "custom_domain": true }
   ],
-  "assets": { "directory": "./build/Site" }
+  "main": "Scripts/video-worker.mjs",
+  "assets": {
+    "directory": "./build/Site",
+    "binding": "ASSETS",
+    "run_worker_first": ["/Windows-pt-BR.mp4", "/Windows-en.mp4", "/Arrange-pt-BR.mp4", "/Arrange-en.mp4"]
+  }
 }
