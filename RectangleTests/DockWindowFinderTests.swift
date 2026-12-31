@@ -90,7 +90,27 @@ final class DockWindowFinderTests: XCTestCase {
         XCTAssertTrue(hover.sample(.zero, time: 7))
     }
 
-    func testDockClickDoesNotRequirePointerMovementAfterActivation() {
+    func testDockHoverSkipsFrontmostAppEvenWhenActivationFlagLags() throws {
+        let background = try XCTUnwrap(NSRunningApplication.runningApplications(withBundleIdentifier: "com.apple.dock").first)
+        XCTAssertTrue(DockWindowFinder.canPreview(background, frontmost: .current))
+        XCTAssertFalse(DockWindowFinder.canPreview(background, frontmost: background))
+        XCTAssertTrue(DockWindowFinder.canPreview(background, frontmost: .current))
+    }
+
+    func testForegroundAppCannotPresentDelayedDockSnapshot() throws {
+        let active = try XCTUnwrap(NSWorkspace.shared.frontmostApplication)
+        let screen = try XCTUnwrap(NSScreen.main)
+        let finder = DockWindowFinder()
+        defer { finder.stop() }
+        let snapshot = DockWindowFinder.Snapshot(app: active, rect: .zero, items: windows,
+                                                 targets: [:], capture: false)
+        let previousPanels = NSApp.windows.filter { $0.isVisible && $0 is NSPanel }
+        finder.present(snapshot, screen: screen)
+        XCTAssertEqual(NSApp.windows.filter { $0.isVisible && $0 is NSPanel }, previousPanels)
+        XCTAssertNil(finder.visiblePreview)
+    }
+
+    func testDockClickRearmsHoverForBackgroundApps() {
         let p = CGPoint(x: 401, y: 25)
         var hover = DockHover()
         hover.suppress(at: p)

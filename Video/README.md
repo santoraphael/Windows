@@ -31,7 +31,7 @@ O endereço `?lang=pt-BR#monitores` abre o filme dos monitores. O vídeo toca um
 
 ## Preparar o site para distribuição
 
-O site aponta para o DMG 0.2.22. O script de notarização exige o DMG assinado da versão de distribuição e o arquivo de soma com o mesmo nome acrescido de `.sha256`, ambos em `build/`. Para verificar o pacote local sem enviar nada, use `Scripts/notarize.command --check`.
+O site aponta para o DMG 0.2.23. O script de notarização exige o DMG assinado da versão de distribuição e o arquivo de soma com o mesmo nome acrescido de `.sha256`, ambos em `build/`. Para verificar o pacote local sem enviar nada, use `Scripts/notarize.command --check`.
 
 Com o envio autorizado, defina `NOTARY_PROFILE` com o nome de um perfil do Chaves e execute `Scripts/notarize.command`. O script registra o ID da submissão por SHA-256 em `.build/notary/`. Se a análise exceder 30 minutos, execute o mesmo comando para retomar. Após a aprovação, ele anexa o comprovante a uma cópia do DMG, valida as assinaturas do disco e do app, consulta o Gatekeeper e recalcula a soma de distribuição. O hash da cópia final difere daquele do envio à Apple.
 

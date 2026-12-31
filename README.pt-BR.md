@@ -1,4 +1,4 @@
-# Windows para macOS · 0.2.22
+# Windows para macOS · 0.2.23
 
 [English](README.md) · **Português do Brasil**
 
@@ -6,13 +6,13 @@ Organize as janelas com o teclado, salve layouts e recupere a última disposiç�
 
 ## Buscar janelas no Dock
 
-Na **versão 0.2.22**, pare o ponteiro sobre o ícone de um app aberto no Dock. Passe o ponteiro sobre uma miniatura para ver a versão ampliada sem restaurar a janela. Afaste o ponteiro para sair da prévia. Digite parte do título e clique na janela ou pressione Enter. A busca inclui janelas minimizadas. Esc fecha o painel. Para desativar, desmarque **Buscar janelas no Dock** no menu do Windows.
+No Dock, pare o ponteiro sobre o ícone de um app em segundo plano para ver suas janelas. Na **versão 0.2.23**, a galeria não abre para o app ativo e fecha quando o app ganha foco. Passe o ponteiro sobre uma miniatura para ver a versão ampliada sem restaurar a janela. Afaste o ponteiro para sair da prévia. Digite parte do título e clique na janela ou pressione Enter. A busca inclui janelas minimizadas. Esc fecha o painel. Para desativar, desmarque **Buscar janelas no Dock** no menu do Windows.
 
 A busca usa a permissão de Acessibilidade do Dock e do app escolhido. Se o Windows já puder gravar a tela, ele também pode exibir miniaturas. Sem essa permissão, você vê ícones e títulos. Clique em **Ativar prévias** na galeria para solicitar acesso. As imagens são descartadas ao fechar o painel.
 
 ## Começar
 
-[Baixar o Windows 0.2.22 para Mac](https://windows.hypercubelabs.xyz/Windows-0.2.22-universal.dmg) · [Ver demonstrações](https://windows.hypercubelabs.xyz/?lang=pt-BR) · [SHA-256](https://windows.hypercubelabs.xyz/Windows-0.2.22-universal.dmg.sha256)
+[Baixar o Windows 0.2.23 para Mac](https://windows.hypercubelabs.xyz/Windows-0.2.23-universal.dmg) · [Ver demonstrações](https://windows.hypercubelabs.xyz/?lang=pt-BR) · [SHA-256](https://windows.hypercubelabs.xyz/Windows-0.2.23-universal.dmg.sha256)
 
 O instalador é assinado pela Hypercube Labs e notarizado pela Apple. Requer macOS 14 ou mais recente, em Macs com Apple silicon ou Intel.
 
@@ -129,6 +129,6 @@ Scripts/build.sh
 Scripts/test.sh
 ```
 
-Pacote em `.build/Windows/Windows-0.2.22-universal.zip`. O script verifica uma extração temporária fora da pasta sincronizada para impedir que FinderInfo, acrescentado pelo File Provider, invalide a verificação estrita. Assinatura local ad hoc. Distribuição externa exige identidade Developer ID Application, assinatura própria, notarização e revisão da marca. Sem Sparkle e sem canal oficial. Para reverter, encerre Windows, restaure um JSON pelo painel correspondente ou crie um worktree de uma revisão anterior com `git worktree add ../Windows-P0 windows-p0`.
+Pacote em `.build/Windows/Windows-0.2.23-universal.zip`. O script verifica uma extração temporária fora da pasta sincronizada para impedir que FinderInfo, acrescentado pelo File Provider, invalide a verificação estrita. Assinatura local ad hoc. Distribuição externa exige identidade Developer ID Application, assinatura própria, notarização e revisão da marca. Sem Sparkle e sem canal oficial. Para reverter, encerre Windows, restaure um JSON pelo painel correspondente ou crie um worktree de uma revisão anterior com `git worktree add ../Windows-P0 windows-p0`.
 
 Consulte os [resultados dos testes](Docs/Testes.md).

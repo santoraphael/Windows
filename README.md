@@ -11,7 +11,7 @@ Imagine writing code on an ultrawide display with a terminal beside the editor a
 
 ## Find Windows in Dock
 
-In **0.2.22**, pause over a running app in the Dock to see its windows, including minimized ones. Pause briefly over a thumbnail to see a larger preview without restoring the window. Move away to dismiss the preview. Type part of a title, then click the result or press Return. Press Escape to dismiss the panel. Toggle **Find Windows in Dock** in the menu bar to disable it.
+Hover over the Dock icon of a background app to see its windows, including minimized ones. In **0.2.23**, the gallery stays closed for the active app and closes when the app gains focus. Pause briefly over a thumbnail to see a larger preview without restoring the window. Move away to dismiss the preview. Type part of a title, then click the result or press Return. Press Escape to dismiss the panel. Toggle **Find Windows in Dock** in the menu bar to disable it.
 
 The panel uses Accessibility for the Dock and the selected app. If Screen Recording is already authorized, it can also display thumbnails. Otherwise you get icons and titles. Choose **Enable previews** in the gallery to request access. The gallery releases its images when it closes.
 
@@ -27,13 +27,13 @@ You can keep a manual layout as a reliable starting point while automatic memory
 
 ## Build and install
 
-[Download Windows 0.2.22 for Mac](https://windows.hypercubelabs.xyz/Windows-0.2.22-universal.dmg) · [Watch the demos](https://windows.hypercubelabs.xyz/?lang=en) · [SHA-256](https://windows.hypercubelabs.xyz/Windows-0.2.22-universal.dmg.sha256)
+[Download Windows 0.2.23 for Mac](https://windows.hypercubelabs.xyz/Windows-0.2.23-universal.dmg) · [Watch the demos](https://windows.hypercubelabs.xyz/?lang=en) · [SHA-256](https://windows.hypercubelabs.xyz/Windows-0.2.23-universal.dmg.sha256)
 
 Open the DMG, drag Windows to Applications and launch it. Allow window control in Privacy & Security. The download is signed by Hypercube Labs and notarized by Apple.
 
 ### Build from source
 
-The **0.2.22** package targets macOS 14 or later and contains both Apple silicon and Intel executables. The build and tests were run on Apple silicon with Xcode 27.3. Intel hardware testing is still pending.
+The **0.2.23** package targets macOS 14 or later and contains both Apple silicon and Intel executables. The build and tests were run on Apple silicon with Xcode 27.3. Intel hardware testing is still pending.
 
 1. Install Xcode and select its command-line tools. The first build downloads the pinned Swift package dependency.
 2. Clone the repository and run the build script.
@@ -44,7 +44,7 @@ The **0.2.22** package targets macOS 14 or later and contains both Apple silicon
    Scripts/build.sh
    ```
 
-3. Extract `.build/Windows/Windows-0.2.22-universal.zip`, move **Windows.app** to **Applications**, and open it. The four-pane icon appears in the menu bar.
+3. Extract `.build/Windows/Windows-0.2.23-universal.zip`, move **Windows.app** to **Applications**, and open it. The four-pane icon appears in the menu bar.
 4. Follow the app's prompt to grant **Accessibility** access in **System Settings → Privacy & Security**. This lets Windows move and resize other apps' windows. Reopen Windows if the permission change has not taken effect.
 5. Pause any other utility that handles the same keyboard shortcuts or screen edges. Focus a resizable window and try **Control + Option + →** with the default shortcut preset.
 
@@ -239,7 +239,7 @@ The app uses Swift, AppKit, SwiftUI, and the macOS Accessibility APIs. The build
 ```sh
 Scripts/test.sh
 Scripts/build.sh
-Scripts/verify.sh .build/Windows/Windows-0.2.22-universal.zip
+Scripts/verify.sh .build/Windows/Windows-0.2.23-universal.zip
 ```
 
 The tests cover window geometry, display matching, persistence, shortcut sequences, and recovery. Physical display changes and app-specific resizing still need hands-on testing. The [test report](Docs/Testes.md) records the scenarios and limitations in Portuguese.

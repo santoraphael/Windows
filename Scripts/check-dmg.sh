@@ -12,7 +12,7 @@ trap 'hdiutil detach "$mount" -quiet && rmdir "$mount"' EXIT
 hdiutil attach "$dmg" -quiet -nobrowse -readonly -mountpoint "$mount"
 app="$mount/Windows.app"
 codesign --verify --strict --deep -R="$team and identifier \"local.janelinhas.windows\"" "$app"
-test "$(plutil -extract CFBundleShortVersionString raw "$app/Contents/Info.plist")" = 0.2.22
+test "$(plutil -extract CFBundleShortVersionString raw "$app/Contents/Info.plist")" = 0.2.23
 archs="$(lipo -archs "$app/Contents/MacOS/Windows")"
 [[ " $archs " == *" arm64 "* && " $archs " == *" x86_64 "* ]]
 if [[ "${2:-}" == --notarized ]]; then

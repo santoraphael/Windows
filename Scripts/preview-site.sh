@@ -3,7 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 out="$PWD/build/Site"
-package="Windows-0.2.22-universal.dmg"
+package="Windows-0.2.23-universal.dmg"
 release="$PWD/build/Notarized"
 (cd "$release" && shasum -a 256 -c "$package.sha256")
 Scripts/check-dmg.sh "$release/$package" --notarized

@@ -2,6 +2,7 @@ import SwiftUI
 
 private final class DockGalleryPanel: NSPanel {
     override var canBecomeKey: Bool { true }
+    var targetApp: NSRunningApplication?
     var model: DockGalleryModel?
     var dismiss: (() -> Void)?
 
@@ -29,7 +30,7 @@ struct DockHover {
     private var retryAt: TimeInterval?
     private var retried = false
 
-    // Activating a Dock app can briefly leave its AX window list empty.
+    // The Dock or a background app can briefly return an empty AX result.
     // Try once more if the user hasn't moved, clicked, or dismissed the panel.
     mutating func missed(at time: TimeInterval) {
         guard fired, !retried else { return }
@@ -172,6 +173,10 @@ final class DockWindowFinder: NSObject, NSWindowDelegate {
     private func sample() {
         let p = NSEvent.mouseLocation, now = ProcessInfo.processInfo.systemUptime
         if let panel {
+            guard let app = panel.targetApp, Self.canPreview(app) else {
+                dismiss()
+                return
+            }
             if panel.frame.contains(p) {
                 outsideSince = nil
                 return
@@ -221,6 +226,14 @@ final class DockWindowFinder: NSObject, NSWindowDelegate {
         let capture: Bool
     }
 
+    // The Dock identifies an app by bundle, even when several instances run.
+    // Activation can change while the background AX lookup is in flight.
+    static func canPreview(_ app: NSRunningApplication,
+                           frontmost: NSRunningApplication? = NSWorkspace.shared.frontmostApplication) -> Bool {
+        guard !app.isTerminated, !app.isActive, let bundle = app.bundleIdentifier else { return false }
+        return frontmost?.processIdentifier != app.processIdentifier && frontmost?.bundleIdentifier != bundle
+    }
+
     // AppKit can change a standard window's subrole to AXDialog while
     // minimized. Do not discard those windows or capture transient popovers.
     static func includes(subrole: String?, minimized: Bool) -> Bool {
@@ -240,7 +253,8 @@ final class DockWindowFinder: NSObject, NSWindowDelegate {
               let bundle = Bundle(url: url)?.bundleIdentifier,
               let app = NSRunningApplication.runningApplications(withBundleIdentifier: bundle).first(where: {
                   $0.bundleURL?.resolvingSymlinksInPath() == url.resolvingSymlinksInPath()
-              }), app.processIdentifier != getpid(), AppControlAccess.mayControl(bundleIdentifier: bundle),
+              }), app.processIdentifier != getpid(), Self.canPreview(app),
+              AppControlAccess.mayControl(bundleIdentifier: bundle),
               Defaults.disabledApps.typedValue?.contains(bundle) != true else { return nil }
         let rect = AccessibilityElement(raw).frame
         guard !rect.isNull, rect.contains(p) else { return nil }
@@ -249,15 +263,7 @@ final class DockWindowFinder: NSObject, NSWindowDelegate {
         let capture = CGPreflightScreenCaptureAccess()
         var items = [DockWindow]()
         var targets = [Int: AccessibilityElement]()
-        var windows = owner.windowElements ?? []
-        // Some apps publish AXFocusedWindow before AXWindows during activation.
-        let focused = app.isActive ? owner.focusedWindowElement : nil
-        if let focused, focused.pid == app.processIdentifier, !windows.contains(focused) {
-            let id = focused.windowId
-            if id == nil || id == 0 || !windows.contains(where: { $0.windowId == id }) {
-                windows.insert(focused, at: 0)
-            }
-        }
+        let windows = owner.windowElements ?? []
         for (index, window) in windows.enumerated() {
             guard epoch.current == ticket else { return nil }
             window.setMessagingTimeout(0.16)
@@ -293,6 +299,7 @@ final class DockWindowFinder: NSObject, NSWindowDelegate {
     }
 
     func present(_ result: Snapshot, screen: NSScreen) {
+        guard Self.canPreview(result.app) else { return }
         let layout = DockGalleryLayout(icon: result.rect.screenFlipped, screen: screen.frame,
                                        visible: screen.visibleFrame, count: result.items.count)
         let viewModel = DockGalleryModel(name: result.app.localizedName ?? "", icon: result.app.icon ?? NSImage(),
@@ -325,6 +332,7 @@ final class DockWindowFinder: NSObject, NSWindowDelegate {
         w.collectionBehavior = [.transient, .fullScreenAuxiliary, .canJoinAllSpaces, .ignoresCycle]
         w.hidesOnDeactivate = false
         w.isReleasedWhenClosed = false
+        w.targetApp = result.app
         w.model = viewModel
         w.dismiss = { [weak self] in self?.dismiss() }
         w.delegate = self

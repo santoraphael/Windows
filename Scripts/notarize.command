@@ -3,7 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 profile="${NOTARY_PROFILE:-Hypercube-Windows}"
-name=Windows-0.2.22-universal.dmg
+name=Windows-0.2.23-universal.dmg
 src="build/$name"
 (cd build && shasum -a 256 -c "$name.sha256")
 Scripts/check-dmg.sh "$src"

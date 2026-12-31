@@ -2,10 +2,10 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
 
-/Windows-0.2.22-universal.dmg
+/Windows-0.2.23-universal.dmg
   Content-Type: application/x-apple-diskimage
-  Content-Disposition: attachment; filename="Windows-0.2.22-universal.dmg"
+  Content-Disposition: attachment; filename="Windows-0.2.23-universal.dmg"
 
-/Windows-0.2.22-universal.dmg.sha256
+/Windows-0.2.23-universal.dmg.sha256
   Content-Type: text/plain; charset=utf-8
-  Content-Disposition: attachment; filename="Windows-0.2.22-universal.dmg.sha256"
+  Content-Disposition: attachment; filename="Windows-0.2.23-universal.dmg.sha256"
