@@ -4,9 +4,11 @@ permissions:
   contents: read
 jobs:
   build:
-    runs-on: macos-latest
+    runs-on: xcode-27
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_27.3.app/Contents/Developer
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - name: Run hosted tests
         run: xcodebuild -scheme Rectangle -destination 'platform=macOS' CODE_SIGN_IDENTITY=- test
       - name: Verify local universal build
